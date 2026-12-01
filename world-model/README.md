@@ -5,6 +5,7 @@ Daily updates of world model related arXiv papers.
 ## Papers Index
 
 <!-- PAPERS_INDEX_START -->
+- [2026-12-01](papers/2026-12-01.md) - 44 papers
 - [2026-11-26](papers/2026-11-26.md) - 26 papers
 - [2026-11-25](papers/2026-11-25.md) - 21 papers
 - [2026-11-24](papers/2026-11-24.md) - 23 papers
@@ -192,6 +193,728 @@ Daily updates of world model related arXiv papers.
 ## Daily Papers
 
 <!-- PAPERS_CONTENT_START -->
+<details><summary><b>2026-12-01 (44 papers)</b></summary>
+
+# arXiv World Model Papers - 2026-12-01
+
+**Paper Count**: 44
+
+---
+
+## 1. LoopCA: Joint Embodied 4D World Modeling with Looped Computation and Aligned Camera-Action Control / LoopCA：采用循环计算和对齐的相机-动作控制的联合具身 4D 世界建模
+
+**Date**: 2026-11-30 | **arXiv**: [2611.41903v1](http://arxiv.org/abs/2611.41903v1) | **PDF**: [Link](http://arxiv.org/pdf/2611.41903v1)
+
+**Categories**: cs.CV, cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Anticipating how actions and cameras reshape the observed world is central to embodied intelligence. Joint embodied 4D world models achieve this by predicting future appearance and 3D geometry, serving as learned simulators for policy training and data generation. Video diffusion Transformers have become the mainstream backbone for such models, but face two challenges in robotics. First, joint appearance-geometry generation increases both parameters and latency with depth, making deployment on robots costly. Second, generalized camera-action control remains challenging, as actions and cameras are heterogeneous modalities lacking unified alignment. We present LoopCA, a looped dual-stream diffusion Transformer for efficient and accurate 4D world modeling under generalized camera-action control. LoopCA jointly generates RGB videos and pointmaps through dual streams that share a backbone, using stop-gradient laterals to pass RGB context to geometry. A looped core with logical-depth-specific conditioning and multi-exit supervision reduces backbone parameters and enables adjustable inference depth for lower latency. We render camera parameters and robot motion onto a shared pixel grid as per-pixel Plücker ray fields and Rendering-Aligned Action Fields (RAAFs), aligning camera and action conditions. On a camera-diverse RoboTwin benchmark, LoopCA achieves 27.91 dB PSNR and 3.67 cm 3D point error while reducing parameters by 35.7% relative to the non-looped baseline. Furthermore, two-loop inference reduces latency by 25.7% with only a 0.15 dB PSNR drop, and augmenting policies with LoopCA-generated views raises manipulation success by 61.8 percentage points. These results establish LoopCA as an efficient, accurate, and controllable 4D world model for robotics.
+
+预测动作和摄像头如何重塑所观察的世界是具身智能的核心。联合具身4D世界模型通过预测未来的外观和3D几何形状来实现这一点，充当策略训练和数据生成的学习型模拟器。视频扩散Transformer已成为此类模型的主流骨干，但在机器人领域面临着两项挑战。首先，联合外观-几何生成会随着深度的增加而增加参数和延迟，导致在机器人上部署的成本高昂。其次，广义的相机-动作控制仍然具有挑战性，因为动作和相机是缺乏统一对齐的异构模态。我们推出了LoopCA，这是一种环形双流扩散Transformer，用于在广义的摄像头-动作控制下实现高效、准确的4D世界建模。LoopCA 通过共享主干的双流共同生成 RGB 视频和点图，使用停止梯度侧向将 RGB 上下文传递给几何。具有逻辑深度特定条件和多出口监督的环路核心可减少主干参数，并实现可调节的推理深度，从而降低延迟。我们将摄像头参数和机器人运动渲染到共享像素网格上，作为逐像素Plücker射线场和渲染对齐动作场（RAAF），从而对齐摄像头和动作条件。在摄像头多样化的 RoboTwin 基准测试中，LoopCA 实现了 27.91 dB 的 PSNR 和 3.67 cm 的 3D 点误差，同时与非环路基线相比，参数减少了 35.7%。此外，
+
+</details>
+
+---
+
+## 2. Reciprocal World Models: Mutual Refinement of Planning and Imagination / 互惠世界模型：规划与想象的相互完善
+
+**Date**: 2026-11-30 | **arXiv**: [2611.41827v1](http://arxiv.org/abs/2611.41827v1) | **PDF**: [Link](http://arxiv.org/pdf/2611.41827v1)
+
+**Categories**: cs.AI, cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+World models support decision-making by predicting the consequences of actions. In sequential action-then-observation generation, however, the action remains fixed as its imagined outcome unfolds, preventing emerging visual evidence from revising that decision. To address this, we introduce the Reciprocal World Model (RecWM), which enables planning and imagination to refine each other within a rollout step. RecWM jointly generates reasoning, actions, and observations through masked discrete diffusion. To support reciprocal refinement, two-stage training first develops action-conditioned observation prediction and action inference from visual context, then learns joint generation. At inference, Reciprocal Decoding (RecD) brings these capabilities together to reassess committed actions and visual tokens under modified masks, selectively re-masking unsupported predictions for regeneration. Experiments on instruction-guided world modeling across grid-based gaming and egocentric navigation show improvements in planning, visual prediction, action-observation consistency, and reasoning grounding. Adding reciprocal checks to joint decoding raises average planning success from 70.9% to 79.1% and reduces final-frame DreamSim from 0.155 to 0.130. A paired step-level analysis further shows that triggered revisions yield a net improvement in action-observation consistency.
+
+世界模型通过预测行动的后果来支持决策。然而，在“先行动后观察”的顺序生成中，随着想象的结果展开，行动保持不变，从而使新出现的视觉证据无法修正该决策。为了解决这个问题，我们引入了“互惠世界模型”（RecWM），该模型使规划和想象能够在一次展开步骤中相互完善。RecWM 通过掩码离散扩散联合生成推理、行动和观察。为了支持相互优化，两阶段训练首先开发基于视觉上下文的动作条件化观察预测和动作推理，然后学习联合生成。在推理阶段，互惠解码（RecD）将这些能力结合起来，在修改后的掩码下重新评估已执行的动作和视觉标记，并有选择地对不支持的预测进行重新掩码，以便重新生成。在基于网格的游戏和以自我为中心的导航中进行的指令引导式世界建模实验表明，规划、视觉预测、行动-观察一致性以及推理依据均有所改善。在联合解码中添加互惠检查将平均规划成功率从70.9%提高到79.1%，并将最后一帧的DreamSim从0.155降低到0.130。成对的步骤级分析进一步表明，触发的修订使行动-观察一致性得到净提升。
+
+</details>
+
+---
+
+## 3. RoMA: VLM as Universal Robot Policy via Environment Scaling / RoMA：通过环境扩展将VLM作为通用机器人策略
+
+**Date**: 2026-11-30 | **arXiv**: [2611.41797v1](http://arxiv.org/abs/2611.41797v1) | **PDF**: [Link](http://arxiv.org/pdf/2611.41797v1)
+
+**Categories**: cs.RO, cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Everyday world knowledge, coding, 2D grounding, and mathematics already give vision-language models (VLMs) the capabilities to model 3D physical scenes in code and infer 3D geometry from RGB images. We introduce RoMA, showing that VLMs can turn these native capabilities into both an agentic world model and an end-to-end robot policy. (i) VLM as agentic world model: a VLM coding agent synthesizes 5,000 executable simulation environments, each with an automatically verified success check, enabling RoMA-27B to train with zero external robot data or human demonstrations. (ii) VLM as robot policy: post-training Qwen3.8-27B inside these environments activates closed-loop physical reasoning, combining native 2D grounding, calibrated math over numerical camera and robot inputs, and iterative feedback to plan primitive actions without external perception tools while preserving multimodal and mathematical reasoning on seven benchmarks. (iii) Zero-shot transfer: RoMA-27B transfers directly to unseen simulators, hardware setups, and the real world. Scaling the pool from 100 to 5,000 environments lifts LIBERO-Pro success from 11.07% to 56.07%, with Spatial reaching 70.8% and surpassing policies trained directly with RL on LIBERO. On RoboLab-120, RoMA-27B achieves the highest overall success at 39.3% and a 53.0 Score, outperforming both DROID-trained policies and Isaac Sim RL models. In the real world, it achieves 76.7% success across 30 trials on high-precision tasks including tight-clearance insertion, upright stacking, and multi-stage manipulation. These results show that VLMs can both model physical worlds and act zero-shot via environment scaling, offering a direct path toward universal robot policies.
+
+日常世界知识、编程、2D 接地和数学已经赋予视觉-语言模型 (VLM) 以编程方式建模 3D 物理场景以及从 RGB 图像中推断 3D 几何形状的能力。我们推出了RoMA，展示了VLM可以将这些原生能力转化为智能体世界模型和端到端机器人策略。(i) VLM作为智能体世界模型：VLM编码智能体合成5,000个可执行的模拟环境，每个环境都带有自动验证的成功检查，使RoMA-27B能够在不使用任何外部机器人数据或人类演示的情况下进行训练。(ii) VLM 作为机器人策略：在这些环境中对 Qwen3.8-27B 进行后训练，激活闭环物理推理，将原生 2D 接地、基于数字摄像头和机器人输入的校准数学以及迭代反馈相结合，从而在没有外部感知工具的情况下规划基本动作，同时在七个基准上保持多模态和数学推理能力。(iii) 零样本迁移：RoMA-27B 可直接迁移到未见过的模拟器、硬件配置和现实世界。将环境池从 100 个扩展到 5,000 个，使 LIBERO-Pro 的成功率从 11.07% 提升至 56.07%，其中 Spatial 的成功率达到 70.8%，超过了在 LIBERO 上直接使用强化学习 (RL) 训练的策略。在 RoboLab-120 上，RoMA-27B 的总体成功率最高，达到 39.3%，得分为 53.0，优于 DROID 训练的策略和 Isaac Sim 强化学习模型。在现实世界中，它在高精度任务的 30 次试验中取得了 76.7% 的成功率，这些任务包括
+
+</details>
+
+---
+
+## 4. Terrain-Grounded Imagination: A Recipe for Training Perceptive Legged Locomotion through a World Model / 基于地形的想象：通过世界模型训练感知性腿足步态的方案
+
+**Date**: 2026-11-30 | **arXiv**: [2611.41771v1](http://arxiv.org/abs/2611.41771v1) | **PDF**: [Link](http://arxiv.org/pdf/2611.41771v1)
+
+**Categories**: cs.RO, cs.LG
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Model-free reinforcement learning for perceptive legged locomotion queries the simulator up to billions of times to calculate state transitions at every time step. A world model is a learned, differentiable transition function that requires fewer simulator steps to learn, and model-based reinforcement learning uses it to reduce collection time. Typically, such a model would also have to predict the environment that the robot walks on and the resulting perceptive inputs for the policy. However, the terrain is generated before training and is therefore already known in simulation. We present terrain-grounded imagination (TGI), in which the world model only learns how the robot responds to a pre-generated terrain, and rewards, terminations, and robot perception are computed from differentiable queries of the terrain geometry. New terrain or perception changes the query rather than what the world model learns. Policies are trained on 3D terrains that require contact-rich locomotion for climbing, and we demonstrate using 3D perception to pass under overhangs. A world model that predicts the contact force on every body of the robot also makes rewards on contact forces available in imagination, and cutting the gradient at terrain edges reduces falls. Compared to training in simulation with proximal policy optimization (PPO), TGI policies match or exceed its success rate, with more falls for the humanoid. Training for the same number of iterations takes 6.1x less time for humanoid locomotion on 2.5D terrain and 4.9x less time for contact-rich quadruped locomotion, for which PPO uses default settings.
+
+用于感知型足式步态的无模型强化学习会向模拟器查询多达数十亿次，以计算每个时间步的状态转移。世界模型是一种经过学习的可微分转移函数，学习该模型所需的模拟器步数更少，基于模型的强化学习利用该模型来缩短收集时间。通常，这样的模型还必须预测机器人行走的所处环境以及由此产生的用于策略的感知输入。然而，地形是在训练之前生成的，因此在模拟中已经是已知的。我们提出了基于地形的想象（TGI），其中世界模型仅学习机器人如何对预先生成的地形做出反应，并且奖励、终止和机器人感知是从地形几何的可微化查询中计算得出的。新的地形或感知会改变查询，而不是改变世界模型所学习的内容。策略是在需要丰富接触的攀爬运动的3D地形上进行训练，我们展示了使用3D感知来通过悬挑物下方的能力。一种能够预测作用在机器人每个躯体上的接触力的世界模型，还能使接触力方面的奖励在想象中可用，并且在地形边缘处截断梯度可以减少跌倒。与使用近端策略优化（PPO）在模拟中进行训练相比，TGI策略的成功率与之相当或更高，但人形机器人的跌倒次数更多。对于相同迭代次数的训练，人形机器人的训练时间缩短了6.1倍。
+
+</details>
+
+---
+
+## 5. WorldOlympiad 2.0: Evaluating Embodied World Models with a Self-Evolving Agent Harness and Continuous Action Evaluation / WorldOlympiad 2.0：使用自进化智能体工具和持续行动评估来评估具身世界模型
+
+**Date**: 2026-11-30 | **arXiv**: [2611.41757v1](http://arxiv.org/abs/2611.41757v1) | **PDF**: [Link](http://arxiv.org/pdf/2611.41757v1)
+
+**Categories**: cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Evaluating embodied world models requires assessing physical plausibility, 3D geometry, and instruction-aligned behavior across diverse simulators, embodiments, and rollout modes. Existing benchmarks rely on fixed task sets or passive-video judges, which cannot generate new physics-verified tasks or reliably adapt them across incompatible model interfaces--where subtle setup or conversion errors can bias evaluation scores. Meanwhile, prior motion metrics discretize rollouts: action-chunk metrics require explicit action heads and matched control rates, whereas frame judges and 2D tracks cannot recover continuous action trajectories or separate path errors from timing errors. We present WorldOlympiad 2.0, pairing a self-evolving evaluation harness with Continuous Action Evaluation (CAE) on WorldOlympiad's three-track framework. Unlike policy agents that optimize task execution, our harness runs and safeguards the evaluation itself: it synthesizes physics-checked canonical references, adapts them to native rollout interfaces, scores the resulting rollouts, and evolves by turning diagnosed failures into regression-tested updates to its tools, skills, and persistent records under frozen scoring rules. CAE recovers continuous action trajectories directly from RGB videos without action heads or aligned frame rates to score speed-invariant path fidelity and time-aligned velocity-vector fidelity. We evaluate five models on 500 cases each from a pool of 1,100, for 2,500 rollouts in total. LingBot-VA leads the shared dual-arm set, whereas GR00T's simulator-executed rollouts score highly overall yet lowest on CAE--showing that visual ratings can mask severe trajectory errors. Newly collected real-robot demonstrations and rollout videos are included in the supplementary material.
+
+评估具身世界模型需要评估物理合理性、3D几何以及在各种模拟器、具身和 rollout 模式下的指令对齐行为。现有的基准依赖于固定的任务集或被动式视频评判，它们无法生成经过物理验证的新任务，也无法在不兼容的模型接口之间可靠地进行适配——在这种情况下，细微的设置或转换误差可能会导致评估得分出现偏差。与此同时，先前的运动指标将 rollout 离散化：动作片段指标需要明确的动作头和匹配的控制速率，而帧判别器和 2D 轨迹则无法恢复连续的动作轨迹，也无法将路径误差与时间误差区分开来。我们推出了WorldOlympiad 2.0，将自我演化的评估工具与连续动作评估（CAE）相结合，应用于WorldOlympiad的三轨道框架。与优化任务执行的策略代理不同，我们的评估工具运行并保障评估本身：它合成经过物理学验证的规范参考，将其适配到原生 rollout 接口，对由此产生的 rollout 进行评分，并在评分规则固定的情况下，通过将诊断出的缺陷转化为对其工具、技能和持久化记录的回归测试更新来实现演进。CAE 直接从 RGB 视频中恢复连续动作轨迹，无需动作头或对齐的帧率，即可对速度不变的路径保真度和时间对齐的速度矢量保真度进行评分。我们从1,100个案例中各抽取500个，对5个模型进行评估，共计2,500次 rollout，
+
+</details>
+
+---
+
+## 6. Navigation Code World Model: Decoupling Semantic Path Planning from Visual Rendering / 导航代码世界模型：将语义路径规划与视觉渲染解耦
+
+**Date**: 2026-11-30 | **arXiv**: [2611.41729v1](http://arxiv.org/abs/2611.41729v1) | **PDF**: [Link](http://arxiv.org/pdf/2611.41729v1)
+
+**Categories**: cs.RO, cs.AI, cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Embodied navigation requires spatial reasoning to reach semantic goals, motivating world models that simulate future observations for planning. Yet current video world models often couple spatial state with visual appearance in pixel or latent rollouts, where mode collapse and limited cross-domain generalization remain persistent challenges. We introduce Navigation Code World Model (NavCWM), a training-free framework that decouples semantic path planning from visual rendering through executable 3D scene code. Given historical egocentric observations and a language instruction, its code front end synthesizes and visually refines a scene program against observed views before planning a collision-free path toward the instructed target. This code front end drives two interchangeable back ends: frozen video generators guided by structural proxies and 3D Gaussian Splatting for direct novel-view synthesis. In benchmark evaluation on Target-Bench, NavCWM lifts a frozen video renderer from 0.277 to 0.503 in weighted overall score, achieving state-of-the-art training-free performance and surpassing the fine-tuned reference. The same scene code and proxies also transfer zero-shot to two additional frozen video renderers with comparable results. Proxy ablations trace these gains to complete untextured 3D geometry rather than sparse landmarks, single-plane motion, or colored meshes. In real-world indoor and outdoor scenes, pairing executable spatial memory with Gaussian splatting outperforms episodic memory in long-horizon planning and enables instruction-driven data generation. To our knowledge, NavCWM is the first code world model for navigation, pointing toward interpretable, verifiable, and renderer-agnostic world representations for mobile robots.
+
+具身导航需要进行空间推理以实现语义目标，从而促使世界模型模拟未来的观测结果，以便进行规划。然而，当前的视频世界模型通常在像素或潜在展开中将空间状态与视觉外观耦合在一起，其中模式坍缩和有限的跨域泛化仍然是持续存在的挑战。我们推出了导航代码世界模型（NavCWM），这是一个无需训练的框架，通过可执行的3D场景代码将语义路径规划与视觉渲染解耦。在给定历史自我中心观察和语言指令的情况下，其代码前端会根据观察到的视图合成并可视化地优化场景程序，然后规划一条通往指定目标的无碰撞路径。该代码前端驱动两个可互换的后端：由结构代理引导的冻结视频生成器，以及用于直接合成新视角的3D高斯溅射。在Target-Bench上的基准评估中，NavCWM将冻结视频渲染器的加权总分从0.277提升至0.503，实现了最先进的无训练性能，并超越了经过微调的基准。相同的场景代码和代理还可以零样本迁移到另外两个冻结视频渲染器，并取得相当的结果。代理消融将这些提升归因于完整的无纹理3D几何体，而非稀疏的地标、单平面运动或彩色网格。在现实世界的室内和室外场景中，将可执行空间记忆与高斯溅射相结合，
+
+</details>
+
+---
+
+## 7. WB-RSI: Recursive Self-Improvement for Humanoid Whole-Body Manipulation through World-Model Planning and Active Perception / WB-RSI：通过世界模型规划和主动感知实现人形机器人全身操纵的递归自我改进
+
+**Date**: 2026-11-30 | **arXiv**: [2611.41697v1](http://arxiv.org/abs/2611.41697v1) | **PDF**: [Link](http://arxiv.org/pdf/2611.41697v1)
+
+**Categories**: cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Humanoid robots deployed for whole-body manipulation should improve from their own experience rather than wait for offline retraining. Achieving such recursive self-improvement (RSI) on humanoids requires accumulating and reusing verified experience across deployments, anticipating the physical consequences of whole-body actions before committing to them, and actively acquiring missing observations before contact. We present \textbf{WB-RSI}, an agentic self-evolving framework for humanoid loco-manipulation built around an evolving agentic harness that unifies experience memory, reusable skills, world-model planning, and active perception. During execution, an agentic orchestrator schedules skill reuse, predictive planning, active observation, and failure recovery over a shared whole-body command interface; between deployment rounds, verified successes, recoveries, and failure guards consolidate into memory and skills without updating model weights. World-model planning forecasts visual outcomes to select effective actions locally and offload routine foundation-model queries, while active perception coordinates body motions to bring initially unseen targets into view and verify task geometry before acting. In simulation, WB-RSI continually improves across deployment rounds, substantially boosting task completion while cutting foundation-model calls and token costs. On a physical Unitree G1 humanoid, WB-RSI achieves 90\% mean success across five whole-body loco-manipulation tasks, outperforming leading VLA, WAM, and agentic baselines.
+
+部署用于全身操纵的人形机器人应通过自身经验实现自我改进，而不是等待离线再训练。要在人形机器人上实现这种递归自我改进（RSI），需要跨部署积累和重用经过验证的经验，在执行全身动作之前预测其物理后果，并在接触之前主动获取缺失的观察信息。我们提出了\textbf{WB-RSI}，这是一个用于人形机器人行走与操纵的智能体自我进化框架，其核心是一个不断进化的智能体框架，将经验记忆、可复用技能、世界模型规划和主动感知统一起来。在执行过程中，智能体调度器通过共享的全身命令接口来调度技能复用、预测性规划、主动观察和故障恢复；在部署轮次之间，经过验证的成功、恢复和故障防护会整合到记忆和技能中，而无需更新模型权重。世界模型规划预测视觉结果，以便在本地选择有效的动作，并卸载例行的基础模型查询；而主动感知则协调身体动作，使最初未被看到的“目标”进入视野，并在采取行动之前验证任务几何形状。在模拟中，WB-RSI 在各轮部署中不断改进，显著提高了任务完成率，同时减少了对基础模型的调用和代币成本。在物理的 Unitree G1人形机器人上，WB-RSI在五项全身性行走-操纵任务中实现了90%的平均成功率。
+
+</details>
+
+---
+
+## 8. DELTA: Online Disturbance Learning for Cross-Track Vehicle Dynamics Prediction in Autonomous Racing / DELTA：用于横向车辆动力学预测的在线扰动学习，应用于自动驾驶赛车
+
+**Date**: 2026-11-30 | **arXiv**: [2611.41687v1](http://arxiv.org/abs/2611.41687v1) | **PDF**: [Link](http://arxiv.org/pdf/2611.41687v1)
+
+**Categories**: cs.RO, eess.SY
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+In autonomous racing, vehicle dynamics models are usually developed and fitted on track data. Afterwards, they are used on the same track or on another one. The latter case is more complex, especially when the type of the track changes. We test three different models, fitted on a road course, on a banked oval: a single-track physics model, the Deep Dynamics Model and a re-implementation of DynSSM. On the road course, the physics model is more accurate on the 2 s horizon than an extrapolation with constant velocities. This changes on the banked oval: here, all three are worse than the extrapolation. While driving, the car sees the error of each onestep prediction one sample later. We propose DELTA, an online layer which sorts these errors into a table over speed and lateral acceleration. Every prediction step adds the matching table value. It needs no offline training and about 30 lines of code. Furthermore, it is deployable with all three models we evaluate and lowers the 2 s error of the physics model and DynSSM by 60 to 66 %, that of DDM by 34 to 55 %. With DELTA, the physics single-track model comes close to the best learned model, about 8 % behind it at 2 s when fitted from neutral initial values, and it predicts 16 384 candidates over 2 s in about 10 ms on a GPU. The gain of DELTA is confirmed with data from another team and car, using the BETTY dataset. Using DELTA, all three models keep the car on track with improved predictions in a closed-loop simulation on unseen ovals.
+
+在自动驾驶赛车中，车辆动力学模型通常是根据赛道数据开发和拟合的。随后，这些模型在同一条赛道或另一条赛道上使用。后一种情况更为复杂，特别是在赛道类型发生变化时。我们在一条倾斜的椭圆形赛道上测试了三种不同的模型，这些模型是针对一条公路赛道拟合的：单轨物理模型、深度动力学模型和DynSSM的重新实现。在公路赛道上，物理模型在 2 秒预测范围内的准确性优于恒定速度的推算。在倾斜椭圆形赛道上，情况发生了变化：在这里，所有三种模型的效果都比外推法差。在驾驶过程中，赛车会在一个采样周期后看到每次单步预测的误差。我们提出了DELTA，这是一个在线层，将这些误差按速度和横向加速度归类到一个表中。每个预测步骤都会添加匹配的表值。它不需要离线训练，大约需要 30 行代码。此外，它可以与我们评估的所有三个模型一起部署，并将物理模型和DynSSM的2秒误差降低60%至66%，将DDM的误差降低34%至55%。使用 DELTA，物理单轨模型接近最佳学习模型，当从中性初始值拟合时，在 2 秒时落后约 8%，并且它在 GPU 上大约 10 毫秒内预测了 2 秒内的 16 384 个候选值。使用BETTY数据集，通过来自另一支车队和另一辆汽车的数据，证实了DELTA的增益。使用 DELTA，所有三个模型都能在未见过的闭环模拟中通过改进的预测使车辆保持在轨道上。
+
+</details>
+
+---
+
+## 9. RAAG: Training-Free Retrieval-Augmented Action Generation Guided by Gripper--Object Geometry from Successful Experience / RAAG：由成功经验中的夹持器-物体几何形状引导的免训练检索增强型动作生成
+
+**Date**: 2026-11-30 | **arXiv**: [2611.41672v1](http://arxiv.org/abs/2611.41672v1) | **PDF**: [Link](http://arxiv.org/pdf/2611.41672v1)
+
+**Categories**: cs.RO, cs.CV
+
+**Code**: https://github.com/JiaqiLi404/RAAG
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Vision-language-action (VLA) policies generate actions from current observations, which can be brittle under distribution shift due to the lack of reliable guidance about future interaction outcomes. World models provide such foresight by predicting future states, but add training or test-time cost. Retrieval offers a training-free alternative, yet memory-based methods often reuse recorded actions tied to the original scene geometry, while geometry-aware alternatives typically require heavier 3D perception. We observe that successful trajectories contain two distinct signals: a scene-specific motion path and the relative gripper--object geometry that defines successful interaction. The path may become invalid after scene and position changes, while the relative geometry can remain transferable and serve as a future target even in unseen cases. Based on this insight, we propose RAAG, a training-free framework that augments frozen VLAs with future targets retrieved from successful memories. RAAG retrieves geometrically compatible experience using gripper--object relations, retargets successful relations to the current scene, and gates guidance by policy risk and retrieval reliability. The frozen VLA still determines how to reach these targets, avoiding brittle action reuse. Across five benchmarks, two simulators, and a real robot, RAAG substantially improves frozen VLAs under distribution shifts, raising OpenVLA-OFT's success rate from 24.0% to 69.6% on ManiSkill3 OOD. These gains come with modest inference overhead of 38.6% additional latency on a single GPU and only 3.0 ms on dual GPUs, where retrieval runs in parallel with VLA inference. Code and data are available at https://github.com/JiaqiLi404/RAAG
+
+视觉-语言-动作（VLA）策略根据当前观察结果生成动作，但由于缺乏关于未来交互结果的可靠指导，这些策略在分布偏移的情况下可能表现脆弱。世界模型通过预测未来状态来提供这种前瞻性，但会增加训练或测试时间的成本。检索提供了一种无需训练的替代方案，但基于记忆的方法通常会重复使用与原始场景几何体相关的记录动作，而几何感知型替代方案通常需要更强的3D感知能力。我们观察到，成功的轨迹包含两种截然不同的信号：特定于场景的运动路径，以及定义成功交互的夹持器与物体之间的相对几何关系。场景和位置发生变化后，路径可能失效，而相对几何关系则可以保持可迁移性，即使在未见过的情形下也能作为未来目标。基于这一见解，我们提出了RAAG，这是一个无需训练的框架，通过从成功记忆中检索的未来目标来增强冻结的VLA。RAAG 使用夹爪-物体关系检索几何上兼容的经验，将成功的关系重新映射到当前场景，并根据策略风险和检索可靠性来控制引导。冻结的VLA仍然决定如何实现这些目标，避免脆弱的动作复用。在五个基准、两个模拟器和一台真实机器人上，RAAG 在分布偏移的情况下显著提升了冻结 VLA 的性能，将 OpenVLA-OFT 在 ManiSkill3 OOD 上的成功率从 24.0% 提高到 69.6%。这些
+
+</details>
+
+---
+
+## 10. HoloMotion-2 Technical Report / HoloMotion-2技术报告
+
+**Date**: 2026-11-30 | **arXiv**: [2611.41643v1](http://arxiv.org/abs/2611.41643v1) | **PDF**: [Link](http://arxiv.org/pdf/2611.41643v1)
+
+**Categories**: cs.RO, cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Achieving general purpose humanoid control requires moving beyond rigid, single format tracking interfaces to serve diverse upstream systems, from teleoperators and motion planners to high level embodied agents. This calls for a universal wholebody controller capable of executing any command spanning spatially and temporally sparse pose targets, task level goals, and ultimately multimodal instructions such as natural language. However, mapping such under-specified commands to physically viable whole body motion is severely under constrained and multimodal. Toward this vision, we present HoloMotion2, a generative behavior foundation model trained in two stages. First, we train a sparse prior and latent routed Mixture of Experts (MoE) state action flow policy via behavior cloning and DAgger, distilling dense demonstrations to handle spatial and temporally sparse commands. Second, we perform physical post training via closed loop RL with a differentiable world model, eliminating sample likelihood estimation by back propagating multistep reward gradients directly through the learned dynamics and the flow solver. As a result, a single controller seamlessly executes both dense motion sequences and sparse task commands. Across major general motion tracking benchmarks, including HumanTracker and MotionChallenge, world model optimization improves tracking success by over 50% over supervised imitation and achieves state of the art performance over published baselines. Real-world deployments on Unitree G1 across diverse downstream tasks further demonstrate its physical robustness and generalization. Our code and model will be released soon.
+
+要实现通用人形机器人控制，就需要超越僵化的单一格式跟踪接口，以服务于各种上游系统，从遥操作器和运动规划器到高级具身智能体。这需要一个通用的全身控制器，能够执行任何命令，涵盖空间和时间上稀疏的姿态目标、任务级目标，以及最终像自然语言这样的多模态指令。然而，将此类欠具体指令映射到物理上可行的全身运动，其约束条件严重不足且具有多模态性。为了实现这一愿景，我们推出了HoloMotion2，这是一个分两个阶段训练的生成式行为基础模型。首先，我们通过行为克隆和DAgger训练一个稀疏先验和潜在路由的混合专家（MoE）状态-动作流策略，提炼密集示范，以处理空间和时间上稀疏的指令。其次，我们通过具有可微世界模型的闭环强化学习进行物理后训练，通过直接在所学动态和流求解器中反向传播多步奖励梯度，消除了样本似然估计。因此，单个控制器可以无缝执行密集型运动序列和稀疏型任务指令。在包括HumanTracker和MotionChallenge在内的主要通用运动跟踪基准中，世界模型优化将跟踪成功率较监督模仿提高了50%以上，并在已发布的基准上实现了最先进的性能。真实世界
+
+</details>
+
+---
+
+## 11. Ninety-Six Percent Correct: What an Evaluator's Agreement with Reality Guarantees About Decision Regret / 96% 的正确率：评估者与现实的一致性对决策后悔的保障作用
+
+**Date**: 2026-11-30 | **arXiv**: [2611.41627v1](http://arxiv.org/abs/2611.41627v1) | **PDF**: [Link](http://arxiv.org/pdf/2611.41627v1)
+
+**Categories**: cs.LG, cs.RO, stat.ML
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Simulators, world models, translation metrics and language-model judges stand in for expensive real outcomes. Their agreement with those outcomes is usually reported as one correlation, and read as license to choose: SIMPLER's repository offers its simulator, validated by a correlation and a mean maximum rank violation (MMRV), as a source of metrics for checkpoint selection. We ask what that number guarantees about the decisions made with the evaluator: which policy to use on each task (routing), and which policy to deploy (deployment). A statistic's guarantee is the largest regret, the real success rate lost against the best choice, that any evaluator with the reported value could cause. First, with many policies a correlation is vacuous: with K policies, it guarantees anything only if 1-r^2 < 2.92/K. None of the 51 correlations printed in eleven robot-evaluation papers guarantees routing within five points of the best. The highest, .995, cannot rule out a loss of 14.4 points. In four larger audits, 766 of 798 correlations are vacuous. Second, the MMRV, which robot papers already report, has a guarantee linear in its value. On every published table we examine, its routing guarantee computed from that table is never looser than the correlation's. As an evaluator's Gaussian errors of size sigma shrink, the correlation's guarantee from its value falls like sigma, while the expected regret and the MMRV's expected guarantee are at most of order sigma^2. Third, no statistic that only compares policies within tasks can, from its value alone, certify which policy to deploy, even at its perfect value. An evaluator can order the policies correctly on every task and still deploy the worst one. Deployment also needs each policy's mean. We propose a validation card that lists what to publish, and release a library that turns a reported number into the regret it allows.
+
+模拟器、世界模型、翻译指标和语言模型评判器可以替代成本高昂的真实结果。它们与这些结果的一致性通常被报告为一个相关性，并被解读为选择的依据：SIMPLER 的代码库提供其模拟器，该模拟器通过相关性和平均最大排名违背率 (MMRV) 进行验证，作为检查点选择的指标来源。我们想知道，这个数字对于使用评估器所作出的决策有何保证：在每个任务上使用哪种策略（路由），以及部署哪种策略（部署）。统计数据的保证是最大的遗憾，即与最佳选择相比损失的实际成功率，任何具有所报告值的评估器都可能造成这种损失。首先，在存在多种策略的情况下，相关性是空洞的：对于 K 种策略，只有当 1-r^2 < 2.92/K 时，相关性才能保证任何结果。在 11 篇机器人评估论文中列出的 51 个相关性中，没有一个能够保证路由与最佳结果的差距在 5 分以内。最高的0.995也无法排除损失14.4分的可能性。在四项规模较大的审计中，798个相关系数中有766个是空洞的。其次，机器人论文中已经报告的MMRV具有与其值成线性关系的保证。在我们审查的每个已发表的表格中，根据该表格计算出的路由保证绝不会比相关系数的保证更宽松。随着评估者大小为σ的高斯误差缩小，相关性从其值中获得的保证会像σ一样下降，而预期遗憾和MMRV的预期保证最多为σ^2级。第三，没有哪项统计量
+
+</details>
+
+---
+
+## 12. GOLeWM: Learning Object-Centric World Models with Joint Global and Slot Prediction / GOLeWM：通过联合全局和槽位预测学习以对象为中心的世界模型
+
+**Date**: 2026-11-30 | **arXiv**: [2611.41536v1](http://arxiv.org/abs/2611.41536v1) | **PDF**: [Link](http://arxiv.org/pdf/2611.41536v1)
+
+**Categories**: cs.CV, cs.LG
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Joint-Embedding predictive architectures (JEPAs) provide an efficient framework for learning world models by predicting how latent representations change in response to actions. In many such models, the learned representation summarizes the scene, leaving individual entities and interactions implicit. Object-centric encoders make individual objects explicit, but often rely on image or feature reconstruction during training. In this work, we introduce GOLeWM (Global and Object-centric LeWorldModel), a framework that jointly learns object-centric representations and their action-conditioned dynamics from pixels without reconstruction or pretraining. GOLeWM trains a shared object-centric encoder with two predictive branches. The global branch aggregates object representations into a scene embedding and predicts how it changes, with SIGReg discouraging collapse. The object-level branch predicts how entities evolve, allowing planning directly in object space. We benchmark GOLeWM on four visual-control environments, achieving a mean success rate of 92.9%, exceeding the averages for LeWorldModel (79.8%), Sub-JEPA (86.1%), and DINO-WM (84.8%).
+
+联合嵌入式预测架构（JEPA）通过预测潜在表征如何随动作而变化，为学习世界模型提供了一个高效的框架。在许多此类模型中，所学习的表征对场景进行总结，使单个实体和交互作用处于隐式状态。以对象为中心的编码器使单个对象显式化，但通常在训练过程中依赖于图像或特征重建。在本文中，我们介绍了GOLeWM（全局和以对象为中心的LeWorldModel），这是一个框架，能够从像素中联合学习以对象为中心的表征及其受动作条件约束的动态，而无需重建或预训练。GOLeWM 训练一个具有两个预测分支的共享对象中心编码器。全局分支将对象表示聚合为场景嵌入，并预测其变化方式，同时使用SIGReg来抑制坍缩。对象级分支预测实体如何演变，从而可以直接在对象空间中进行规划。我们在四个视觉控制环境中对GOLeWM进行了基准测试，取得了92.9%的平均成功率，超过了LeWorldModel（79.8%）、Sub-JEPA（86.1%）和DINO-WM（84.8%）的平均水平。
+
+</details>
+
+---
+
+## 13. Interpreting Driving World Models with Spatial Block-Sparse Features / 使用空间块稀疏特征解释驱动世界模型
+
+**Date**: 2026-11-30 | **arXiv**: [2611.41523v1](http://arxiv.org/abs/2611.41523v1) | **PDF**: [Link](http://arxiv.org/pdf/2611.41523v1)
+
+**Categories**: cs.CV, cs.AI, cs.LG, cs.RO, eess.SY
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Driving world models (DWMs) unify scene prediction and action generation, but their internal representations remain opaque. Dictionary-based mechanistic interpretability (MI), including Sparse Autoencoders (SAEs), can disentangle language-model activations into interpretable concepts. However, visual driving scenes lack standardised object and relational descriptions that can be linked consistently to dictionary units. We introduce Ego-centric Attributed Road Scene Graph (EARS-Graph), a traceable scene graph representation that grounds dictionary units in spatial entities and quantifies relational fidelity. Extracting spatially coherent concepts remains challenging: Block-Sparse Featurisers (BSFs) group correlated directions into multi-dimensional blocks, but reconstruct tokens independently without coupling object representations across neighbouring tokens. We therefore propose Spatial Block-Sparse Featurisers (spatialBSF), which pairs spatial decoding across neighbouring tokens with residual refinement, updating block selection and coefficients from reconstruction error. We evaluate spatialBSF on NAVSIM across three frozen DWMs: DriveWAM, SimWAM, and DriveLaW. We also contribute multi-layer activation datasets and trained SAE and BSF checkpoints, paired with EARS-Graph semantic references and evaluation code, to support future research on mechanistic interpretability of DWMs. Our eleven-task EARS benchmark evaluates dictionary-unit localisation and the accessibility of relations and object states. spatialBSF achieves the highest mean activation reconstruction fidelity, while EARS rankings vary by dataset and readout. Finally, interventions on spatialBSF blocks shortlisted using EARS-Graph prevent simulated at-fault collisions in two selected SimWAM fitting scenes.
+
+驾驶世界模型（DWM）将场景预测和动作生成统一起来，但其内部表征仍然不透明。基于词典的机械可解释性（MI）（包括稀疏自编码器（SAE））可以将语言模型的激活分解为可解释的概念。然而，视觉驾驶场景缺乏能够与字典单元一致关联的标准化对象和关系描述。我们引入了以自我为中心的属性化道路场景图（EARS-Graph），这是一种可追溯的场景图表示方法，将字典单元与空间实体相联系，并量化关系忠实度。提取空间上连贯的概念仍然具有挑战性：块稀疏特征提取器（BSF）将相关方向分组为多维块，但会独立重建标记，而不会将相邻标记之间的对象表示耦合起来。因此，我们提出了空间块稀疏特征化器（spatialBSF），它将相邻标记的空间解码与残差精化相结合，并根据重建误差更新块选择和系数。我们在三个冻结的DWM（DriveWAM、SimWAM和DriveLaW）上，对NAVSIM的spatialBSF进行了评估。我们还提供了多层激活数据集以及经过训练的SAE和BSF检查点，并附有EARS-Graph语义参考和评估代码，以支持未来对DWM的机制可解释性研究。我们的十一项任务EARS基准评估了字典单元的定位以及
+
+</details>
+
+---
+
+## 14. WMem: Learning to Remember by Modeling Memory Dynamics with World Models / WMem：通过世界模型模拟记忆动态来学习记忆
+
+**Date**: 2026-11-30 | **arXiv**: [2611.41270v1](http://arxiv.org/abs/2611.41270v1) | **PDF**: [Link](http://arxiv.org/pdf/2611.41270v1)
+
+**Categories**: cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Large language model (LLM) agents require persistent memory for extended interactions, yet existing memory-update methods struggle to preserve useful information reliably. Heuristic strategies may discard valuable memories, while learning-based approaches discover update policies through trial-and-error feedback. Even successful policies can mistakenly remove important information during individual updates, with such errors going unnoticed when the discarded memories happen not to be needed for downstream answers. Without assessing memory changes at each update, methods struggle to provide fine-grained feedback for reliable memory evolution. To address these challenges, we introduce WMem, a framework that learns memory-update policies through world modeling and step-level predictive feedback. WMem comprises three complementary components: World Modeling for Memory Dynamics, Step-Level Predictive Feedback, and Memory Damage Check. The Memory World Model shares parameters with the policy and predicts whether information will be preserved, revised, or absent after the next update, using supervision from observed trajectories. Step-Level Predictive Feedback leverages prediction accuracy to guide the policy toward more appropriate update decisions for individual memory units, weighting guideline scores by the likelihood of observed memory dynamics. Memory Damage Check assesses changes against dialogue evidence and penalizes unsupported revisions, unjustified omissions, and loss of contextual conditions. Experiments on PersonaMem, PrefEval, and PersonaBench demonstrate substantial overall improvements over strong baselines across extended interaction histories and noisy contexts.
+
+大型语言模型（LLM）代理需要持久性记忆才能进行长时间的交互，但现有的记忆更新方法难以可靠地保留有用的信息。启发式策略可能会丢弃有价值的记忆，而基于学习的方法则通过试错反馈来发现更新策略。即使是成功的策略，在单次更新过程中也可能误删重要信息，而当被丢弃的记忆恰好在下游回答中用不到时，此类错误便不会被察觉。如果不评估每次更新时的记忆变化，这些方法就难以提供细粒度的反馈，从而实现可靠的记忆演化。为了应对这些挑战，我们推出了WMem，这是一个通过世界建模和步级预测反馈来学习记忆更新策略的框架。WMem 由三个相辅相成的组件构成：用于记忆动态的世界建模、步级预测反馈和记忆损坏检查。记忆世界模型与策略共享参数，并利用来自观察轨迹的监督来预测在下一次更新后信息是否会被保留、修订或缺失。步骤级预测反馈利用预测准确性来指导策略，为单个记忆单元做出更合适的更新决策，并根据观察到的记忆动态的似然性对指导分数进行加权。记忆损伤检查根据对话证据评估变化，并对无依据的修订、不合理的遗漏和丢失进行惩罚。
+
+</details>
+
+---
+
+## 15. ReCal-VLA: Sample-Efficient VLA Reinforcement Learning via Replay-Calibrated World-Model Mixing / ReCal-VLA：通过回放校准的世界模型混合实现样本高效的VLA强化学习
+
+**Date**: 2026-11-30 | **arXiv**: [2611.41252v1](http://arxiv.org/abs/2611.41252v1) | **PDF**: [Link](http://arxiv.org/pdf/2611.41252v1)
+
+**Categories**: cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Reinforcement learning (RL) inside learned world models (WMs) can post-train vision-language-action (VLA) policies with less physical interaction. However, WM-only training can exploit visual and dynamics prediction errors, degrading transfer to simulators and physical robots. Hybrid training with environment rollouts curbs this exploitation, yet still requires deciding how strongly WM rollouts should influence policy updates and how much environment interaction to retain. We introduce ReCal-VLA, a Replay-Calibrated hybrid group-relative policy optimization (GRPO) method for VLA post-training that answers both questions. Under GRPO, a reward offset shared within a group cancels, but discrepancies in relative outcomes still distort the advantages used for policy updates. We therefore normalize advantages separately for environment and WM groups and scale WM advantages by a WM advantage weight, which sets the contribution of each WM rollout independently of the sampling proportion. At the end of each training stage, ReCal-VLA replays recorded environment actions through the WM at no interaction cost. Regressing environment advantages on WM advantages sets the WM advantage weight, and the reverse regression, which measures how much environment signal the WM recovers, sets the next stage's environment fraction. A per-task allocation then directs environment rollouts toward tasks whose groups still have mixed outcomes. On four LIBERO suites, ReCal-VLA improves mean success by 7.6 points over WM-only training and uses 43% fewer simulator trajectories than simulator-only training at comparable success. On real-world cloth folding, it matches a fixed mixture with 45% fewer robot episodes and comes within 2 points of robot-only training with 72% fewer.
+
+在已学习的世界模型（WM）内部进行强化学习（RL）可以在较少的物理交互下对视觉-语言-动作（VLA）策略进行后训练。然而，仅使用WM的训练可能会利用视觉和动态预测误差，从而降低向模拟器和实体机器人的迁移效果。采用环境rollout的混合训练可以遏制这种利用，但仍需要确定WM rollout应在多大程度上影响策略更新，以及应保留多少环境交互。我们推出了ReCal-VLA，这是一种用于VLA后训练的回放校准混合组相对策略优化（GRPO）方法，可以解决这两个问题。在GRPO下，组内共享的奖励偏移量会被抵消，但相对结果的差异仍会扭曲用于策略更新的优势。因此，我们对环境组和WM组的优势分别进行归一化，并使用WM优势权重对WM优势进行缩放，该权重独立于采样比例来设定每个WMrollout的贡献。在每个训练阶段结束时，ReCal-VLA 通过 WM 重放记录的环境动作，且不产生交互成本。对WM优势进行环境优势回归可设定WM优势权重，而反向回归（用于衡量WM恢复的环境信号量）则可设定下一阶段的环境比例。然后，按任务分配将环境 rollout 指向其组仍有混合结果的任务。在四个LIBERO套件上，ReCal-VLA将平均成功率提高了7.6
+
+</details>
+
+---
+
+## 16. ForeSay: Reading World-Model Predictions with Language / ForeSay：用语言解读世界模型预测
+
+**Date**: 2026-11-30 | **arXiv**: [2611.41120v1](http://arxiv.org/abs/2611.41120v1) | **PDF**: [Link](http://arxiv.org/pdf/2611.41120v1)
+
+**Categories**: cs.CV, cs.AI, cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Goal-image planners built on action-conditioned world models score each predicted outcome by its feature distance to a goal image. For a frozen V-JEPA 2-AC predictor, we ask what changes when its predicted features are compared with the same goal image in another space, and whether sentences can then take the place of goal images. To answer both questions, we map these features into SigLIP's image-text space with ForeSay, a head trained on demonstration frames without text or task-outcome labels. In rearranged LIBERO layouts, a held object must go into a basket without displacing the basket or other objects, and every planner receives a release point above the basket. A planner guided only by distance to this point places no object safely. With the same final goal image, safe placement rises from 35.6% in raw features to 70.1% after projection. On raw features, changing the distance metric or pooling does not close this gap. Raw distance restricted to obstacle patches recovers contact information that whole-frame distance dilutes. In the projected space, scoring the predictions with phrases fixed before testing separates the basket relations reached by candidates executed from new states. Target sentences written by a VLM from the current frame reach 84.1% safe placement without any goal image. Staged goal images, which require a prior execution in the same layout, reach 86.4%.
+
+基于行动条件世界模型的目标图像规划器根据每个预测结果与目标图像的特征距离对其进行评分。对于一个冻结的V-JEPA 2-AC预测器，我们想知道当将其预测的特征与另一个空间中的同一目标图像进行比较时，会发生什么变化，以及句子是否可以替代目标图像。为了回答这两个问题，我们使用 ForeSay 将这些特征映射到 SigLIP 的图像-文本空间中，ForeSay 是一个在没有文本或任务-结果标签的演示帧上训练的头部。在重新排列的LIBERO布局中，被拿起的物体必须放入篮子中，且不能移动篮子或其他物体，每个规划器都会在篮子上方得到一个释放点。仅以到该点的距离为指导的规划器无法安全地放置任何物体。对于相同的最终目标图像，安全放置的比例从原始特征中的35.6%提高到投影后的70.1%。在原始特征上，改变距离度量或池化并不能弥合这一差距。仅限于障碍物补丁的原始距离可恢复被全帧距离稀释的接触信息。在投影空间中，使用测试前固定的短语对预测进行评分，可以将从新状态执行的候选体达到的篮子关系区分开来。由 VLM 根据当前帧撰写的目标句子在没有任何目标图像的情况下达到了 84.1% 的安全放置率。分阶段目标图像需要在同一布局中先期执行，其安全放置率达到86.4%。
+
+</details>
+
+---
+
+## 17. GOALPOST: Where Does the Planning Gain from Test-Time Adaptation Come From? / 目标：测试时适应性带来的规划收益来自哪里？
+
+**Date**: 2026-11-30 | **arXiv**: [2611.41101v1](http://arxiv.org/abs/2611.41101v1) | **PDF**: [Link](http://arxiv.org/pdf/2611.41101v1)
+
+**Categories**: cs.CV, cs.AI, cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Test-time adaptation, a gradient step on recent prediction errors after each replan, raises the success of latent world models at reaching goals by 25.4 points on PushObj. One explanation is that the adapted model better predicts how the outcome changes with the action. However, on the planner's candidates, its predictions improve mostly in a shared shift, a change common to all candidates, and barely in how they differ between candidates. Under a latent goal-reaching cost, this shift has the same effect as moving the goal. GOALPOST, our closed-loop diagnostic, adds this shift to the frozen model or removes it from the adapted one. On PushObj, adding the shift recovers 94% of the gain and removing it leaves little. Random shifts of the same norm do not help, and negating the shift hurts. We apply GOALPOST across learning rates, success criteria, search budgets, update objectives, three world models and two adaptation codebases. Adding the shift helps in every setting where adaptation does. Removing it shows that in some settings other parts of the update also contribute. Therefore, planning gains can come mostly from the shared shift, which is equivalent to re-aiming the planner at every replan. The shared shift also tracks how planning gains change with search.
+
+测试时自适应是一种在每次重新规划后对最近的预测误差进行的梯度更新，它使潜在世界模型在PushObj上实现目标的成功率提高了25.4分。一种解释是，经过适配的模型能够更好地预测结果如何随行动而变化。然而，对于规划器的候选方案，其预测的改善主要体现在共同的偏移上，即所有候选方案都具有的共同变化，而在候选方案之间的差异方面几乎没有改善。在潜在的达成目标成本下，这种偏移与移动目标具有相同的效果。GOALPOST是我们的闭环诊断方法，它将这种偏移添加到冻结模型中，或从自适应模型中移除这种偏移。在PushObj上，添加偏移可恢复94%的增益，而移除偏移则几乎没有增益。同一范式的随机偏移无济于事，而抵消偏移则会产生不利影响。我们在学习率、成功标准、搜索预算、更新目标、三个世界模型和两个自适应代码库中应用了GOALPOST。在所有适应性有帮助的设置中，添加偏移都有帮助。将其移除表明，在某些设置中，更新的其他部分也有所贡献。因此，规划收益主要来自共享的偏移，这相当于在每次重新规划时重新调整规划器的目标。共享的偏移还会跟踪规划收益如何随着搜索而变化。
+
+</details>
+
+---
+
+## 18. Dexify: Dexterous Hand-Object Retargeting Made Easy with a Differentiable World Model / Dexify：借助可微分世界模型轻松实现灵巧的“手-物体”重定向
+
+**Date**: 2026-11-30 | **arXiv**: [2611.41056v1](http://arxiv.org/abs/2611.41056v1) | **PDF**: [Link](http://arxiv.org/pdf/2611.41056v1)
+
+**Categories**: cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Data for dexterous robot hands is scarce. Human hand-object interactions are a promising source: they are easy to collect at scale from egocentric video. But existing methods for converting them into robot data either ignore physics or are inefficient, requiring per-clip optimization or costly model-free reinforcement learning. We present Dexify, one policy that turns recorded human hand-object interactions into physically feasible robot-hand trajectories in simulation, making them a more practical source of dexterous-hand data. The policy is trained by backpropagating through a differentiable world model. Both networks see the object through its geometry relative to the hand (the world model through the hand-object contact geometry, the policy through object inputs relative to each hand). One mirrored module serves both hands, letting single-hand clips train the same weights that bimanual clips use. We train it on 37 h of references with 3,406 objects, 84% of them reconstructed from egocentric video. In about 15 hours on one GPU, it converts 69.4% of its training clips and 51.0% of zero-shot clips with unseen objects into robot trajectories. It outperforms a recent open-source state-of-the-art tracker with less than half of its training compute (15 vs. 34 GPU-hours), making dexterous-hand data generation easier to scale.
+
+灵巧机器人手的数据很少。人类手与物体的交互是一个有前景的数据来源：它们很容易从第一人称视角视频中大规模采集。但是，将它们转换为机器人数据的现有方法要么忽视物理学，要么效率低下，需要对每个片段进行优化，或者需要成本高昂的无模型强化学习。我们推出了Dexify，这是一种策略，可在模拟中将记录的人手与物体之间的交互转换为物理上可行的机器人手轨迹，使其成为更实用的灵巧手数据来源。该策略通过可导世界模型进行反向传播训练。两个网络都通过物体相对于手的几何形状来“看到”物体（世界模型通过手-物体接触几何形状来“看到”物体，策略通过相对于每只手的物体输入来“看到”物体）。一个镜像模块同时为双手服务，使单手片段能够训练与双手片段相同的权重。我们使用37小时的参考数据对其进行训练，其中包含3,406个物体，84%的物体是从以自我为中心的视频中重建的。在一个GPU上运行约15小时后，它将69.4%的训练片段和51.0%的包含未见物体的零样本片段转换为机器人轨迹。它优于最近一款开源的先进跟踪器，且其训练计算量不到后者的二分之一（15 GPU小时对34 GPU小时），从而使灵巧手数据生成更容易扩展。
+
+</details>
+
+---
+
+## 19. Reading Uncertainty from Frozen World Models for Visual Planning / 从冻结世界模型中读取不确定性以进行视觉规划
+
+**Date**: 2026-11-30 | **arXiv**: [2611.41027v1](http://arxiv.org/abs/2611.41027v1) | **PDF**: [Link](http://arxiv.org/pdf/2611.41027v1)
+
+**Categories**: cs.RO, cs.CV, cs.LG
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+A frozen visual world model makes one deterministic prediction for each candidate action, and this prediction is imperfect. Two candidates can therefore look equally successful in the prediction, but one may fail. A cost that scores only the predicted outcome cannot tell them apart. For example, a coordinate keypoint cost can rank a grasp that leaves a block on the table above one that lifts it. We train a readout network on rollouts of the frozen model. Given a prediction, it outputs a heatmap of where each query point will actually be. We rank candidates by the overlap between predicted and goal heatmaps. This gives CEM a more discriminative optimization signal where point costs are flat. Neither the world model nor the planner is changed. Our analysis shows that a point readout loses two kinds of information. It ties candidates that differ only in their probability of success, and near the goal it ignores how dispersed the prediction is. The heatmap overlap cost keeps both. In a block-lifting task, it succeeds in 86.3% of episodes, compared with 59.8% for the coordinate keypoint cost and 73.5% when the same heatmaps are scored by their peaks. It also has the highest average success rate on PushT, Wall and PointMaze with DINO-WM and DDP-WM.
+
+冻结的视觉世界模型对每个候选动作做出一个确定性预测，而这种预测并不完美。因此，两个候选动作在预测中可能看起来同样成功，但其中一个可能会失败。只对预测结果进行评分的成本无法区分它们。例如，坐标关键点成本可以将使积木留在桌子上的抓取动作排在将积木提起动作之上。我们在冻结模型的 rollout 上训练一个读出网络。给定一个预测，它会输出一个热图，显示每个查询点实际所在的位置。我们根据预测热图和目标热图之间的重叠情况对候选方案进行排名。这为CEM提供了更具判别性的优化信号，在这种情况下，点成本是平坦的。世界模型和规划器都没有改变。我们的分析表明，点读出会丢失两种信息。它将仅在成功概率上存在差异的候选解视为相同，并且在接近目标时，它会忽略预测的分散程度。热图重叠成本则保留了这两类信息。在“抬起方块”任务中，它在86.3%的片段中取得成功，而坐标关键点成本为59.8%，当相同的热图按峰值评分时为73.5%。在使用DINO-WM和DDP-WM的情况下，它在PushT、Wall和PointMaze上的平均成功率也最高。
+
+</details>
+
+---
+
+## 20. Four Logged Interactions for Control of New Shapes: A Frozen Vision-Language Model Meets Latent World Models / 用于控制新形状的四次记录交互：冻结的视觉-语言模型与潜在世界模型相遇
+
+**Date**: 2026-11-30 | **arXiv**: [2611.41017v1](http://arxiv.org/abs/2611.41017v1) | **PDF**: [Link](http://arxiv.org/pdf/2611.41017v1)
+
+**Categories**: cs.CV, cs.LG, cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+We study how a frozen vision-language model uses a small record of physical experience to control objects beyond those in the record. PREP turns four logged action sequences into forecasting exchanges with outcome feedback, freezes the transcript, and reuses it for direct goal-image control. On 350 PushObj episodes, adding this record to Claude Opus 5.5 raises success from 12.9% to 65.4%, with unchanged weights and control queries. On three shapes excluded from task-specific data, success reaches 62.7%, versus 14.7-28.7% for DINO-WM, LeWM, and JEPA-WM trained on 20,000 trajectories. The strongest world model remains competitive on training shapes: 63.0% versus PREP's 67.5%. Thus useful control already emerges from logged transitions, with the full practice record performing best. A seven-photograph instantiation on a Franka arm achieves 10/20 successes versus 7/20 without the record and 11/20 for V-JEPA 2-AC; identical-input replay localizes the benefit to lateral action commands.
+
+我们研究了冻结的视觉-语言模型如何使用少量物理经验记录来控制记录之外的对象。PREP将四个记录的动作序列转换为带有结果反馈的预测交互，冻结记录，并将其重复用于直接的目标图像控制。在350个PushObj片段中，将此记录添加到Claude Opus 5.5中，成功率从12.9%提高到65.4%，且权重和控制查询保持不变。对于未包含在任务特定数据中的三种形状，成功率达到62.7%，而使用20,000条轨迹训练的DINO-WM、LeWM和JEPA-WM的成功率则为14.7%-28.7%。最强大的世界模型在训练形状上仍具有竞争力：63.0%，而PREP为67.5%。因此，有用的控制已经从记录的转换中显现出来，完整的实践记录表现最佳。在Franka机械臂上进行的七张照片实例化实现了10/20的成功率，而没有记录时的成功率为7/20，V-JEPA 2-AC的成功率为11/20；相同输入的重放将益处归因于横向动作命令。
+
+</details>
+
+---
+
+## 21. Measuring the Planner in Latent World Model Evaluation / 在潜在世界模型评估中衡量规划器
+
+**Date**: 2026-11-30 | **arXiv**: [2611.41001v1](http://arxiv.org/abs/2611.41001v1) | **PDF**: [Link](http://arxiv.org/pdf/2611.41001v1)
+
+**Categories**: cs.CV, cs.AI, cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Latent world models such as DINO-WM, DDP-WM, and JEPA-WMs are ranked by how often planning with them succeeds on Push-T, Wall, and PointMaze, yet a failed episode may be the planner's rather than the model's. We bound the planner's share: a planner that uses only the model, its cost, and the evaluation budget can only avoid failures that the model does not force. Such a planner follows from how these models are trained. They read actions in blocks of five, and their training actions vary mostly from block to block, while the released cross-entropy method (CEM) samples every action independently, giving the block means one fifth of its exploration. Rate-matched CEM searches one decision per block, with no parameter. It succeeds more often in all nine model-benchmark settings, and its results exceed the best official ones on every benchmark. The bound places 55% of the reported failures with the search (38% at 95% confidence). Interpolated plans and late refinement keep the gain, and colored noise does not reproduce it on Push-T and Wall. Over 22 settings that include four further world models and gradient-based planning, held decisions never lower success significantly; the one significant loss, under a planner that executes single samples, is traced to plans that leave the training range.
+
+DINO-WM、DDP-WM和JEPA-WM等潜在世界模型是根据在Push-T、Wall和PointMaze上使用它们进行规划的成功频率来排名的，但失败的片段可能是规划器的原因，而不是模型的原因。我们限定了规划器的责任范围：如果规划器仅使用模型、其成本和评估预算，则只能避免模型未强制导致的失败。这样的规划器源于这些模型的训练方式。它们以五个为一组来读取动作，其训练动作主要因组而异，而发布的交叉熵方法（CEM）则独立地对每个动作进行采样，这意味着每个组只占其探索的五分之一。速率匹配的CEM在每个块中搜索一个决策，不使用任何参数。在所有九个模型基准设置中，它成功的频率更高，并且在每个基准上的结果都优于最佳的官方结果。该界限将55%的报告失败归因于搜索（在95%置信度下为38%）。插值计划和后期优化能够保持增益，而有色噪声在Push-T和Wall上无法重现这一增益。在包括另外四个世界模型和基于梯度的规划在内的22个设置中，保留决策从未显著降低成功率；唯一一次显著损失发生在执行单个样本的规划器下，其原因可追溯到超出训练范围的计划。
+
+</details>
+
+---
+
+## 22. Coarse Intent, Fine Physics: Returning Latent Forecasts to a Planning Agent / 粗略意图，精细物理：将潜在预测返回给规划代理
+
+**Date**: 2026-11-30 | **arXiv**: [2611.40988v1](http://arxiv.org/abs/2611.40988v1) | **PDF**: [Link](http://arxiv.org/pdf/2611.40988v1)
+
+**Categories**: cs.CV, cs.AI, cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+A visual agent can decide which side of an object to push and which way it should turn, but it may misjudge where contact will actually carry the object. A learned world model predicts that motion, yet it is usually consulted only through an optimiser's cost, out of the agent's sight. We instead return the model's forecasts to the agent. A correspondence readout turns the frozen world model's predicted features into the motion of points the agent marks on the object, drawn over the current image with a cloud of nearby outcomes; the agent revises its actions and commits exactly the plan it previewed. On whole-trajectory Push-T, a GPT-6 Astra agent solves 10 and 12 of 21 tasks unaided in two deployments. With previews and no optimiser it solves 16 and 21; paired by task, it gains 9 and loses 3 in the first deployment and gains 9 and loses 0 in the second, and all three variants of the tool improve on the bare agent in both. Image-cost MPC seeded with the same agent's proposal solves 3 and 5. On the plans the agent commits, the median step-5 forecast error against simulator ground truth is about 5 pixels with previews alone and 7 with refinement, and wider clouds go with larger errors. The agent supplies coarse intent; the world model, read through correspondence, supplies fine physics.
+
+视觉智能体可以决定推物体的哪一侧以及物体应该朝哪个方向转动，但它可能会误判接触点实际上会将物体带到哪里。经过学习的世界模型可以预测这种运动，但通常只有通过优化器的成本才能参考该模型，而这在智能体的视野之外。相反，我们将模型的预测结果返回给智能体。对应读出将冻结世界模型的预测特征转换为智能体在物体上标记的点位运动，这些点位在当前图像上绘制，并伴随着一系列邻近结果的云图；智能体将修改其动作，并严格执行其预览的计划。在全轨迹Push-T中，GPT-6 Astra智能体在两次部署中在无人辅助的情况下解决了21项任务中的10项和12项。在使用预览且不使用优化器的情况下，它解决了16个和21个任务；按任务配对，在第一次部署中，它解决了9个任务，未解决3个任务；在第二次部署中，它解决了9个任务，未解决0个任务；该工具的所有三个变体在两次部署中都优于不使用工具的智能体。使用同一智能体的提议作为种子的图像成本MPC解决了3个和5个任务。在智能体执行的计划中，仅使用预览时，第5步预测与模拟器真实值相比的中位数误差约为5像素，使用优化时约为7像素，云越宽，误差越大。智能体提供粗略的意图；世界模型通过对应读取提供精细的物理信息。
+
+</details>
+
+---
+
+## 23. FlowOpt Policy: Learning to Optimize Actions with Flows / FlowOpt 策略：学习通过流优化行动
+
+**Date**: 2026-11-30 | **arXiv**: [2611.40804v1](http://arxiv.org/abs/2611.40804v1) | **PDF**: [Link](http://arxiv.org/pdf/2611.40804v1)
+
+**Categories**: cs.LG, cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Model-based planning requires repeatedly solving complex non-convex optimization problems over action sequences. Sampling-based optimizers are most commonly used, yet their handcrafted updates cannot exploit structure shared across planning instances. From a complementary perspective, expressive generative policies produce action sequences directly without optimizing them over the planning horizon using a predictive model. We bridge these two paradigms by introducing FlowOpt Policy, which casts the optimization of action sequences as a learned transport problem. Rather than reweighting candidates and resampling from a proposal, or generating actions directly, a learned flow iteratively transports the candidate population based on its rollout evaluations. Our framework is theoretically grounded in a splitting of the Wasserstein gradient flow of a free energy over action populations. The resulting proximal step defines flow-matching targets using candidates obtained by a higher-budget optimizer from the populations FlowOpt Policy encounters, enabling self-supervised training without demonstration data. The same formulation also motivates attention over the population, allowing each candidate's update to depend on the others' locations and rollout costs. We further show that classical methods such as MPPI and CEM emerge as special cases of this mechanism. Across physics-based and learned world-model tasks, FlowOpt Policy outperforms both handcrafted and learned sampling-based planners, and generalizes better than state-conditioned generative policies to unseen objectives, as it learns how to optimize rather than what to output.
+
+基于模型的规划需要反复求解作用于动作序列的复杂非凸优化问题。基于采样的优化器最为常用，但其手工设计的更新无法利用规划实例之间共有的结构。从互补的角度来看，表达性生成策略直接生成动作序列，而无需使用预测模型在规划时域内对它们进行优化。我们通过引入FlowOpt策略来弥合这两种范式，该策略将动作序列的优化视为一个经过学习的运送问题。所学习的流不会重新对候选解进行加权并从提议中重新采样，也不会直接生成动作，而是根据其 rollout 评估结果，迭代地转移候选解群体。我们的框架在理论上基于对作用群体自由能的Wasserstein梯度流进行分解。由此产生的近端步骤使用高预算优化器从FlowOpt策略遇到的群体中获得的候选解来定义流匹配目标，从而实现无需示范数据的自监督训练。同样的公式还促使对样本集合给予关注，使每个候选解的更新取决于其他候选解的位置和 rollout 成本。我们进一步表明，MPPI和CEM等经典方法是该机制的特例。在基于物理和基于学习的世界模型任务中，FlowOpt Policy的性能优于手工和基于学习的采样方法。
+
+</details>
+
+---
+
+## 24. Accelerating Inference in Diffusion and Flow-Matching Models: A Cross-Task Survey from Sampling to System Execution / 加速扩散和流匹配模型中的推理：从采样到系统执行的跨任务综述
+
+**Date**: 2026-11-30 | **arXiv**: [2611.40667v1](http://arxiv.org/abs/2611.40667v1) | **PDF**: [Link](http://arxiv.org/pdf/2611.40667v1)
+
+**Categories**: cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Diffusion and flow-matching models generate images, video, audio, 3D content, world models, and text, but iterative inference is costly. Fewer model evaluations or sparser attention often yield smaller end-to-end gains than their computational savings suggest, and methods that work well in one task may transfer poorly to another. This survey reviews over 300 methods and organizes acceleration for continuous models into five categories: sampling and trajectory optimization, efficient attention and sparsity, caching and computation reuse, model compression and low-precision computation, and system optimization and parallel execution. We examine how these methods reduce model evaluations, per-step computation, memory traffic, communication, and scheduling overhead, and assess their adaptation requirements and trade-offs among quality, latency, and memory. We extend the analysis to diffusion language models (dLLMs), where bidirectional attention allows committed token representations to evolve across rounds, and review parallel commitment, selective state reuse, speculative verification, and specialized serving. Across tasks, structural dependencies determine which approximations preserve properties such as temporal coherence in video and geometric fidelity in 3D. The pipeline's critical path, including decoding and communication, determines realized speedups. Reliable evaluation therefore requires explicit baselines, matched workloads, clear timing boundaries, and task-specific quality criteria. We also examine how errors interact when optimizations are combined and identify open challenges in joint computation allocation, cross-task transfer, hardware-aware serving, and reliable parallel progress for long-horizon, real-time, and multimodal generation.
+
+扩散模型和流匹配模型可以生成图像、视频、音频、3D 内容、世界模型和文本，但迭代推理的成本很高。较少的模型评估或更稀疏的注意力通常带来的端到端收益小于其计算节省所暗示的收益，在某项任务中表现良好的方法可能在另一项任务中表现不佳。本综述回顾了300多种方法，并将连续模型的加速方法归纳为五大类：采样和轨迹优化、高效注意力与稀疏性、缓存和计算复用、模型压缩与低精度计算，以及系统优化与并行执行。我们研究了这些方法如何减少模型评估、每步计算、内存流量、通信和调度开销，并评估了它们的适配要求以及在质量、延迟和内存之间的权衡。我们将分析扩展到扩散语言模型（dLLM），其中双向注意力使已提交的标记表示能够在多轮中演变，并综述了并行提交、选择性状态重用、推测性验证和专用服务。在各种任务中，结构性依赖关系决定了哪些近似方法能够保留某些特性，例如视频中的时间连贯性和3D中的几何保真度。管道的关键路径，包括解码和通信，决定了实现的加速效果。因此，可靠的评估需要明确的基准、匹配的工作负载、清晰的时间边界以及任务特定的
+
+</details>
+
+---
+
+## 25. SupplyChain-JEPA: Pretraining a Predictive World Model for Supply Chain Operations / SupplyChain-JEPA：为供应链运营预训练一个预测性世界模型
+
+**Date**: 2026-11-30 | **arXiv**: [2611.40608v1](http://arxiv.org/abs/2611.40608v1) | **PDF**: [Link](http://arxiv.org/pdf/2611.40608v1)
+
+**Categories**: cs.AI, cs.LG, math.OC
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Supply chain decisions depend on operating conditions that records show in part. Stockouts censor demand, tracking reports arrive late, and order logs record the plan that was executed. Within a specific application, recovering the missing information is costly, and logs do not contain the outcomes of actions that were not taken. Other processes and simulators often record what a specific application hides. Combining these sources calls for one model. We propose SupplyChain-JEPA, a predictive world model pretrained on operational datasets and simulators. A common record format, which uses concepts from operations management, stores each value with its observation status and the time it became available. Following the joint-embedding predictive architecture, the State component learns to predict withheld current and future information under masks that follow real information gaps. The Dynamics component learns from paired simulator branches how the state changes under a candidate order. We apply our trained SupplyChain-JEPA model to three decisions: demand recovery under stockouts, early ranking of shipment risk, and replenishment-plan choice. Pretraining excludes the data of these decisions. On each decision, our system performs better than a conventional baseline.
+
+供应链决策取决于记录部分显示的运营条件。缺货会掩盖需求，跟踪报告会延迟送达，订单日志会记录已执行的计划。在特定应用程序中，恢复缺失的信息成本高昂，且日志不包含未采取行动的结果。其他流程和模拟器通常会记录特定应用程序隐藏的内容。要将这些来源结合起来，就需要一个模型。我们提出了SupplyChain-JEPA，这是一个在运营数据集和模拟器上进行预训练的预测性世界模型。一种常见的记录格式，采用运营管理中的概念，将每个值及其观测状态和可用时间一同存储。根据联合嵌入式预测架构，状态组件学会了在遵循真实信息缺口的掩码下预测被隐藏的当前和未来信息。动态组件从成对的模拟器分支中学习状态在候选订单下的变化情况。我们将训练好的SupplyChain-JEPA模型应用于三项决策：缺货情况下的需求恢复、发货风险的早期排序以及补货计划的选择。预训练不包括这些决策的数据。在每项决策中，我们的系统表现都优于传统的基准。
+
+</details>
+
+---
+
+## 26. Understanding the Impact of Tolerance Threshold in Automated GPU Kernel Optimization / 了解容差阈值对自动化 GPU 内核优化的影响
+
+**Date**: 2026-11-30 | **arXiv**: [2611.40607v1](http://arxiv.org/abs/2611.40607v1) | **PDF**: [Link](http://arxiv.org/pdf/2611.40607v1)
+
+**Categories**: cs.LG, cs.DC, cs.SE
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+GPU kernel optimization is increasingly driven by standardized benchmarks and autonomous kernel agents. To assess correctness, these benchmarks and agents commonly use differential testing, accepting an optimized kernel when its outputs remain within a predefined tolerance threshold of the reference outputs. However, how discrepancies accepted by these tests affect model behavior during inference remains poorly understood. In this paper, we investigate this question through real kernel replacements and controlled perturbations. We first integrate 1,160 published optimized kernel implementations from CUDA-L1 and the KernelBench leaderboard into 13 real-world models across three numerical precisions. Across 2,739 replacement evaluations, 55.28% produce at least one output change. Although accuracy changes are usually small, 11 evaluations incur accuracy drops greater than 50%. In the most severe case, Gemma-4-E4B's accuracy on MMLU falls from 67.0% to 5.5%. We then conduct 6,928 controlled perturbation evaluations to examine how numerical discrepancies affect model behavior. The effects depend on numerical precision, operator, and dataset. For Gemma-4-12B on MMLU in FP16, perturbations of the same magnitude change outputs for 73.6% of model inputs when applied to post_attention_rmsnorm, but cause no output changes when applied to lm_head. Our findings show that passing kernel-level tests does not prevent substantial and varied changes in model behavior. We hope our research findings can inspire the community to further explore correctness criteria in future kernel benchmarks and optimization agents.
+
+GPU内核优化日益受到标准化基准和自主内核代理的推动。为了评估正确性，这些基准和代理通常使用差分测试，当优化后的内核的输出保持在参考输出的预定义容差阈值范围内时，就接受该优化后的内核。然而，这些测试所接受的差异如何影响推理过程中的模型行为，目前仍不甚明了。在本文中，我们通过实际的内核替换和受控扰动来研究这个问题。我们首先将来自CUDA-L1和KernelBench排行榜的1,160个已发布的优化内核实现集成到13个真实模型中，涵盖三种数值精度。在 2,739 次替换评估中，55.28% 的评估至少产生一次输出变化。虽然准确性变化通常很小，但有11次评估的准确性下降幅度超过50%。在最严重的情况下，Gemma-4-E4B 在 MMLU 上的准确率从 67.0% 下降至 5.5%。然后，我们进行了6,928次受控扰动评估，以研究数值差异如何影响模型行为。影响取决于数值精度、算子和数据集。对于 FP16 中的 MMLU 上的 Gemma-4-12B，当应用于 post_attention_rmsnorm 时，相同幅度的扰动会改变 73.6% 模型输入的输出，但当应用于 lm_head 时，则不会导致输出发生变化。我们的研究结果表明，通过内核级测试并不能阻止模型行为发生显著且多样的变化。我们希望我们的研究
+
+</details>
+
+---
+
+## 27. StarCore: The Model that Dreams the Cybersecurity World / StarCore：梦想网络安全世界的模型
+
+**Date**: 2026-11-30 | **arXiv**: [2611.40560v1](http://arxiv.org/abs/2611.40560v1) | **PDF**: [Link](http://arxiv.org/pdf/2611.40560v1)
+
+**Categories**: cs.CR, cs.AI
+
+**Code**: https://github.com/metaordo/StarCore.
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+We present StarCore, a next-generation world model designed to extend the world-model paradigm to cybersecurity. Building upon the capabilities of learning multimedia data in the system world, including code, commands, traffic, and agent traces, StarCore adopts the technique of system state chain learning to significantly improve the performance of understanding and analyzing the dynamic data streams behind diverse network systems. To advance the model in dynamic systems, we implement a new state-chain learning framework for system data that models system states with diverse benign and malicious behaviors and introduces three state-chain supervised fine-tuning tasks for system-world understanding. Furthermore, we propose a novel RL framework based on GRPO algorithms with state-chain rewards that further improves the quality of understanding system state chains and reasoning for security analysis. Through these innovations, StarCore achieves state-of-the-art performance on state chain completion, prediction, and security analysis tasks. Most critically, StarCore demonstrates unprecedented capability in understanding dynamic real-world system information streams, surpassing traditional foundation models that rely on simple QA reasoning for cybersecurity. Code, models, and more information are available at https://github.com/metaordo/StarCore.
+
+我们隆重推出 StarCore，这是一款新一代世界模型，旨在将世界模型范式扩展到网络安全领域。StarCore 在系统世界中学习多媒体数据（包括代码、命令、流量和代理轨迹）的能力的基础上，采用系统状态链学习技术，显著提升了理解和分析各种网络系统背后动态数据流的性能。为了在动态系统中推进该模型，我们针对系统数据实施了一个新的状态链学习框架，该框架对具有各种良性行为和恶意行为的系统状态进行建模，并引入了三个状态链有监督微调任务，以实现对系统世界的理解。此外，我们提出了一种基于GRPO算法的新型RL框架，该框架具有状态链奖励，可进一步提高理解系统状态链和进行安全分析推理的质量。通过这些创新，StarCore 在状态链补全、预测和安全分析任务上实现了最先进的性能。最关键的是，StarCore 在理解动态的现实世界系统信息流方面展现出前所未有的能力，超越了依赖简单问答推理来进行网络安全的传统基础模型。代码、模型和更多信息请访问 https://github.com/metaordo/StarCore。
+
+</details>
+
+---
+
+## 28. LiND-JEPA: Structured Linear-Nonlinear Dynamics for Latent World Models / LiND-JEPA：用于潜在世界模型的结构化线性-非线性动力学
+
+**Date**: 2026-11-30 | **arXiv**: [2611.40543v1](http://arxiv.org/abs/2611.40543v1) | **PDF**: [Link](http://arxiv.org/pdf/2611.40543v1)
+
+**Categories**: cs.LG
+
+**Code**: https://github.com/shenhongxu123/LiND-JEPA.
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Joint-embedding predictive architectures (JEPAs) provide a framework for learning world models and planning from visual observations in the learned latent space. A key design choice is how to structure latent representations and model their temporal evolution during predictive rollouts. In this work, we introduce LiND-JEPA, which partitions the latent space into two jointly learned subspaces with Linear and Nonlinear Dynamics. An action-conditioned linear map predicts the evolution of one subspace, while a causal Transformer models history-dependent dynamics in the other. The two branches are trained jointly with a prediction loss and subspace-specific regularization to discourage representation collapse and reduce redundancy in the linear coordinates. Experiments on four image-goal control environments show higher average planning success than the evaluated baselines, particularly for distant goals. Ablation studies support the contributions of the predictive structure and subspace-specific regularization. The source code is available at https://github.com/shenhongxu123/LiND-JEPA.
+
+联合嵌入式预测架构（JEPA）提供了一个框架，用于在已学习的潜在空间中从视觉观测中学习世界模型并进行规划。一个关键的设计选择是如何构建潜在表示，并在预测性展开过程中对其时间演化进行建模。在本文中，我们介绍了LiND-JEPA，它将潜在空间划分为两个共同学习的子空间，分别具有线性动力学和非线性动力学。一个受动作条件约束的线性映射预测一个子空间的演化，而一个因果Transformer则对另一个子空间中依赖于历史的动态进行建模。这两个分支共同接受训练，采用预测损失和子空间特有正则化，以抑制表征坍缩并减少线性坐标中的冗余。在四个图像目标控制环境上进行的实验表明，与所评估的基线相比，平均规划成功率更高，对于遥远的目标尤其如此。消融研究证实了预测结构和子空间特定正则化的作用。源代码可在 https://github.com/shenhongxu123/LiND-JEPA 获取。
+
+</details>
+
+---
+
+## 29. Slow-Feature Goal Scoring for Planning and Steering Manipulation Policies with World Models / 使用世界模型进行规划和转向操纵策略的慢特征目标评分
+
+**Date**: 2026-11-30 | **arXiv**: [2611.40497v1](http://arxiv.org/abs/2611.40497v1) | **PDF**: [Link](http://arxiv.org/pdf/2611.40497v1)
+
+**Categories**: cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+End-to-end trained World models (WMs) with isotropic Gaussian regularisation yield latents effective for decoding scene-centric features but not for goal-planning, limiting the effectiveness of latent predictive control (MPC) for robotic manipulation. We show that latent distance is more useful for planning once projected into the slow latent space using a deterministic, label-free function. This post-training projection of latents improves MPC and allows test-time world model steering (WMS) of manipulation policies, which raises success by 7.2 percentage points across 15 policy-task pairs across two end-to-end WMs, improving 14 and degrading none. The same WMS method on raw latents gains 1.3 points and regresses 3 of 15 cells. On an equivalent frozen DINO-WM, WMS loses 6.8 and 8.5 percentage points on raw and slow latents, respectively.
+
+采用各向同性高斯正则化的端到端训练世界模型（WM）产生的潜在变量对于解码以场景为中心的特征是有效的，但对于目标规划则无效，这限制了潜在预测控制（MPC）在机器人操作方面的有效性。我们表明，使用确定性、无标签函数将潜在距离投影到慢速潜在空间后，该距离对于规划更有用。这种对隐变量的训练后投影改进了MPC，并实现了操纵策略的测试时世界模型转向（WMS），这在两个端到端WM的15个策略-任务对中将成功率提高了7.2个百分点，其中14个有所提升，没有一个出现下降。在原始隐变量上使用相同的WMS方法，得分提高了1.3个百分点，15个单元中有3个得分下降。在等效的冻结DINO-WM上，WMS在原始和慢速潜在变量上的表现分别下降了6.8和8.5个百分点。
+
+</details>
+
+---
+
+## 30. Myodyssey: A Muscle-Driven Motion Generalist Trained through a Differentiable Musculoskeletal World Model / Myodyssey：通过可微分的肌肉骨骼世界模型训练的肌肉驱动运动通用模型
+
+**Date**: 2026-11-30 | **arXiv**: [2611.40448v1](http://arxiv.org/abs/2611.40448v1) | **PDF**: [Link](http://arxiv.org/pdf/2611.40448v1)
+
+**Categories**: cs.RO, cs.LG
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Generalist motion-tracking policies trained on hundreds of hours of motion capture reproduce diverse human movements with humanoid robots and torque-driven characters. However, extending this capability to musculoskeletal models remains costly because of their more complex joint structures and muscle geometry, together with the need to control hundreds of redundant muscles. We present Myodyssey, a muscle-driven motion generalist for a 354-muscle full-body model, trained through a differentiable musculoskeletal world model. The world model computes muscle forces and joint torques analytically using a fitted surrogate of the muscle geometry and learns only the skeletal and contact dynamics from these torques, accelerating policy learning relative to an activation-input world model. The policy likewise observes its muscles through the joint torques, making its observation invariant to activation differences in the torque-null space that produce no net torque. Under the same effort penalty, this observation reduces excess muscle effort from 232 to 38%. Trained on 175 h of flat-ground motion, Myodyssey tracks 97.8% of the motions of 8 held-out subjects and all 108 test motions from KIT, an unseen dataset, under a 0.5 m tracking threshold. Further training on the full 182 h library with a local heightmap extends the policy to terrain, with 92 to 100% success on stairs, ramps, seats and box steps and 81% on KIT terrain, while retaining 98.2% flat-ground success. The flat-ground policy reaches about 90% validation success under the 0.5 m threshold after about 25 min, and both training stages run to early stopping in about 11 h on a single RTX PRO 6000 GPU. These results show that exploiting known muscle mechanics in both dynamics learning and policy observation enables efficient training of muscle-driven generalists with broad motion coverage and lower excess muscle effort.
+
+通用型运动跟踪策略通过数百小时的动作捕捉进行训练，能够使用人形机器人和扭矩驱动的角色再现各种各样的人类动作。然而，由于肌肉骨骼模型的关节结构和肌肉几何形状更为复杂，且需要控制数百块冗余肌肉，因此将这种能力扩展到肌肉骨骼模型仍然成本高昂。我们推出了Myodyssey，这是一款适用于354块肌肉全身模型的肌肉驱动运动通用模型，通过可微分的肌肉骨骼世界模型进行训练。世界模型使用拟合的肌肉几何形状替代物对肌肉力和关节扭矩进行解析计算，并仅从这些扭矩中学习骨骼和接触动力学，从而相对于激活输入世界模型加速了策略学习。该策略同样通过关节扭矩来观察其肌肉，使其观察结果不受扭矩零空间中激活差异的影响，因为这些差异不会产生净扭矩。在相同的用力惩罚下，这种观察将多余的肌肉用力从232%降低到38%。Myodyssey在175小时的平地运动上进行了训练，在0.5米的跟踪阈值下，跟踪了8名留存受试者的97.8%的运动，以及来自KIT（一个未见过的数据库）的所有108个测试运动。使用局部高度图对完整的182小时库进行进一步训练，将策略扩展到地形上，在楼梯、坡道、座椅和箱式台阶上的成功率为92%至100%，在KIT地形上的成功率为81%，同时保持98.2%的平地成功率。平地
+
+</details>
+
+---
+
+## 31. A Unified View of Distribution Shift in Machine Learning: From Classical Foundations to Foundation Models / 机器学习中分布偏移的统一视图：从经典基础到基础模型
+
+**Date**: 2026-11-30 | **arXiv**: [2611.40336v1](http://arxiv.org/abs/2611.40336v1) | **PDF**: [Link](http://arxiv.org/pdf/2611.40336v1)
+
+**Categories**: cs.LG, cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Distribution shift occurs when the data distribution changes between training and deployment. This survey unifies the terminology used to study distribution shift across classical machine learning, federated learning, foundation models, and world models. We connect a taxonomy of changes in the joint distribution of inputs and labels to causal assumptions that determine which shifts can be identified. We review methods for shift detection, correction, and performance estimation without target labels, and organize adaptation methods by what target information is available and when. We synthesize evidence that changes in the label distribution conditional on inputs dominate on the tabular benchmarks reviewed, and connect the taxonomy to anomaly, open-set, and out-of-distribution detection. For foundation models, we examine effective robustness, robust fine-tuning, and test-time adaptation. For world models, where an agent's actions shape the data it encounters, we bound model-based decision error in terms of a policy-induced density ratio and a horizon-dependent model error, and identify conditions under which interaction reveals dynamics shifts on the visited support. We summarize benchmarks and metrics, compare the scope of 27 existing surveys, and outline open research problems.
+
+当数据分布在训练和部署之间发生变化时，就会出现分布偏移。本综述统一了用于研究经典机器学习、联邦学习、基础模型和世界模型中分布偏移的术语。我们将输入和标签联合分布变化的分级体系与因果假设联系起来，这些因果假设决定了可以识别哪些偏移。我们综述了在没有目标标签的情况下进行漂移检测、校正和性能估算的方法，并根据可用的目标信息及其可用时间来归类适应方法。我们综合了各种证据，表明在所审阅的表格基准中，以输入为条件的标签分布变化占主导地位，并将分类法与异常、开放集和分布外检测联系起来。对于基础模型，我们研究了有效鲁棒性、鲁棒微调和测试时自适应。对于世界模型，其中智能体的行为塑造了其所遇到的数据，我们使用策略诱导的密度比和与时域相关的模型误差来界定基于模型的决策误差，并确定在哪些条件下交互会在已访问的支持上揭示动态漂移。我们总结了基准和指标，比较了27项现有综述的范围，并概述了未决的研究问题。
+
+</details>
+
+---
+
+## 32. Rethinking Planning Recovery in Quantized Latent World Models / 在量化潜在世界模型中重新思考规划恢复
+
+**Date**: 2026-11-30 | **arXiv**: [2611.40265v1](http://arxiv.org/abs/2611.40265v1) | **PDF**: [Link](http://arxiv.org/pdf/2611.40265v1)
+
+**Categories**: cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Low-bit weight quantization reduces the storage and transfer costs of latent world models for planning (LWM-P), but can substantially degrade their closed-loop planning performance. Yet the extent to which this degradation can be recovered across different world models remains unclear. Moreover, closed-loop success rates alone offer limited insight into the sources of planning degradation, motivating more controlled analysis of quantization-induced distortions. We first investigate recoverability through post-training calibration, showing that combining local reconstruction with global full-precision (FP) supervision can restore 4-bit weight-quantized (W4) planning performance to near-FP levels across diverse models and tasks. However, both the initial degradation and the effectiveness of recovery strategies vary substantially across architectures. To investigate these differences, we model measured quantization residuals and perform controlled distortion injection at different strengths and interfaces, together with cross-model transfer. Our controlled interventions reveal that mean squared prediction error alone cannot fully characterize planning sensitivity, as error location and distribution also influence closed-loop success. Cross-model distortion transfer further reveals that models with stronger W4 performance can be more sensitive to controlled perturbations, while those with poorer W4 performance can remain resilient, highlighting the distinct roles of distortion generation and planning tolerance.
+
+Low-bit weight quantization reduces the storage and transfer costs of latent world models for planning (LWM-P), but can substantially degrade their closed-loop planning performance. Yet the extent to which this degradation can be recovered across different world models remains unclear. Moreover, closed-loop success rates alone offer limited insight into the sources of planning degradation, motivating more controlled analysis of quantization-induced distortions. We first investigate recoverability through post-training calibration, showing that combining local reconstruction with global full-precision (FP) supervision can restore 4-bit weight-quantized (W4) planning performance to near-FP levels across diverse models and tasks. However, both the initial degradation and the effectiveness of recovery strategies vary substantially across architectures. To investigate these differences, we model measured quantization residuals and perform controlled distortion injection at different strengths and interfaces, together with cross-model transfer. Our controlled interventions reveal that mean squared prediction error alone cannot fully characterize planning sensitivity, as error location and distribution also influence closed-loop success. Cross-model distortion transfer further reveals that models with stronger W4 performance can be more sensitive to controlled perturbations, while those with poorer W4 performance can remain resilient, highlighting the distinct roles of distortion generation and planning tolerance.
+
+</details>
+
+---
+
+## 33. Holosoma-Tracker: Open, Reproducible, and Deployable Humanoid Whole-body Tracking / Holosoma-Tracker: Open, Reproducible, and Deployable Humanoid Whole-body Tracking
+
+**Date**: 2026-11-30 | **arXiv**: [2611.40248v1](http://arxiv.org/abs/2611.40248v1) | **PDF**: [Link](http://arxiv.org/pdf/2611.40248v1)
+
+**Categories**: cs.RO, cs.AI, cs.GR, cs.LG
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Whole-body motion trackers turn human motion into commands for humanoid robots, and have become a core tool for teleoperation and data collection. In this work, we present Holosoma-Tracker, an open, reproducible, and deployable whole-body tracker for the Unitree G1. Holosoma-Tracker is open, as it is trained exclusively on public motion data, about 850 hours from five datasets, and the tracker is released with its code, checkpoints, and evaluation protocol. It is reproducible, as a single fixed protocol evaluates our trackers and nine released baselines under the same conditions. It is deployable, as we evaluate it on the real robot, both under motion capture and in a teleoperation study across operators and tasks. Its local version, Holosoma-Local, supports high-throughput teleoperation with a high success rate on the tasks that we test. Its global version, Holosoma-Global, additionally observes the world pose of the robot, and, on hardware, reduces the root drift of the local trackers about tenfold with motion capture and fivefold with lidar-inertial odometry. Finally, the recipe is general, as it trains a tracker not only with PPO, but also with the off-policy FastSAC and with the world-model-based SuperMimic.
+
+Whole-body motion trackers turn human motion into commands for humanoid robots, and have become a core tool for teleoperation and data collection. In this work, we present Holosoma-Tracker, an open, reproducible, and deployable whole-body tracker for the Unitree G1. Holosoma-Tracker is open, as it is trained exclusively on public motion data, about 850 hours from five datasets, and the tracker is released with its code, checkpoints, and evaluation protocol. It is reproducible, as a single fixed protocol evaluates our trackers and nine released baselines under the same conditions. It is deployable, as we evaluate it on the real robot, both under motion capture and in a teleoperation study across operators and tasks. Its local version, Holosoma-Local, supports high-throughput teleoperation with a high success rate on the tasks that we test. Its global version, Holosoma-Global, additionally observes the world pose of the robot, and, on hardware, reduces the root drift of the local trackers about tenfold with motion capture and fivefold with lidar-inertial odometry. Finally, the recipe is general, as it trains a tracker not only with PPO, but also with the off-policy FastSAC and with the world-model-based SuperMimic.
+
+</details>
+
+---
+
+## 34. LiquidMPPI: Liquid Neural Networks for Model-Based Control of Aerial Robots / LiquidMPPI: Liquid Neural Networks for Model-Based Control of Aerial Robots
+
+**Date**: 2026-11-29 | **arXiv**: [2611.40124v1](http://arxiv.org/abs/2611.40124v1) | **PDF**: [Link](http://arxiv.org/pdf/2611.40124v1)
+
+**Categories**: cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Sampling-based quadrotor control requires repeated dynamics predictions, motivating compact models that balance predictive accuracy, computational efficiency, and tracking performance. We present LiquidMPPI, which embeds liquid neural dynamics within model predictive path integral (MPPI) control. Training combines structured excitation, MPPI-generated trajectories, and controller-in-the-loop data aggregation. We compare liquid time-constant (LTC) and closed-form continuous-time (CfC) networks with long short-term memory (LSTM) networks, neural ordinary differential equation models, and an analytical baseline, without deployment-specific retraining. CfC achieves the lowest mean aggressive-sine prediction errors across three hidden dimensions, while compact CfC and LTC support effective software-in-the-loop tracking under a shared controller. In hardware demonstrations, an eight-unit CfC predictor tracks all five nominal trajectories and achieves approximately 19% lower sine-tracking position root-mean-square error than LSTM. These results highlight liquid networks as effective compact rollout models and the importance of jointly evaluating prediction accuracy and closed-loop performance.
+
+Sampling-based quadrotor control requires repeated dynamics predictions, motivating compact models that balance predictive accuracy, computational efficiency, and tracking performance. We present LiquidMPPI, which embeds liquid neural dynamics within model predictive path integral (MPPI) control. Training combines structured excitation, MPPI-generated trajectories, and controller-in-the-loop data aggregation. We compare liquid time-constant (LTC) and closed-form continuous-time (CfC) networks with long short-term memory (LSTM) networks, neural ordinary differential equation models, and an analytical baseline, without deployment-specific retraining. CfC achieves the lowest mean aggressive-sine prediction errors across three hidden dimensions, while compact CfC and LTC support effective software-in-the-loop tracking under a shared controller. In hardware demonstrations, an eight-unit CfC predictor tracks all five nominal trajectories and achieves approximately 19% lower sine-tracking position root-mean-square error than LSTM. These results highlight liquid networks as effective compact rollout models and the importance of jointly evaluating prediction accuracy and closed-loop performance.
+
+</details>
+
+---
+
+## 35. Encoder-only Efficient UAV Control and Obstacle Avoidance through Environmental Dynamics and Epistemic Surprisal / Encoder-only Efficient UAV Control and Obstacle Avoidance through Environmental Dynamics and Epistemic Surprisal
+
+**Date**: 2026-11-29 | **arXiv**: [2611.40010v1](http://arxiv.org/abs/2611.40010v1) | **PDF**: [Link](http://arxiv.org/pdf/2611.40010v1)
+
+**Categories**: cs.RO, cs.AI, cs.CV, cs.LG
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Autonomous unmanned aerial vehicles (UAVs) that adaptively navigate dense environments face a fundamental trade-off between environmental awareness and computational efficiency. Although reactive, model-free reinforcement learning (RL) algorithms entail low-latency planning and suffer from a lack of predictability in the representation of environmental dynamics, resulting in black-box inference as well as unquantifiable state uncertainty. On the other hand, model-based RL algorithms often incur high computational overhead during both training and deployment. Moreover, both model-free and model-based RL require continuous re-planning at a high frequency, further worsening energy consumption and battery depletion. To address these challenges, we propose an efficient drone attitude planning framework driven by an encoder-only inference model: World-Dynamics-Based Planning (WDP). By removing the decoder entirely and optimizing the model directly using differentiable environmental objectives, our method reduces computational overhead while learning rich latent representations of the world. Furthermore, we introduce an efficient planning strategy that leverages the inferred environmental dynamics to compute an uncertainty quantity called epistemic surprisal. This enables event-triggered, on-demand re-planning, reducing the frequency of 'attitude command' inference while preserving flight stability in cluttered environments. Empirical results demonstrate that our method improves computational efficiency while maintaining competitive performance compared to state-of-the-art.
+
+Autonomous unmanned aerial vehicles (UAVs) that adaptively navigate dense environments face a fundamental trade-off between environmental awareness and computational efficiency. Although reactive, model-free reinforcement learning (RL) algorithms entail low-latency planning and suffer from a lack of predictability in the representation of environmental dynamics, resulting in black-box inference as well as unquantifiable state uncertainty. On the other hand, model-based RL algorithms often incur high computational overhead during both training and deployment. Moreover, both model-free and model-based RL require continuous re-planning at a high frequency, further worsening energy consumption and battery depletion. To address these challenges, we propose an efficient drone attitude planning framework driven by an encoder-only inference model: World-Dynamics-Based Planning (WDP). By removing the decoder entirely and optimizing the model directly using differentiable environmental objectives, our method reduces computational overhead while learning rich latent representations of the world. Furthermore, we introduce an efficient planning strategy that leverages the inferred environmental dynamics to compute an uncertainty quantity called epistemic surprisal. This enables event-triggered, on-demand re-planning, reducing the frequency of 'attitude command' inference while preserving flight stability in cluttered environments. Empirical results demonstrate that our method improves computational efficiency while maintaining competitive performance compared to state-of-the-art.
+
+</details>
+
+---
+
+## 36. Planning as Likelihood Evaluation: A Score-Based Theory of Joint-Embedding World Models / Planning as Likelihood Evaluation: A Score-Based Theory of Joint-Embedding World Models
+
+**Date**: 2026-11-29 | **arXiv**: [2611.39990v1](http://arxiv.org/abs/2611.39990v1) | **PDF**: [Link](http://arxiv.org/pdf/2611.39990v1)
+
+**Categories**: cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Joint-embedding world models predict the future in representation space, and a robot plans with them by scoring imagined outcomes against a goal. The score is written by hand: a distance between the latent rolled out to the horizon and the goal latent. It treats an implausible goal like a likely one, sees the goal at one fixed scale, accepts only image goals, and costs a rollout per candidate. We take a different view of the same model. Under denoising score matching, the predictor's objective at a goal bounds the negative log-likelihood of that goal under the candidate actions, and the hand-written distance is this bound's term at the highest noise level. Planning is then likelihood evaluation: one forward pass per candidate, with no rollout and no distance function. The noise level sets the resolution of the cost, the training horizon sets its range, and goals multiply, so an image, several views and a language instruction condition one energy. The same reading says how to train the predictor: predict the clean target at the noise levels where the actions are read. The resulting model, S-JEPA, plans CALVIN manipulation through a frozen video encoder from the instruction alone, completing 63% of the validation windows against 31% for the hand-written distance from a goal image. Where the actions leave the future undetermined, it reaches the goal in 0.86 of instances against 0.38. Read from the released navigation world model without training, the energy reaches the official rollout planner's error in a fortieth of its time, and on PointMaze it matches the DINO-WM planner in a sixteenth. On a real robot arm it completes 85 of 100 trials from a goal image against 60 for the hand-written distance, and 94 from typed instructions.
+
+Joint-embedding world models predict the future in representation space, and a robot plans with them by scoring imagined outcomes against a goal. The score is written by hand: a distance between the latent rolled out to the horizon and the goal latent. It treats an implausible goal like a likely one, sees the goal at one fixed scale, accepts only image goals, and costs a rollout per candidate. We take a different view of the same model. Under denoising score matching, the predictor's objective at a goal bounds the negative log-likelihood of that goal under the candidate actions, and the hand-written distance is this bound's term at the highest noise level. Planning is then likelihood evaluation: one forward pass per candidate, with no rollout and no distance function. The noise level sets the resolution of the cost, the training horizon sets its range, and goals multiply, so an image, several views and a language instruction condition one energy. The same reading says how to train the predictor: predict the clean target at the noise levels where the actions are read. The resulting model, S-JEPA, plans CALVIN manipulation through a frozen video encoder from the instruction alone, completing 63% of the validation windows against 31% for the hand-written distance from a goal image. Where the actions leave the future undetermined, it reaches the goal in 0.86 of instances against 0.38. Read from the released navigation world model without training, the energy reaches the official rollout planner's error in a fortieth of its time, and on PointMaze it matches the DINO-WM planner in a sixteenth. On a real robot arm it completes 85 of 100 trials from a goal image against 60 for the hand-written distance, and 94 from typed instructions.
+
+</details>
+
+---
+
+## 37. Persistence Floors: What Copying the Last Frame Already Scores in World-Model Evaluation / Persistence Floors: What Copying the Last Frame Already Scores in World-Model Evaluation
+
+**Date**: 2026-11-29 | **arXiv**: [2611.39709v1](http://arxiv.org/abs/2611.39709v1) | **PDF**: [Link](http://arxiv.org/pdf/2611.39709v1)
+
+**Categories**: cs.LG, cs.CV, cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+World models are routinely evaluated by how closely their predictions match the future: latent error, variance explained, LPIPS and SSIM of decoded frames. Every such number has a trivial reference that is rarely reported, which is the score obtained by copying the most recent observation forward. We measure this persistence floor on four released world models: DINO-WM, an independent retrain of it, JEPA-WM and LeWM. Each is scored with its own code, on its own validation split, with prediction and floor computed in one pass. The floor is high, and copying alone clears an absolute 0.5 threshold in 28 of 38 (model, environment, read-out) cells. Within a single checkpoint, the choice among three read-outs of the same visual latent moves the floor by 0.55 to 1.37, depending on model and environment. Across three independently trained models on one encoder family, the floors agree to within 0.005 when read per dimension and 0.03 when read per patch, so the floor is fixed by the encoder, the data and the read-out before any predictor is trained. We report lift = (v - floor)/(ceiling - floor), which for variance explained is the mean-square-error skill score against persistence. We prove that lift is invariant to the read-out's normalization and confirm it on public checkpoints: between two read-outs the raw score of an untrained predictor moves by up to 1.86, while its lift moves by less than 2x10^-4. We also place the floor beside published tables. DINO-WM's own LPIPS and SSIM beat copying by a wide margin, while all four PushT LPIPS baselines in the same table score worse than copying the previous frame.
+
+World models are routinely evaluated by how closely their predictions match the future: latent error, variance explained, LPIPS and SSIM of decoded frames. Every such number has a trivial reference that is rarely reported, which is the score obtained by copying the most recent observation forward. We measure this persistence floor on four released world models: DINO-WM, an independent retrain of it, JEPA-WM and LeWM. Each is scored with its own code, on its own validation split, with prediction and floor computed in one pass. The floor is high, and copying alone clears an absolute 0.5 threshold in 28 of 38 (model, environment, read-out) cells. Within a single checkpoint, the choice among three read-outs of the same visual latent moves the floor by 0.55 to 1.37, depending on model and environment. Across three independently trained models on one encoder family, the floors agree to within 0.005 when read per dimension and 0.03 when read per patch, so the floor is fixed by the encoder, the data and the read-out before any predictor is trained. We report lift = (v - floor)/(ceiling - floor), which for variance explained is the mean-square-error skill score against persistence. We prove that lift is invariant to the read-out's normalization and confirm it on public checkpoints: between two read-outs the raw score of an untrained predictor moves by up to 1.86, while its lift moves by less than 2x10^-4. We also place the floor beside published tables. DINO-WM's own LPIPS and SSIM beat copying by a wide margin, while all four PushT LPIPS baselines in the same table score worse than copying the previous frame.
+
+</details>
+
+---
+
+## 38. Pose Estimation for Peg Insertion from Proprioceptive and Haptic Feedback via Learned Contact-Conditional Measurement Models / Pose Estimation for Peg Insertion from Proprioceptive and Haptic Feedback via Learned Contact-Conditional Measurement Models
+
+**Date**: 2026-11-29 | **arXiv**: [2611.39633v1](http://arxiv.org/abs/2611.39633v1) | **PDF**: [Link](http://arxiv.org/pdf/2611.39633v1)
+
+**Categories**: cs.RO, cs.LG
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Prior work presented a learnable physics-based predictive model of contact dynamics, and demonstrated its use as a dynamics model for model-predictive control in peg insertion, assuming prior knowledge of the socket pose. This article extends that method with contact-conditional probabilistic prediction and investigates its role as a measurement model. The extended model predicts end-effector motion and wrench readings together with their full covariance conditioned on the contact state. These predictions are then used to calculate the likelihoods of the measurements within a particle filter. Trained only on random interaction data, the model transfers to search and insertion trajectories on the real hardware: the estimator using the trained model achieves a sub-millimeter position error, outperforming the system-identified MuJoCo model. We also found that the predicted covariance is adaptive to the contact state, and improves the robustness of the estimation, especially when using the wrench measurements alone.
+
+Prior work presented a learnable physics-based predictive model of contact dynamics, and demonstrated its use as a dynamics model for model-predictive control in peg insertion, assuming prior knowledge of the socket pose. This article extends that method with contact-conditional probabilistic prediction and investigates its role as a measurement model. The extended model predicts end-effector motion and wrench readings together with their full covariance conditioned on the contact state. These predictions are then used to calculate the likelihoods of the measurements within a particle filter. Trained only on random interaction data, the model transfers to search and insertion trajectories on the real hardware: the estimator using the trained model achieves a sub-millimeter position error, outperforming the system-identified MuJoCo model. We also found that the predicted covariance is adaptive to the contact state, and improves the robustness of the estimation, especially when using the wrench measurements alone.
+
+</details>
+
+---
+
+## 39. SE-JEPA: Self-Evolving Latent World Models / SE-JEPA: Self-Evolving Latent World Models
+
+**Date**: 2026-11-29 | **arXiv**: [2611.39434v1](http://arxiv.org/abs/2611.39434v1) | **PDF**: [Link](http://arxiv.org/pdf/2611.39434v1)
+
+**Categories**: cs.AI, cs.RO
+
+**Project**: https://celveen.github.io/SE-JEPA-Page.  <details><summary><b>Abstract / 摘要</b></summary>
+
+We propose SE-JEPA, a framework that turns deployment experience into reusable predictive knowledge, enabling world models to learn continually under recurring environmental changes. The method decouples fast within-episode adaptation from cross-episode learning, building predictive capabilities by replaying observed interaction trajectories rather than directly inheriting episode-specific weight updates. SE-JEPA automatically groups predictively compatible trajectories into predictive domains and trains a separate slow predictor for each domain in a fixed representation space. Prediction errors guide experience selection and predictor validation, while current interactions determine which predictor to use for planning. The framework requires neither predefined domain labels nor domain-switch signals and supports both gradient-based and sampling-based planners. Experiments show that SE-JEPA improves test success over AdaJEPA by 15.4-17.1 percentage points on unseen PushObj shapes during pretraining and 15.9-18.7 points on PushT visual shifts. In a repeated-goal stream spanning 14 shape and visual conditions, online success increases from 65.3% to 75.5% over five deployment rounds. Furthermore, with DINO-WM as the backbone, a predictor trained through a single consolidation pass reduces Chamfer distance by 47% on rope instances excluded from learning, without within-episode adaptation. These results demonstrate that SE-JEPA not only corrects current predictions but also enables world models to continually improve subsequent planning. Project Website: https://celveen.github.io/SE-JEPA-Page.
+
+We propose SE-JEPA, a framework that turns deployment experience into reusable predictive knowledge, enabling world models to learn continually under recurring environmental changes. The method decouples fast within-episode adaptation from cross-episode learning, building predictive capabilities by replaying observed interaction trajectories rather than directly inheriting episode-specific weight updates. SE-JEPA automatically groups predictively compatible trajectories into predictive domains and trains a separate slow predictor for each domain in a fixed representation space. Prediction errors guide experience selection and predictor validation, while current interactions determine which predictor to use for planning. The framework requires neither predefined domain labels nor domain-switch signals and supports both gradient-based and sampling-based planners. Experiments show that SE-JEPA improves test success over AdaJEPA by 15.4-17.1 percentage points on unseen PushObj shapes during pretraining and 15.9-18.7 points on PushT visual shifts. In a repeated-goal stream spanning 14 shape and visual conditions, online success increases from 65.3% to 75.5% over five deployment rounds. Furthermore, with DINO-WM as the backbone, a predictor trained through a single consolidation pass reduces Chamfer distance by 47% on rope instances excluded from learning, without within-episode adaptation. These results demonstrate that SE-JEPA not only corrects current predictions but also enables world models to continually improve subsequent planning. Project Website: https://celveen.github.io/SE-JEPA-Page.
+
+</details>
+
+---
+
+## 40. Online World-Model-Boosted Planning for Multi-Agent Quadruped Soccer / Online World-Model-Boosted Planning for Multi-Agent Quadruped Soccer
+
+**Date**: 2026-11-29 | **arXiv**: [2611.39423v1](http://arxiv.org/abs/2611.39423v1) | **PDF**: [Link](http://arxiv.org/pdf/2611.39423v1)
+
+**Categories**: cs.RO, cs.MA
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Learning coordinated behaviors in multi-agent systems remains challenging due to delayed scoring events, strong inter-agent coupling, and large joint action spaces, which make model-free exploration highly sample-inefficient. We study this problem in multi-quadruped robot soccer, which is a representative and commonly-used benchmark. Specifically, each robot selects among pretrained repositioning, dribbling, and kicking skills together with continuous command parameters while competing against mobile opponents through self-play. We propose an online model-based multi-agent reinforcement learning framework in which model predictive control (MPC) method serves as a continually improving training-time teacher for decentralized high-level policies. A skill-level world model is learned online from self-play transitions and used by an MPC to optimize hybrid skill selection and continuous skill parameters. To compensate for the limited planning horizon, a learned centralized value function provides long-term guidance during action evaluation. The resulting MPC decisions are subsequently distilled into decentralized high-level policies for efficient execution. This creates a closed-loop learning process in which evolving policies generate increasingly relevant data for world-model learning, while the improving model provides progressively stronger planning targets for policy optimization. Experiments against model-free Multi-Agent Proximal Policy Optimization (MAPPO) and ablations show that the proposed method improves environment sample efficiency and overall policy performance. The project website is available at https://anonymous.4open.science/w/skills2strategy
+
+Learning coordinated behaviors in multi-agent systems remains challenging due to delayed scoring events, strong inter-agent coupling, and large joint action spaces, which make model-free exploration highly sample-inefficient. We study this problem in multi-quadruped robot soccer, which is a representative and commonly-used benchmark. Specifically, each robot selects among pretrained repositioning, dribbling, and kicking skills together with continuous command parameters while competing against mobile opponents through self-play. We propose an online model-based multi-agent reinforcement learning framework in which model predictive control (MPC) method serves as a continually improving training-time teacher for decentralized high-level policies. A skill-level world model is learned online from self-play transitions and used by an MPC to optimize hybrid skill selection and continuous skill parameters. To compensate for the limited planning horizon, a learned centralized value function provides long-term guidance during action evaluation. The resulting MPC decisions are subsequently distilled into decentralized high-level policies for efficient execution. This creates a closed-loop learning process in which evolving policies generate increasingly relevant data for world-model learning, while the improving model provides progressively stronger planning targets for policy optimization. Experiments against model-free Multi-Agent Proximal Policy Optimization (MAPPO) and ablations show that the proposed method improves environment sample efficiency and overall policy performance. The project website is available at https://anonymous.4open.science/w/skills2strategy
+
+</details>
+
+---
+
+## 41. Amortizing Object-Trajectory Tracking with a Differentiable Contact World Model / Amortizing Object-Trajectory Tracking with a Differentiable Contact World Model
+
+**Date**: 2026-11-29 | **arXiv**: [2611.39343v1](http://arxiv.org/abs/2611.39343v1) | **PDF**: [Link](http://arxiv.org/pdf/2611.39343v1)
+
+**Categories**: cs.RO, cs.CV, cs.LG
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Teaching a robot arm a large library of contact-rich skills typically requires repeated model-free reinforcement learning, whose cost grows with every new task. We cast manipulation as object-trajectory imitation, where a single policy must make an object follow a target 6-DoF trajectory, and ask whether one differentiable world model can amortize policy learning across tens of thousands of such trajectories. We introduce ObjMimic, whose contact-patch world model operates on partial point clouds and couples contacts through friction-cone-constrained impulses. A learned reliability gate controls analytic policy gradients near contact transitions, without requiring a differentiable simulator. Trajectories are drawn from a procedural generator with controlled contact regimes and from 6-DoF object motions recovered from human-object interaction videos. On these trajectories, ObjMimic reaches 78.2% tracking success and matches a fixed target success rate with 12.7 times fewer simulator steps than PPO in the same simulator, and its training cost grows far more slowly with the number of trajectories than that of PPO, rising mainly with the number of distinct contact regimes. The resulting policy tracks trajectories of unseen objects and transfers to a real arm.
+
+Teaching a robot arm a large library of contact-rich skills typically requires repeated model-free reinforcement learning, whose cost grows with every new task. We cast manipulation as object-trajectory imitation, where a single policy must make an object follow a target 6-DoF trajectory, and ask whether one differentiable world model can amortize policy learning across tens of thousands of such trajectories. We introduce ObjMimic, whose contact-patch world model operates on partial point clouds and couples contacts through friction-cone-constrained impulses. A learned reliability gate controls analytic policy gradients near contact transitions, without requiring a differentiable simulator. Trajectories are drawn from a procedural generator with controlled contact regimes and from 6-DoF object motions recovered from human-object interaction videos. On these trajectories, ObjMimic reaches 78.2% tracking success and matches a fixed target success rate with 12.7 times fewer simulator steps than PPO in the same simulator, and its training cost grows far more slowly with the number of trajectories than that of PPO, rising mainly with the number of distinct contact regimes. The resulting policy tracks trajectories of unseen objects and transfers to a real arm.
+
+</details>
+
+---
+
+## 42. Recursive Self-Models for Efficient and Long-Horizon JEPA Planning / Recursive Self-Models for Efficient and Long-Horizon JEPA Planning
+
+**Date**: 2026-11-29 | **arXiv**: [2611.39342v1](http://arxiv.org/abs/2611.39342v1) | **PDF**: [Link](http://arxiv.org/pdf/2611.39342v1)
+
+**Categories**: cs.RO, cs.CV, cs.LG
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Latent world models plan by searching for actions whose imagined outcome approaches a goal, but this signal is reliable only a few steps ahead. Hierarchical planners extend reach by proposing subgoals with a coarser world model, yet the lower-level planner often cannot reach those subgoals. We argue that the upper level should model where its own lower-level planner lands when pursuing a subgoal, rather than how the world evolves under abstract actions. We call this a self-model, and the resulting recursive planner RS-JEPA. Since reach can only be measured by execution, the self-improvement loop trains the self-model only on executed pursuits and their hindsight relabels, and the hierarchy improves with use. Under deterministic dynamics, a perfect world model and exact search, we prove that an optimistic self-model collapses a hierarchy of any depth to its flat planner and that a calibrated hierarchy of depth K has the reach of a flat planner whose horizon is exponential in K at compute linear in K. Training on executed outcomes provably reaches a unique fixed point within K rounds, while training on imagined outcomes leaves an optimistic self-model in place. Because each level searches a short subproblem the level below can solve, and a prior learned from past plans warm-starts that search, the planner needs far fewer model evaluations per decision than flat search. It applies to any JEPA world model; we instantiate it on V-JEPA 2-AC and LeWM. Under the language-conditioned protocol for LIBERO and RoboCasa, with about 10,000 self-improvement episodes per suite, RS-JEPA reaches 50.7% success on LIBERO-Long, with about 44x fewer model evaluations per decision than V-JEPA 2-AC at equal success and 18x fewer at their operating points. Within the same system, a world-model upper level in place of the self-model loses most of the gain. On a real robot, self-improvement also raises success.
+
+Latent world models plan by searching for actions whose imagined outcome approaches a goal, but this signal is reliable only a few steps ahead. Hierarchical planners extend reach by proposing subgoals with a coarser world model, yet the lower-level planner often cannot reach those subgoals. We argue that the upper level should model where its own lower-level planner lands when pursuing a subgoal, rather than how the world evolves under abstract actions. We call this a self-model, and the resulting recursive planner RS-JEPA. Since reach can only be measured by execution, the self-improvement loop trains the self-model only on executed pursuits and their hindsight relabels, and the hierarchy improves with use. Under deterministic dynamics, a perfect world model and exact search, we prove that an optimistic self-model collapses a hierarchy of any depth to its flat planner and that a calibrated hierarchy of depth K has the reach of a flat planner whose horizon is exponential in K at compute linear in K. Training on executed outcomes provably reaches a unique fixed point within K rounds, while training on imagined outcomes leaves an optimistic self-model in place. Because each level searches a short subproblem the level below can solve, and a prior learned from past plans warm-starts that search, the planner needs far fewer model evaluations per decision than flat search. It applies to any JEPA world model; we instantiate it on V-JEPA 2-AC and LeWM. Under the language-conditioned protocol for LIBERO and RoboCasa, with about 10,000 self-improvement episodes per suite, RS-JEPA reaches 50.7% success on LIBERO-Long, with about 44x fewer model evaluations per decision than V-JEPA 2-AC at equal success and 18x fewer at their operating points. Within the same system, a world-model upper level in place of the self-model loses most of the gain. On a real robot, self-improvement also raises success.
+
+</details>
+
+---
+
+## 43. Dynamics-Informed Adaptive Offline RL for Real-Time Tokamak Plasma Control / Dynamics-Informed Adaptive Offline RL for Real-Time Tokamak Plasma Control
+
+**Date**: 2026-11-29 | **arXiv**: [2611.39335v1](http://arxiv.org/abs/2611.39335v1) | **PDF**: [Link](http://arxiv.org/pdf/2611.39335v1)
+
+**Categories**: cs.RO, eess.SY, physics.plasm-ph
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Tracking plasma profiles, such as electron temperature and rotation, remains a challenging task in tokamak nuclear fusion. While RL-based approaches offer a promising path for multi-input-multi-output control systems, existing frameworks overlook two key obstacles: partial observability of plasma dynamics and the diagnostic mismatch between offline training and online execution. We propose a novel offline RL framework to address these challenges. Specifically, we train the control policy to condition on the latent context extracted from a trained plasma dynamics model. This dynamics-informed latent context encodes information about operating regimes, enabling the policy to adapt as the plasma evolves. To mitigate the gap between offline and real-time observation, we learn a converter that maps offline reconstructed plasma diagnostics to their real-time observable counterparts, thereby exposing policy training to the real-time plasma diagnostics available in live experiments. In offline evaluations, the proposed method substantially improves tracking performance and robustness across a diverse set of discharges. We report real-time deployment results on DIII-D Tokamak Fusion Facility, showing feasibility under challenging actuator conditions.
+
+Tracking plasma profiles, such as electron temperature and rotation, remains a challenging task in tokamak nuclear fusion. While RL-based approaches offer a promising path for multi-input-multi-output control systems, existing frameworks overlook two key obstacles: partial observability of plasma dynamics and the diagnostic mismatch between offline training and online execution. We propose a novel offline RL framework to address these challenges. Specifically, we train the control policy to condition on the latent context extracted from a trained plasma dynamics model. This dynamics-informed latent context encodes information about operating regimes, enabling the policy to adapt as the plasma evolves. To mitigate the gap between offline and real-time observation, we learn a converter that maps offline reconstructed plasma diagnostics to their real-time observable counterparts, thereby exposing policy training to the real-time plasma diagnostics available in live experiments. In offline evaluations, the proposed method substantially improves tracking performance and robustness across a diverse set of discharges. We report real-time deployment results on DIII-D Tokamak Fusion Facility, showing feasibility under challenging actuator conditions.
+
+</details>
+
+---
+
+## 44. DexMimicAnything: Learning Generalizable In-Hand Manipulation Skills from Human Demonstrations / DexMimicAnything: Learning Generalizable In-Hand Manipulation Skills from Human Demonstrations
+
+**Date**: 2026-11-29 | **arXiv**: [2611.39288v1](http://arxiv.org/abs/2611.39288v1) | **PDF**: [Link](http://arxiv.org/pdf/2611.39288v1)
+
+**Categories**: cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Humans skillfully use diverse tools, seamlessly transitioning between in-hand manipulation skills such as rotation, translation, and regrasping. However, learning a dexterous manipulation policy that tracks diverse hand-object references across objects and in-hand skills remains challenging. We present DexMimicAnything (DMA), to our knowledge the first hand-object co-tracking controller that learns in-hand skills from human demonstrations and generalizes these skills to new objects and motions without per-object or per-reference training. To learn a general controller, we build DexEmpla from 40.1 hours of human demonstrations with objects of varied shapes and use model-based reinforcement learning to train a single policy to track the retargeted hand-object motions. We evaluate DMA in simulation and on hardware. In simulation, DMA leads the evaluated methods with 80.4% success on unseen motions of training objects and 69.7% on novel objects, versus 49.8% and 32.7% for the strongest baseline, which trains one policy per test motion. The same controller completes six tool-use tasks with unseen tools on a Wuji Hand 2, with 71.1% success in motion tracking and 80.0% in teleoperation.
+
+Humans skillfully use diverse tools, seamlessly transitioning between in-hand manipulation skills such as rotation, translation, and regrasping. However, learning a dexterous manipulation policy that tracks diverse hand-object references across objects and in-hand skills remains challenging. We present DexMimicAnything (DMA), to our knowledge the first hand-object co-tracking controller that learns in-hand skills from human demonstrations and generalizes these skills to new objects and motions without per-object or per-reference training. To learn a general controller, we build DexEmpla from 40.1 hours of human demonstrations with objects of varied shapes and use model-based reinforcement learning to train a single policy to track the retargeted hand-object motions. We evaluate DMA in simulation and on hardware. In simulation, DMA leads the evaluated methods with 80.4% success on unseen motions of training objects and 69.7% on novel objects, versus 49.8% and 32.7% for the strongest baseline, which trains one policy per test motion. The same controller completes six tool-use tasks with unseen tools on a Wuji Hand 2, with 71.1% success in motion tracking and 80.0% in teleoperation.
+
+</details>
+
+---
+
+
+
+</details>
+
 <details><summary><b>2026-11-26 (26 papers)</b></summary>
 
 # arXiv World Model Papers - 2026-11-26
