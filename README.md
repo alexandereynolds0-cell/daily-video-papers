@@ -7,6 +7,7 @@
 ## 📚 论文索引
 
 <!-- PAPERS_INDEX_START -->
+- [2026-12-05](papers/2026-12-05.md) - 38 papers
 - [2026-12-04](papers/2026-12-04.md) - 39 papers
 - [2026-12-03](papers/2026-12-03.md) - 38 papers
 - [2026-12-01](papers/2026-12-01.md) - 28 papers
@@ -195,6 +196,632 @@
 ## Daily Papers
 
 <!-- PAPERS_CONTENT_START -->
+<details><summary><b>2026-12-05 (38 papers)</b></summary>
+
+# arXiv Video Papers - 2026-12-05
+
+**Paper Count**: 38
+
+---
+
+## 1. Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours / Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours
+
+**Date**: 2026-12-03 | **arXiv**: [2612.06312v1](http://arxiv.org/abs/2612.06312v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.06312v1)
+
+**Categories**: cs.CV, cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dynamic environments. However, existing video diffusion models are typically highly expensive to train, which can often limit open-source research to fine-tuning of existing models or inference-time approaches with limited flexibility. In this work, we introduce WDDQ, a computationally efficient training recipe for a world model for Minecraft. In particular, we develop an autoencoder with a highly compressed latent space, a high-fidelity causal diffusion decoder, and a world model architecture combining an efficient masked predictor with a diffusion model that generates latent frames conditional on predictor outputs. Using this recipe, we train a world model that outperforms existing open-source models while training from scratch using less than 50 GPU hours. Unlike prior work, we accomplish this without distilling pretrained visual encoders, overfitting on specific scenes, or leveraging privileged information about 3D positions or geometry
+
+Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dynamic environments. However, existing video diffusion models are typically highly expensive to train, which can often limit open-source research to fine-tuning of existing models or inference-time approaches with limited flexibility. In this work, we introduce WDDQ, a computationally efficient training recipe for a world model for Minecraft. In particular, we develop an autoencoder with a highly compressed latent space, a high-fidelity causal diffusion decoder, and a world model architecture combining an efficient masked predictor with a diffusion model that generates latent frames conditional on predictor outputs. Using this recipe, we train a world model that outperforms existing open-source models while training from scratch using less than 50 GPU hours. Unlike prior work, we accomplish this without distilling pretrained visual encoders, overfitting on specific scenes, or leveraging privileged information about 3D positions or geometry
+
+</details>
+
+---
+
+## 2. Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing / Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing
+
+**Date**: 2026-12-03 | **arXiv**: [2612.06310v1](http://arxiv.org/abs/2612.06310v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.06310v1)
+
+**Categories**: cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Modern video editing models are typically built upon pretrained video generation models, inheriting their substantial computational demands while introducing additional overhead to process the source video. This creates a paradoxical compute regime: editing requires additional computation to process the source video, even though source tokens encode content that is given and need not be synthesized from scratch. In this work, we uncover a consistent computational asymmetry between the source and target tokens, finding that source features are more redundant than target features across both denoising steps and neighboring frames. Motivated by this observation, we introduce DnA, a training-free, role-aware acceleration framework that independently optimizes feature caching and temporal token reduction for source and target tokens under a given compute budget. Across diverse video editors, editing tasks, and acceleration methods, our approach consistently improves the quality-compute trade-off, preserving visual fidelity even at aggressive acceleration rates of up to 10x in FLOPs.
+
+Modern video editing models are typically built upon pretrained video generation models, inheriting their substantial computational demands while introducing additional overhead to process the source video. This creates a paradoxical compute regime: editing requires additional computation to process the source video, even though source tokens encode content that is given and need not be synthesized from scratch. In this work, we uncover a consistent computational asymmetry between the source and target tokens, finding that source features are more redundant than target features across both denoising steps and neighboring frames. Motivated by this observation, we introduce DnA, a training-free, role-aware acceleration framework that independently optimizes feature caching and temporal token reduction for source and target tokens under a given compute budget. Across diverse video editors, editing tasks, and acceleration methods, our approach consistently improves the quality-compute trade-off, preserving visual fidelity even at aggressive acceleration rates of up to 10x in FLOPs.
+
+</details>
+
+---
+
+## 3. DDMD-V: Distilling Uniform Discrete Diffusion Models into a One-Step Video Generator / DDMD-V: Distilling Uniform Discrete Diffusion Models into a One-Step Video Generator
+
+**Date**: 2026-12-03 | **arXiv**: [2612.06298v1](http://arxiv.org/abs/2612.06298v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.06298v1)
+
+**Categories**: cs.LG, cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Discrete diffusion has emerged as a competitive paradigm for visual generation, yet high-quality generation still relies on repeated refinement steps, limiting its use in low-latency interactive video generation. Compressing this process into a single forward pass is particularly challenging for video, where tens of thousands of categorical variables must jointly establish coherent spatial structure and temporal dynamics without subsequent correction. In this work, we present DDMD-V, to our knowledge the first one-step distillation framework for uniform discrete diffusion video generation. DDMD-V extends on-policy distribution matching to the uniform discrete diffusion setting, using student-induced intermediate states along the teacher's metric-dependent corruption path. To complement token-level distribution matching, we further introduce spatiotemporal adversarial regularization in the FSQ embedding space, providing a learned signal over multi-token spatial and temporal configurations. Distilled from URSA-1.7B, our student Mei generates a 49-frame $320\times512$ video comprising 33,280 discrete tokens in a single network forward pass. It achieves a VBench Total of 82.25 compared with 81.75 for the 50-step teacher, while reducing the number of function evaluations (NFEs) from 100 to one when counting the teacher's conditional and unconditional guidance branches. With BF16 inference, Mei reaches a generation throughput of more than 50 video frames per second on a single H200 GPU. These results demonstrate that a strong discrete video diffusion model can be distilled into a one-step generator with comparable performance, providing a promising path toward low-latency generative video models.
+
+Discrete diffusion has emerged as a competitive paradigm for visual generation, yet high-quality generation still relies on repeated refinement steps, limiting its use in low-latency interactive video generation. Compressing this process into a single forward pass is particularly challenging for video, where tens of thousands of categorical variables must jointly establish coherent spatial structure and temporal dynamics without subsequent correction. In this work, we present DDMD-V, to our knowledge the first one-step distillation framework for uniform discrete diffusion video generation. DDMD-V extends on-policy distribution matching to the uniform discrete diffusion setting, using student-induced intermediate states along the teacher's metric-dependent corruption path. To complement token-level distribution matching, we further introduce spatiotemporal adversarial regularization in the FSQ embedding space, providing a learned signal over multi-token spatial and temporal configurations. Distilled from URSA-1.7B, our student Mei generates a 49-frame $320\times512$ video comprising 33,280 discrete tokens in a single network forward pass. It achieves a VBench Total of 82.25 compared with 81.75 for the 50-step teacher, while reducing the number of function evaluations (NFEs) from 100 to one when counting the teacher's conditional and unconditional guidance branches. With BF16 inference, Mei reaches a generation throughput of more than 50 video frames per second on a single H200 GPU. These results demonstrate that a strong discrete video diffusion model can be distilled into a one-step generator with comparable performance, providing a promising path toward low-latency generative video models.
+
+</details>
+
+---
+
+## 4. RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos / RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos
+
+**Date**: 2026-12-03 | **arXiv**: [2612.06297v1](http://arxiv.org/abs/2612.06297v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.06297v1)
+
+**Categories**: cs.RO, cs.AI, cs.CV, cs.HC
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+For general-purpose and humanoid robots to be useful in human-centric worlds (e.g., homes, clinics, and offices), they must be able to navigate safely in dynamic, multi-person environments and interact with people during an ongoing task. While existing works study social navigation or conversational interaction in isolation, we address both together and formulate this fundamental capability as interaction-aware navigation, pursuing a destination while orienting toward live speakers within a natural reaction window even when the speaker is independent of the destination. We present RoboLINE, the first multimodal framework for learning this task. Learning this capability presents three key challenges: (1) multi-person audiovisual dynamics are hard to simulate, motivating learning from egocentric multi-human videos; (2) raw human demonstrations entangle orientation changes due to navigation with spontaneous head turns; and (3) human-robot differences in physical and safety constraints prevent naive retargeting from humans to robots. RoboLINE addresses these challenges by grounding 3D entity-aware visual perception with spatial audio to forecast gaze toward active speakers as timed Look controls, decoupling speaker orientation from navigation, and adapting learned human motion into safe humanoid actions via real-to-sim reinforcement learning and retargeting. Across unseen and zero-shot scenes, RoboLINE achieves state-of-the-art collision-free arrival, path efficiency, and timely orientation toward active speakers, streaming 10 FPS perception with <100 ms gaze forecasting and 0.45 s per 2 s action chunk on a single GPU.
+
+For general-purpose and humanoid robots to be useful in human-centric worlds (e.g., homes, clinics, and offices), they must be able to navigate safely in dynamic, multi-person environments and interact with people during an ongoing task. While existing works study social navigation or conversational interaction in isolation, we address both together and formulate this fundamental capability as interaction-aware navigation, pursuing a destination while orienting toward live speakers within a natural reaction window even when the speaker is independent of the destination. We present RoboLINE, the first multimodal framework for learning this task. Learning this capability presents three key challenges: (1) multi-person audiovisual dynamics are hard to simulate, motivating learning from egocentric multi-human videos; (2) raw human demonstrations entangle orientation changes due to navigation with spontaneous head turns; and (3) human-robot differences in physical and safety constraints prevent naive retargeting from humans to robots. RoboLINE addresses these challenges by grounding 3D entity-aware visual perception with spatial audio to forecast gaze toward active speakers as timed Look controls, decoupling speaker orientation from navigation, and adapting learned human motion into safe humanoid actions via real-to-sim reinforcement learning and retargeting. Across unseen and zero-shot scenes, RoboLINE achieves state-of-the-art collision-free arrival, path efficiency, and timely orientation toward active speakers, streaming 10 FPS perception with <100 ms gaze forecasting and 0.45 s per 2 s action chunk on a single GPU.
+
+</details>
+
+---
+
+## 5. Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning / Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning
+
+**Date**: 2026-12-03 | **arXiv**: [2612.06223v1](http://arxiv.org/abs/2612.06223v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.06223v1)
+
+**Categories**: cs.LG, cs.AI, cs.CV, stat.ML
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+The Joint-Embedding Predictive Architecture (JEPA) is a new paradigm of machine learning that learns and predicts in representation space rather than input space, and has thus received wide interest due to its promise in vision and robotics. However, until now, there has been no systematic study of how JEPA pretraining scales. In this work, we study a video JEPA model, LeVJEPA, and derive its scaling laws for encoders of 5.5M--1.01B parameters pretrained on approximately 170,000 hours of video data. We establish an empirical scaling law for training to convergence, a protocol that reflects the current practice of training for more than one pass over data mixtures due to the limited amount of available data. We show that the test loss correlates strongly with downstream performance on tasks across image recognition, video understanding, and robotic manipulation as a function of scale, indicating that the reduction in test loss predicted by our scaling law translates into improved capabilities. We further study the limit of fresh data by fitting a scaling law over one nominal pass, composed mostly of fresh data, and make contact with scaling laws found in the prior literature. Both scaling laws show that LeVJEPA is data efficient, more so on fresh data, and that its compute-optimal allocation assigns a larger share of additional compute to model size than to data. On fresh data, the compute-optimal data size grows nearly as the square root of the model size, suggesting that training on fresh data at larger scales may be possible with aggressive scaling of model parameters, which becomes more useful as fresh data become harder to obtain.
+
+The Joint-Embedding Predictive Architecture (JEPA) is a new paradigm of machine learning that learns and predicts in representation space rather than input space, and has thus received wide interest due to its promise in vision and robotics. However, until now, there has been no systematic study of how JEPA pretraining scales. In this work, we study a video JEPA model, LeVJEPA, and derive its scaling laws for encoders of 5.5M--1.01B parameters pretrained on approximately 170,000 hours of video data. We establish an empirical scaling law for training to convergence, a protocol that reflects the current practice of training for more than one pass over data mixtures due to the limited amount of available data. We show that the test loss correlates strongly with downstream performance on tasks across image recognition, video understanding, and robotic manipulation as a function of scale, indicating that the reduction in test loss predicted by our scaling law translates into improved capabilities. We further study the limit of fresh data by fitting a scaling law over one nominal pass, composed mostly of fresh data, and make contact with scaling laws found in the prior literature. Both scaling laws show that LeVJEPA is data efficient, more so on fresh data, and that its compute-optimal allocation assigns a larger share of additional compute to model size than to data. On fresh data, the compute-optimal data size grows nearly as the square root of the model size, suggesting that training on fresh data at larger scales may be possible with aggressive scaling of model parameters, which becomes more useful as fresh data become harder to obtain.
+
+</details>
+
+---
+
+## 6. Diffusion-Based View Synthesis Revisited / Diffusion-Based View Synthesis Revisited
+
+**Date**: 2026-12-03 | **arXiv**: [2612.06207v1](http://arxiv.org/abs/2612.06207v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.06207v1)
+
+**Categories**: cs.CV, cs.GR, cs.LG, cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Pretrained video diffusion models offer strong priors for novel view synthesis (NVS), yet existing adaptations either depend on explicit 3D geometry or apply invasive conditioning that alters the backbone's native representations. In this work, we revisit how video diffusion models are adapted for NVS, guided by one principle: preserve what the frozen backbone already does well and train only what it lacks. Probing a frozen video model, we find that it can already transfer content from a reference view to a target view; what it lacks is precise camera control. We further analyze camera control fidelity across existing conditioning paradigms and introduce an architecture that accurately routes conditioning signals to their target frames. This design lets a single model handle both sparse-view and continuous-trajectory NVS, closing a longstanding divide between the two. Combining this architecture with carefully designed training and data recipes, our model, ViewNeXt, achieves the best perceptual quality across a wide range of benchmarks and more accurate camera control than geometry-conditioned methods. Remarkably, the entire training curriculum takes only 650 GPU hours, further substantiating our principle.
+
+Pretrained video diffusion models offer strong priors for novel view synthesis (NVS), yet existing adaptations either depend on explicit 3D geometry or apply invasive conditioning that alters the backbone's native representations. In this work, we revisit how video diffusion models are adapted for NVS, guided by one principle: preserve what the frozen backbone already does well and train only what it lacks. Probing a frozen video model, we find that it can already transfer content from a reference view to a target view; what it lacks is precise camera control. We further analyze camera control fidelity across existing conditioning paradigms and introduce an architecture that accurately routes conditioning signals to their target frames. This design lets a single model handle both sparse-view and continuous-trajectory NVS, closing a longstanding divide between the two. Combining this architecture with carefully designed training and data recipes, our model, ViewNeXt, achieves the best perceptual quality across a wide range of benchmarks and more accurate camera control than geometry-conditioned methods. Remarkably, the entire training curriculum takes only 650 GPU hours, further substantiating our principle.
+
+</details>
+
+---
+
+## 7. WAX: Grounding World-Action Representation for Cross-Embodiment Robot Learning / WAX: Grounding World-Action Representation for Cross-Embodiment Robot Learning
+
+**Date**: 2026-12-03 | **arXiv**: [2612.06185v1](http://arxiv.org/abs/2612.06185v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.06185v1)
+
+**Categories**: cs.RO, cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Cross-embodiment learning enables robot models to benefit from a broader range of manipulation experience from humans and diverse robots. However, differences in action spaces and motion patterns make it challenging to learn shared representations across embodiments. Grounding shared world-action representations therefore requires establishing comparable motion semantics while accounting for embodiment-related differences in visual dynamics. We present WAX, a world-action model that grounds shared action representations in task-space motion and dynamics learning in visual context. For action grounding, a staged training procedure first learns shared end-effector motion from human and robot data, then introduces embodiment-specific joint supervision during adaptation while retaining task-space supervision. For dynamics grounding, a compact visual context representation conditions future video prediction on motion trends and embodiment-related motion patterns. Directed video-to-action attention further makes predicted future features available for action generation. We train WAX on about 10,000 hours of human data and only 250 hours of robot data. Evaluations on diverse benchmarks demonstrate its effectiveness across gripper and dexterous-hand manipulation. Comprehensive ablations demonstrate the benefits of grounding dynamics learning in visual context and action representations in shared task-space motion, and validate the staged training design.
+
+Cross-embodiment learning enables robot models to benefit from a broader range of manipulation experience from humans and diverse robots. However, differences in action spaces and motion patterns make it challenging to learn shared representations across embodiments. Grounding shared world-action representations therefore requires establishing comparable motion semantics while accounting for embodiment-related differences in visual dynamics. We present WAX, a world-action model that grounds shared action representations in task-space motion and dynamics learning in visual context. For action grounding, a staged training procedure first learns shared end-effector motion from human and robot data, then introduces embodiment-specific joint supervision during adaptation while retaining task-space supervision. For dynamics grounding, a compact visual context representation conditions future video prediction on motion trends and embodiment-related motion patterns. Directed video-to-action attention further makes predicted future features available for action generation. We train WAX on about 10,000 hours of human data and only 250 hours of robot data. Evaluations on diverse benchmarks demonstrate its effectiveness across gripper and dexterous-hand manipulation. Comprehensive ablations demonstrate the benefits of grounding dynamics learning in visual context and action representations in shared task-space motion, and validate the staged training design.
+
+</details>
+
+---
+
+## 8. FastLVU: Fast Long-Video Understanding via Parametric Memory Retrieval / FastLVU: Fast Long-Video Understanding via Parametric Memory Retrieval
+
+**Date**: 2026-12-03 | **arXiv**: [2612.06169v1](http://arxiv.org/abs/2612.06169v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.06169v1)
+
+**Categories**: cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Long-video question answering requires locating sparse visual evidence, but repeatedly processing long visual contexts is costly. We present FastLVU, a framework for efficient frame selection through reusable parametric memory. A recurrent hypernetwork constructs query-independent local and global memories with linear-complexity state updates. These memories are built without per-video gradient optimization and reused across questions. For each question, a parameter decoder generates chunk-specific LoRA updates, enabling a frozen vision-language backbone to rank video segments by question likelihood with text-only inputs. The frozen base model then answers from 64 retrieved original frames, retaining access to fine-grained visual evidence. We evaluate FastLVU across three backbones and four benchmarks. With Qwen3-VL-4B, it achieves state-of-the-art QA accuracy among the compared frame-selection methods on all four benchmarks, including 56.9% on LVBench. On a single A800 with 76 questions from five LVBench videos, FastLVU reduces amortized per-query time from 100.5 to 9.8 seconds, a 10.3x speedup, and peak GPU memory from 64.9 to 13.4 GiB relative to full-context recomputation. The same memories also support video-level filtering for question answering over a video library.
+
+Long-video question answering requires locating sparse visual evidence, but repeatedly processing long visual contexts is costly. We present FastLVU, a framework for efficient frame selection through reusable parametric memory. A recurrent hypernetwork constructs query-independent local and global memories with linear-complexity state updates. These memories are built without per-video gradient optimization and reused across questions. For each question, a parameter decoder generates chunk-specific LoRA updates, enabling a frozen vision-language backbone to rank video segments by question likelihood with text-only inputs. The frozen base model then answers from 64 retrieved original frames, retaining access to fine-grained visual evidence. We evaluate FastLVU across three backbones and four benchmarks. With Qwen3-VL-4B, it achieves state-of-the-art QA accuracy among the compared frame-selection methods on all four benchmarks, including 56.9% on LVBench. On a single A800 with 76 questions from five LVBench videos, FastLVU reduces amortized per-query time from 100.5 to 9.8 seconds, a 10.3x speedup, and peak GPU memory from 64.9 to 13.4 GiB relative to full-context recomputation. The same memories also support video-level filtering for question answering over a video library.
+
+</details>
+
+---
+
+## 9. LayersAsFrames: Image Layer Decomposition as Video Generation / LayersAsFrames: Image Layer Decomposition as Video Generation
+
+**Date**: 2026-12-03 | **arXiv**: [2612.06004v1](http://arxiv.org/abs/2612.06004v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.06004v1)
+
+**Categories**: cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Image layer decomposition unlocks fine-grained editability from flattened visuals by recovering an ordered stack of editable RGBA layers. Existing generative methods achieve this by heavily retrofitting image diffusion models with dedicated RGBA autoencoders, custom layer-axis modifications, and large proprietary datasets. Instead, we uncover a simpler, more natural foundation in pretrained image-to-video (I2V) diffusion models, whose innate priors for occlusion, amodal completion, and variable-length sequence generation align directly with layer decomposition. LayersAsFrames reformulates layer decomposition as I2V generation, treating the input composite as the first frame and its depth-ordered layers as subsequent frames. To preserve frozen RGB video autoencoders without modification, we render each RGBA layer over black and white backgrounds, recovering color and transparency analytically without training a dedicated RGBA autoencoder. We train using LoRA on only 19.3K public Crello designs across Wan2.2 and LTX-2.5 and achieve the best IoU@5 and lowest L1 on Crello (second only to proprietary LiWi at IoU@0), outperform all baselines in zero-shot IoU@0 on LICA and PrismLayersPro, and run 4.2-7.8x faster than Qwen-Image-Layered. On textile color separation, fine-tuning on only 150 artworks outperforms prior methods in L1 and PSNR.
+
+Image layer decomposition unlocks fine-grained editability from flattened visuals by recovering an ordered stack of editable RGBA layers. Existing generative methods achieve this by heavily retrofitting image diffusion models with dedicated RGBA autoencoders, custom layer-axis modifications, and large proprietary datasets. Instead, we uncover a simpler, more natural foundation in pretrained image-to-video (I2V) diffusion models, whose innate priors for occlusion, amodal completion, and variable-length sequence generation align directly with layer decomposition. LayersAsFrames reformulates layer decomposition as I2V generation, treating the input composite as the first frame and its depth-ordered layers as subsequent frames. To preserve frozen RGB video autoencoders without modification, we render each RGBA layer over black and white backgrounds, recovering color and transparency analytically without training a dedicated RGBA autoencoder. We train using LoRA on only 19.3K public Crello designs across Wan2.2 and LTX-2.5 and achieve the best IoU@5 and lowest L1 on Crello (second only to proprietary LiWi at IoU@0), outperform all baselines in zero-shot IoU@0 on LICA and PrismLayersPro, and run 4.2-7.8x faster than Qwen-Image-Layered. On textile color separation, fine-tuning on only 150 artworks outperforms prior methods in L1 and PSNR.
+
+</details>
+
+---
+
+## 10. On the Optimality of Neural Compression for Structured Stationary Sources / On the Optimality of Neural Compression for Structured Stationary Sources
+
+**Date**: 2026-12-03 | **arXiv**: [2612.05961v1](http://arxiv.org/abs/2612.05961v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.05961v1)
+
+**Categories**: cs.IT, cs.LG
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Neural compression (NC) algorithms achieve impressive performance in image and video compression. However, their operational limits remain poorly understood, and there is limited guidance for architectural design in relation to source distribution and structure. In this work, we focus on one-dimensional stationary sources, including i.i.d., first-order Gauss-Markov, sparse Gaussian, and piecewise-constant processes. For each class, we study the rate-distortion performance of standard NC algorithms across low and high rates and examine the role of entropy models and active latent representations.   We demonstrate high-rate suboptimality of standard NC algorithms in compressing structured sources whose information dimension is strictly smaller than one. For such sources, empirically optimized NC codes saturate at high resolution, leading to a growing gap to the optimal rate-distortion function, whereas perturbing the source with small additive noise restores unit information dimension and eliminates saturation. By analyzing active latent entropies and comparing expressive entropy models, we show that while prior mismatch accounts for much of the gap in memoryless structured sources such as sparse Gaussian sources, the learned transforms limit performance when temporal memory is present, as in piecewise-constant sources. Finally, decoupling discrete spike or jump location coding from continuous amplitude coding significantly improves performance, yielding codes that track the optimal rate-distortion function within a bounded gap.
+
+Neural compression (NC) algorithms achieve impressive performance in image and video compression. However, their operational limits remain poorly understood, and there is limited guidance for architectural design in relation to source distribution and structure. In this work, we focus on one-dimensional stationary sources, including i.i.d., first-order Gauss-Markov, sparse Gaussian, and piecewise-constant processes. For each class, we study the rate-distortion performance of standard NC algorithms across low and high rates and examine the role of entropy models and active latent representations.   We demonstrate high-rate suboptimality of standard NC algorithms in compressing structured sources whose information dimension is strictly smaller than one. For such sources, empirically optimized NC codes saturate at high resolution, leading to a growing gap to the optimal rate-distortion function, whereas perturbing the source with small additive noise restores unit information dimension and eliminates saturation. By analyzing active latent entropies and comparing expressive entropy models, we show that while prior mismatch accounts for much of the gap in memoryless structured sources such as sparse Gaussian sources, the learned transforms limit performance when temporal memory is present, as in piecewise-constant sources. Finally, decoupling discrete spike or jump location coding from continuous amplitude coding significantly improves performance, yielding codes that track the optimal rate-distortion function within a bounded gap.
+
+</details>
+
+---
+
+## 11. More Than One Way to Crack an Egg: Manner-Conditioned Egocentric Video Generation of Everyday Actions / More Than One Way to Crack an Egg: Manner-Conditioned Egocentric Video Generation of Everyday Actions
+
+**Date**: 2026-12-03 | **arXiv**: [2612.05906v1](http://arxiv.org/abs/2612.05906v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.05906v1)
+
+**Categories**: cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Two people rarely perform the same action the same way. One may use a different grasp, hand, tool, or speed, yet reach the same outcome. We call these different ways of performing an action 'manners'. In contrast, current video generators often default to a single common manner when generating daily actions. We introduce manner-conditioned generation, the task of envisaging an action in a desired manner within a given scene. As manners are often hard to describe but easy to demonstrate, we specify each with a few reference videos showing it. To obtain these examples, we automatically discover manners in unscripted egocentric videos, where people act as they habitually would, yielding 610 manners across 50 everyday actions in the HD-EPIC dataset. To control the manner at generation time, we propose manner inversion, which learns a few text-space token embeddings from the reference videos on a frozen video generator. We find that manner is set in the earliest denoising steps, so we learn and apply these manner tokens at high noise levels. We also introduce a tractable benchmark of three contrasting manners per action, over 10 actions. We compute manner accuracy using an MLLM judge that matches each generated video to its manner and vice versa. Our method achieves a manner accuracy of 0.56, surpassing motion transfer (0.44) and text prompting (0.38) baselines, while preserving scene consistency and realism.
+
+Two people rarely perform the same action the same way. One may use a different grasp, hand, tool, or speed, yet reach the same outcome. We call these different ways of performing an action 'manners'. In contrast, current video generators often default to a single common manner when generating daily actions. We introduce manner-conditioned generation, the task of envisaging an action in a desired manner within a given scene. As manners are often hard to describe but easy to demonstrate, we specify each with a few reference videos showing it. To obtain these examples, we automatically discover manners in unscripted egocentric videos, where people act as they habitually would, yielding 610 manners across 50 everyday actions in the HD-EPIC dataset. To control the manner at generation time, we propose manner inversion, which learns a few text-space token embeddings from the reference videos on a frozen video generator. We find that manner is set in the earliest denoising steps, so we learn and apply these manner tokens at high noise levels. We also introduce a tractable benchmark of three contrasting manners per action, over 10 actions. We compute manner accuracy using an MLLM judge that matches each generated video to its manner and vice versa. Our method achieves a manner accuracy of 0.56, surpassing motion transfer (0.44) and text prompting (0.38) baselines, while preserving scene consistency and realism.
+
+</details>
+
+---
+
+## 12. Beyond Similarity: Rethinking Temporal Modeling for AI-Generated Video Detection / Beyond Similarity: Rethinking Temporal Modeling for AI-Generated Video Detection
+
+**Date**: 2026-12-03 | **arXiv**: [2612.05826v1](http://arxiv.org/abs/2612.05826v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.05826v1)
+
+**Categories**: cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+As video generation models produce increasingly realistic frames, temporal relationships provide important forensic evidence beyond individual-frame appearance. Existing temporal detectors primarily characterize feature variations and similarities across frames, overlooking an important distinction: a strong visual match does not necessarily establish distinctive or self-consistent correspondence. We reveal a counterintuitive phenomenon: generated videos often exhibit higher local matching similarities than real videos, yet their matching probabilities are more diffuse and their bidirectional correspondence is less consistent. These differences persist even at comparable matching similarities, suggesting that the structure of visual correspondence provides forensic evidence beyond matching strength alone. Motivated by this insight, we propose Visual Token Cycle (VTC), a lightweight framework that models bidirectional probabilistic correspondence between learnable visual tokens. Rather than reducing correspondence to matching similarity, VTC jointly characterizes four complementary aspects: bidirectional consistency through round-trip return, matching ambiguity through transport entropy, matching strength through match similarity, and relative spatial displacement through motion residual. These properties are aggregated across multiple temporal strides to capture correspondence dynamics at different temporal scales. We further introduce GenVideo-SN, a shot-consistent, native-frame-rate evaluation protocol that mitigates sampling-related shortcuts. Extensive experiments demonstrate that VTC achieves mean AUROCs of 94.46%, 94.37%, and 95.27% on GenVideo-SN, AI-Artist, and degraded videos, respectively, outperforming the strongest competing methods by 4.93, 1.84, and 6.48 percentage points with only 1.007M parameters and 0.487 GFLOPs per video.
+
+As video generation models produce increasingly realistic frames, temporal relationships provide important forensic evidence beyond individual-frame appearance. Existing temporal detectors primarily characterize feature variations and similarities across frames, overlooking an important distinction: a strong visual match does not necessarily establish distinctive or self-consistent correspondence. We reveal a counterintuitive phenomenon: generated videos often exhibit higher local matching similarities than real videos, yet their matching probabilities are more diffuse and their bidirectional correspondence is less consistent. These differences persist even at comparable matching similarities, suggesting that the structure of visual correspondence provides forensic evidence beyond matching strength alone. Motivated by this insight, we propose Visual Token Cycle (VTC), a lightweight framework that models bidirectional probabilistic correspondence between learnable visual tokens. Rather than reducing correspondence to matching similarity, VTC jointly characterizes four complementary aspects: bidirectional consistency through round-trip return, matching ambiguity through transport entropy, matching strength through match similarity, and relative spatial displacement through motion residual. These properties are aggregated across multiple temporal strides to capture correspondence dynamics at different temporal scales. We further introduce GenVideo-SN, a shot-consistent, native-frame-rate evaluation protocol that mitigates sampling-related shortcuts. Extensive experiments demonstrate that VTC achieves mean AUROCs of 94.46%, 94.37%, and 95.27% on GenVideo-SN, AI-Artist, and degraded videos, respectively, outperforming the strongest competing methods by 4.93, 1.84, and 6.48 percentage points with only 1.007M parameters and 0.487 GFLOPs per video.
+
+</details>
+
+---
+
+## 13. One Memory, Three Interfaces: Aligned Latent Codes for Shared World Memory and the Capacity-Interference Limit / One Memory, Three Interfaces: Aligned Latent Codes for Shared World Memory and the Capacity-Interference Limit
+
+**Date**: 2026-12-03 | **arXiv**: [2612.05638v1](http://arxiv.org/abs/2612.05638v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.05638v1)
+
+**Categories**: cs.CV, cs.LG, cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+World models now keep persistent, geometry-consistent latent memory, but each consumer rebuilds its own copy: a latent cache for video generation, a rendered snapshot for language queries, a token bank for action policies. The same opened drawer is stored three times, and the copies can disagree. Recent "unified" models share a backbone, attention or an action vocabulary, not the memory itself. We propose BindGram, an alignment representation that makes one latent memory readable and writable by a generative, a language-query and an action interface while every backbone stays frozen. The test is cross-interface transfer: memory written through one interface must be read correctly through another. Two results delimit when this is possible. A capacity-interference lower bound shows that below a critical code budget no encoder can drive all three interface distortions to zero; interference is moved, never removed. A transfer bound shows that cross-interface error is at most the adapter's Lipschitz constant times the write-alignment residual, and is tight. In a controlled synthetic domain, constraining the write side raises cross-interface consistency from chance to 0.94, while an unconstrained shared store reaches only 0.43. We also evaluate on embodied generation, question answering and manipulation benchmarks.
+
+World models now keep persistent, geometry-consistent latent memory, but each consumer rebuilds its own copy: a latent cache for video generation, a rendered snapshot for language queries, a token bank for action policies. The same opened drawer is stored three times, and the copies can disagree. Recent "unified" models share a backbone, attention or an action vocabulary, not the memory itself. We propose BindGram, an alignment representation that makes one latent memory readable and writable by a generative, a language-query and an action interface while every backbone stays frozen. The test is cross-interface transfer: memory written through one interface must be read correctly through another. Two results delimit when this is possible. A capacity-interference lower bound shows that below a critical code budget no encoder can drive all three interface distortions to zero; interference is moved, never removed. A transfer bound shows that cross-interface error is at most the adapter's Lipschitz constant times the write-alignment residual, and is tight. In a controlled synthetic domain, constraining the write side raises cross-interface consistency from chance to 0.94, while an unconstrained shared store reaches only 0.43. We also evaluate on embodied generation, question answering and manipulation benchmarks.
+
+</details>
+
+---
+
+## 14. Generate, Track, Match (GTM): Zero-Shot 3D Shape Correspondence via Video Generation / Generate, Track, Match (GTM): Zero-Shot 3D Shape Correspondence via Video Generation
+
+**Date**: 2026-12-03 | **arXiv**: [2612.05610v1](http://arxiv.org/abs/2612.05610v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.05610v1)
+
+**Categories**: cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Dense correspondence between non-rigid 3D shapes remains challenging under large changes in pose and geometry, irregular sampling, and topological noise. In this work, we show that the spatiotemporal prior of a pretrained video model can be repurposed for this task. Our key insight is that a plausible visual transition must preserve the identity of parts as one shape morphs into the other, allowing correspondence to be treated as a by-product of temporal coherence. We introduce Generate, Track, Match (GTM), a zero-shot framework that generates transitions between multiview renderings of coarsely aligned shapes, tracks projected source points through the videos, and unprojects their final pixel locations onto the target geometry. Dense correspondence is then obtained by aggregating the results across views and generation seeds. GTM requires no correspondence-specific training or category-specific template, supports meshes and point clouds, and avoids intermediate 3D reconstruction or deformation fitting. Across standard benchmarks, GTM matches or surpasses the state of the art on TOPKIDS, DT4D intra, and SMAL, and outperforms the comparable point-cloud baseline on FAUST and SCAPE. We further introduce Objaverse-Animatch, a benchmark of complex animated assets, where GTM substantially outperforms all evaluated baselines.
+
+Dense correspondence between non-rigid 3D shapes remains challenging under large changes in pose and geometry, irregular sampling, and topological noise. In this work, we show that the spatiotemporal prior of a pretrained video model can be repurposed for this task. Our key insight is that a plausible visual transition must preserve the identity of parts as one shape morphs into the other, allowing correspondence to be treated as a by-product of temporal coherence. We introduce Generate, Track, Match (GTM), a zero-shot framework that generates transitions between multiview renderings of coarsely aligned shapes, tracks projected source points through the videos, and unprojects their final pixel locations onto the target geometry. Dense correspondence is then obtained by aggregating the results across views and generation seeds. GTM requires no correspondence-specific training or category-specific template, supports meshes and point clouds, and avoids intermediate 3D reconstruction or deformation fitting. Across standard benchmarks, GTM matches or surpasses the state of the art on TOPKIDS, DT4D intra, and SMAL, and outperforms the comparable point-cloud baseline on FAUST and SCAPE. We further introduce Objaverse-Animatch, a benchmark of complex animated assets, where GTM substantially outperforms all evaluated baselines.
+
+</details>
+
+---
+
+## 15. PRProducer: Automated Video Creation with a Human-Like Creative Workflow / PRProducer: Automated Video Creation with a Human-Like Creative Workflow
+
+**Date**: 2026-12-03 | **arXiv**: [2612.05608v1](http://arxiv.org/abs/2612.05608v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.05608v1)
+
+**Categories**: cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Video creation is a creative process central to applications such as advertising, marketing, and digital storytelling. However, building an automated system that faithfully translates user intentions into editable video projects remains challenging. Although recent approaches employ video generation models and multimodal large language models to assist video creation, they often simplify professional editing workflows, limiting control over composition and subsequent editing. To address these limitations, we introduce PRProducer, an automated video creation system that follows the creative workflow of professional editors. Through four specialized components, PRProducer collects assets based on user instructions, organizes them into a nested sequence hierarchy, and formulates editing guidance for each asset according to the available content and editing goals. Conditioned on this guidance and the current composition, it predicts and executes tool calls to progressively compose an editable video project. To equip the system with tool-use capabilities, we construct CreativePR, a dataset of 10,504 video projects with annotated operation traces spanning diverse creation tasks and visual styles, enabling the model to learn professional editing procedures. Extensive experiments demonstrate that PRProducer outperforms existing methods across diverse video creation and composition tasks, enabling non-specialists to create high-quality, editable videos.
+
+Video creation is a creative process central to applications such as advertising, marketing, and digital storytelling. However, building an automated system that faithfully translates user intentions into editable video projects remains challenging. Although recent approaches employ video generation models and multimodal large language models to assist video creation, they often simplify professional editing workflows, limiting control over composition and subsequent editing. To address these limitations, we introduce PRProducer, an automated video creation system that follows the creative workflow of professional editors. Through four specialized components, PRProducer collects assets based on user instructions, organizes them into a nested sequence hierarchy, and formulates editing guidance for each asset according to the available content and editing goals. Conditioned on this guidance and the current composition, it predicts and executes tool calls to progressively compose an editable video project. To equip the system with tool-use capabilities, we construct CreativePR, a dataset of 10,504 video projects with annotated operation traces spanning diverse creation tasks and visual styles, enabling the model to learn professional editing procedures. Extensive experiments demonstrate that PRProducer outperforms existing methods across diverse video creation and composition tasks, enabling non-specialists to create high-quality, editable videos.
+
+</details>
+
+---
+
+## 16. REMAIN: Remembering Past the Context in Streaming Egocentric Video / REMAIN: Remembering Past the Context in Streaming Egocentric Video
+
+**Date**: 2026-12-03 | **arXiv**: [2612.05562v1](http://arxiv.org/abs/2612.05562v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.05562v1)
+
+**Categories**: eess.IV, cs.CV, cs.IR, cs.MM
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Streaming video understanding faces a fundamental trade-off between memory efficiency and long-horizon retention. Existing streaming models discard or compress distant history, losing context from hours earlier, whereas long-video memory systems preserve it by captioning every clip with a generative model regardless of query demand. We introduce REMAIN, which pairs a local streaming window with a caption-free long-term memory. Instead of captions, REMAIN indexes past clips by two complementary keys, speech and frames, and reads the retrieved clips with the current window in one model call. By bypassing dense captioning during ingestion, REMAIN writes memory continuously at low cost while remaining ready to answer a query at any moment. On TeleEgo's multi-hour egocentric streams, REMAIN preserves accuracy on queries whose evidence lies within the window, and improves accuracy by 9.1 points once the evidence falls outside it. On EgoLifeQA's week-long stream, with every setting carried over from TeleEgo, it improves accuracy over the window alone by 7.2 points. With speech recognition as a front end shared by every method, writing the memory takes 84 to 94% less GPU time than captioning every clip. These findings demonstrate that, given transcribed speech, multi-hour egocentric streams can be indexed cheaply and interpreted strictly on demand. Code and the evaluation protocol will be released.
+
+Streaming video understanding faces a fundamental trade-off between memory efficiency and long-horizon retention. Existing streaming models discard or compress distant history, losing context from hours earlier, whereas long-video memory systems preserve it by captioning every clip with a generative model regardless of query demand. We introduce REMAIN, which pairs a local streaming window with a caption-free long-term memory. Instead of captions, REMAIN indexes past clips by two complementary keys, speech and frames, and reads the retrieved clips with the current window in one model call. By bypassing dense captioning during ingestion, REMAIN writes memory continuously at low cost while remaining ready to answer a query at any moment. On TeleEgo's multi-hour egocentric streams, REMAIN preserves accuracy on queries whose evidence lies within the window, and improves accuracy by 9.1 points once the evidence falls outside it. On EgoLifeQA's week-long stream, with every setting carried over from TeleEgo, it improves accuracy over the window alone by 7.2 points. With speech recognition as a front end shared by every method, writing the memory takes 84 to 94% less GPU time than captioning every clip. These findings demonstrate that, given transcribed speech, multi-hour egocentric streams can be indexed cheaply and interpreted strictly on demand. Code and the evaluation protocol will be released.
+
+</details>
+
+---
+
+## 17. Constrained Search Spaces for Cost-Efficient Video Understanding Harnesses / Constrained Search Spaces for Cost-Efficient Video Understanding Harnesses
+
+**Date**: 2026-12-03 | **arXiv**: [2612.05546v1](http://arxiv.org/abs/2612.05546v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.05546v1)
+
+**Categories**: cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Under a fixed visual budget, video harnesses have to decide what to observe, retain, and revisit. We introduce VideoHarness-SPACE, a search space of executable skill graphs around a frozen vision-language model (VLM). Human-specified skill implementations, input categories, and resource limits define the space; a proposer edits graph connections, activation conditions, and skill parameters. Typed outputs support reuse, while static and runtime checks enforce budgets for every input. With Qwen3.6-27B and a visual budget equivalent to 64 standard-resolution frames, the selected harness achieves 76.14% on 15,072 questions across four benchmarks, exceeding Uniform-64 by 0.96 points at nearly unchanged estimated base model computation. The same graph improves Qwen3-VL-8B-Instruct over Uniform-64 by 1.52 points without further search. Constrained program search improves video understanding while enforcing fixed visual budgets, without updating model weights.
+
+Under a fixed visual budget, video harnesses have to decide what to observe, retain, and revisit. We introduce VideoHarness-SPACE, a search space of executable skill graphs around a frozen vision-language model (VLM). Human-specified skill implementations, input categories, and resource limits define the space; a proposer edits graph connections, activation conditions, and skill parameters. Typed outputs support reuse, while static and runtime checks enforce budgets for every input. With Qwen3.6-27B and a visual budget equivalent to 64 standard-resolution frames, the selected harness achieves 76.14% on 15,072 questions across four benchmarks, exceeding Uniform-64 by 0.96 points at nearly unchanged estimated base model computation. The same graph improves Qwen3-VL-8B-Instruct over Uniform-64 by 1.52 points without further search. Constrained program search improves video understanding while enforcing fixed visual budgets, without updating model weights.
+
+</details>
+
+---
+
+## 18. AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression / AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression
+
+**Date**: 2026-12-03 | **arXiv**: [2612.05524v1](http://arxiv.org/abs/2612.05524v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.05524v1)
+
+**Categories**: cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Joint trajectory and distribution distillation aims to preserve teacher dynamics and diversity while correcting distributional drift in few-step diffusion models. However, prior joint distillation methods such as AnyFlow still suffer from diversity loss. We attribute this to insufficient guidance within large transitions and the application of trajectory and distribution supervision to different states. To address these limitations, we introduce AnyFlow 2.0, a single-stage diffusion distillation framework trained with distributional trajectory regression (DTR). The key idea of DTR is that trajectory and distribution supervision complement each other when applied to the same on-policy student states. Specifically, we continuously parameterize the student's output trajectory within each large transition and jointly apply trajectory and distribution supervision to the same intermediate states along this trajectory. By narrowing the gap between student and teacher state distributions, DTR enables more accurate teacher velocity feedback and yields more stable generation than pure velocity regression. We further introduce a parameterized fake score to mitigate distribution mixing in standard fake-score estimation, providing more accurate distributional supervision. Experiments demonstrate the benefits of joint supervision in AnyFlow 2.0, which outperforms pure trajectory-based and distribution-based methods as well as prior joint distillation baselines, achieving state-of-the-art data-free distillation across text-to-image, text-to-video, and omnimodal diffusion models ranging from 5.6B to 33B parameters. When extended to autoregressive video diffusion post-training, AnyFlow 2.0 demonstrates superior trajectory initialization in video world models and streaming generative rendering.
+
+Joint trajectory and distribution distillation aims to preserve teacher dynamics and diversity while correcting distributional drift in few-step diffusion models. However, prior joint distillation methods such as AnyFlow still suffer from diversity loss. We attribute this to insufficient guidance within large transitions and the application of trajectory and distribution supervision to different states. To address these limitations, we introduce AnyFlow 2.0, a single-stage diffusion distillation framework trained with distributional trajectory regression (DTR). The key idea of DTR is that trajectory and distribution supervision complement each other when applied to the same on-policy student states. Specifically, we continuously parameterize the student's output trajectory within each large transition and jointly apply trajectory and distribution supervision to the same intermediate states along this trajectory. By narrowing the gap between student and teacher state distributions, DTR enables more accurate teacher velocity feedback and yields more stable generation than pure velocity regression. We further introduce a parameterized fake score to mitigate distribution mixing in standard fake-score estimation, providing more accurate distributional supervision. Experiments demonstrate the benefits of joint supervision in AnyFlow 2.0, which outperforms pure trajectory-based and distribution-based methods as well as prior joint distillation baselines, achieving state-of-the-art data-free distillation across text-to-image, text-to-video, and omnimodal diffusion models ranging from 5.6B to 33B parameters. When extended to autoregressive video diffusion post-training, AnyFlow 2.0 demonstrates superior trajectory initialization in video world models and streaming generative rendering.
+
+</details>
+
+---
+
+## 19. Efficient Generative Video Compression with Causal Latent Modeling / Efficient Generative Video Compression with Causal Latent Modeling
+
+**Date**: 2026-12-03 | **arXiv**: [2612.05520v1](http://arxiv.org/abs/2612.05520v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.05520v1)
+
+**Categories**: cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Generative video codecs can synthesize realistic textures at ultra-low bitrates where conventional codecs exhibit severe perceptual degradation. However, the pursuit of increasingly powerful generative priors has resulted in systems that are computationally expensive, temporally unstable, and challenging to train and deploy. We present CGVC, a Causal Generative Video Compression framework designed for practical efficiency. We observe that tokenizer design plays a more important role in reconstruction quality than is commonly recognized. Motivated by this observation, CGVC is built upon an efficient causal video tokenizer with an enlarged information bottleneck. Temporal continuity across sequentially processed groups is maintained through causal latent coding, which propagates temporal context using a lightweight cache mechanism. In addition, a unified coding framework handles both I- and P-groups within a single model, substantially simplifying the overall system design. On UVG, CGVC achieves a 91.8% DISTS BD-Rate reduction over DCVC-RT and decodes 720p videos at 39.2 FPS (5.9$\times$ faster than GLC-Video) on a consumer GPU with 79.8% fewer computations.
+
+Generative video codecs can synthesize realistic textures at ultra-low bitrates where conventional codecs exhibit severe perceptual degradation. However, the pursuit of increasingly powerful generative priors has resulted in systems that are computationally expensive, temporally unstable, and challenging to train and deploy. We present CGVC, a Causal Generative Video Compression framework designed for practical efficiency. We observe that tokenizer design plays a more important role in reconstruction quality than is commonly recognized. Motivated by this observation, CGVC is built upon an efficient causal video tokenizer with an enlarged information bottleneck. Temporal continuity across sequentially processed groups is maintained through causal latent coding, which propagates temporal context using a lightweight cache mechanism. In addition, a unified coding framework handles both I- and P-groups within a single model, substantially simplifying the overall system design. On UVG, CGVC achieves a 91.8% DISTS BD-Rate reduction over DCVC-RT and decodes 720p videos at 39.2 FPS (5.9$\times$ faster than GLC-Video) on a consumer GPU with 79.8% fewer computations.
+
+</details>
+
+---
+
+## 20. RadGB: Joint Radar-RGB Driving Video Generation, Rain or Shine / RadGB: Joint Radar-RGB Driving Video Generation, Rain or Shine
+
+**Date**: 2026-12-03 | **arXiv**: [2612.05501v1](http://arxiv.org/abs/2612.05501v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.05501v1)
+
+**Categories**: cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Generative simulators for driving produce mostly camera video, leaving out radar, which measures range and radial velocity directly, even in darkness and glare, where cameras degrade. Existing radar generators derive radar from camera or LiDAR data, so a radar scenario can be specified only through that sensor. In poor visibility, the camera carries too little of the scene to specify a safety-critical event such as a truck braking 50 m ahead, and so does the radar derived from it. We present RadGB, to our knowledge the first generative model of joint camera and radar sequences. The user describes a scene with any combination of 3D object boxes over time, ego trajectory, text, and camera frames, and RadGB generates both sensors from it, keeping the radar tied to the scene even when the camera sees little. Building on a pretrained video diffusion model, we find, strikingly, that video pretraining transfers to radar, which the model never saw, halving the Doppler error compared with random initialization. On MAN TruckScenes, a camera-radar detector trained on real data keeps 70% of its real-data mAP on our scenes in poor visibility, versus 29% on scenes from a cascade of existing video and camera-to-radar generators retrained with the same inputs. On nuScenes, with a different vehicle and radar, a camera-radar detector keeps 84% on our scenes, versus 52%. Added to limited real data, our scenes improve fusion detection by 3.6 mAP, and editing the scene description changes both sensors. Together, these results make it practical to train and test radar perception across scenarios and visibilities, specified directly rather than through a camera.
+
+Generative simulators for driving produce mostly camera video, leaving out radar, which measures range and radial velocity directly, even in darkness and glare, where cameras degrade. Existing radar generators derive radar from camera or LiDAR data, so a radar scenario can be specified only through that sensor. In poor visibility, the camera carries too little of the scene to specify a safety-critical event such as a truck braking 50 m ahead, and so does the radar derived from it. We present RadGB, to our knowledge the first generative model of joint camera and radar sequences. The user describes a scene with any combination of 3D object boxes over time, ego trajectory, text, and camera frames, and RadGB generates both sensors from it, keeping the radar tied to the scene even when the camera sees little. Building on a pretrained video diffusion model, we find, strikingly, that video pretraining transfers to radar, which the model never saw, halving the Doppler error compared with random initialization. On MAN TruckScenes, a camera-radar detector trained on real data keeps 70% of its real-data mAP on our scenes in poor visibility, versus 29% on scenes from a cascade of existing video and camera-to-radar generators retrained with the same inputs. On nuScenes, with a different vehicle and radar, a camera-radar detector keeps 84% on our scenes, versus 52%. Added to limited real data, our scenes improve fusion detection by 3.6 mAP, and editing the scene description changes both sensors. Together, these results make it practical to train and test radar perception across scenarios and visibilities, specified directly rather than through a camera.
+
+</details>
+
+---
+
+## 21. Leave Traces Wherever It Goes: Localized Watermark Recovery for Image-to-Video Generation / Leave Traces Wherever It Goes: Localized Watermark Recovery for Image-to-Video Generation
+
+**Date**: 2026-12-03 | **arXiv**: [2612.05475v1](http://arxiv.org/abs/2612.05475v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.05475v1)
+
+**Categories**: cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Although existing image watermarking methods are robust to standard distortions, image-to-video (I2V) generation introduces object motion, viewpoint changes, and scene transitions that can progressively weaken watermark evidence across frames. This allows an adversary to exploit this degradation by discarding early frames with stronger watermark evidence and sharing only a later clip. Moreover, usable watermark signals may persist only in parts of the retained frames when the scene changes. These challenges motivate a training framework that models I2V-induced transformations for localized watermark recovery. We propose Temporal Resiliency and Adaptive Instance Localization (TRAIL), a localized watermarking framework trained with an I2V-simulated noise layer for I2V provenance tracing. The layer uses instruction-based image editing with source-preserving prompts to synthesize camera-view variations guided by an empirical I2V transformation prior and to replace backgrounds. We pair the edited images with masks reconstructed using image correspondences to provide adaptive supervision for localized watermark recovery without sampling full I2V sequences during training. Across five I2V generators, TRAIL outperforms WAM by 2.5% and 4.1% in bit accuracy under shot-transition and motion prompts, respectively.
+
+Although existing image watermarking methods are robust to standard distortions, image-to-video (I2V) generation introduces object motion, viewpoint changes, and scene transitions that can progressively weaken watermark evidence across frames. This allows an adversary to exploit this degradation by discarding early frames with stronger watermark evidence and sharing only a later clip. Moreover, usable watermark signals may persist only in parts of the retained frames when the scene changes. These challenges motivate a training framework that models I2V-induced transformations for localized watermark recovery. We propose Temporal Resiliency and Adaptive Instance Localization (TRAIL), a localized watermarking framework trained with an I2V-simulated noise layer for I2V provenance tracing. The layer uses instruction-based image editing with source-preserving prompts to synthesize camera-view variations guided by an empirical I2V transformation prior and to replace backgrounds. We pair the edited images with masks reconstructed using image correspondences to provide adaptive supervision for localized watermark recovery without sampling full I2V sequences during training. Across five I2V generators, TRAIL outperforms WAM by 2.5% and 4.1% in bit accuracy under shot-transition and motion prompts, respectively.
+
+</details>
+
+---
+
+## 22. Reading Point Tracks from Frozen Video Diffusion Transformers / Reading Point Tracks from Frozen Video Diffusion Transformers
+
+**Date**: 2026-12-03 | **arXiv**: [2612.05472v1](http://arxiv.org/abs/2612.05472v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.05472v1)
+
+**Categories**: cs.CV, cs.LG
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+We show that readout design substantially improves point tracking from frozen video diffusion transformers, without training a tracking network. Our readout combines confidence-weighted attention heads, bilinear source sampling, local position decoding and visibility estimation from one transformer block. All settings are selected on 20 labelled synthetic clips and transferred unchanged to real videos. CogVideoX-2B reaches 45.21 average Jaccard (AJ) on TAP-Vid DAVIS and 44.00 on Kinetics. Evaluating released HeFT on the same videos, queries and checkpoints with the official TAP-Vid first-query metric establishes gains on both benchmarks for CogVideoX and Wan, including +18.62 and +12.77 AJ on Kinetics. Controlled ablations on both backbones show why localisation improves: bilinear source sampling and local decoding reinforce each other, and most of the local-decoding gain comes from predicting positions between token centres. On CogVideoX, confidence weighting further improves head aggregation, whereas tested block combinations give no clear gain on the synthetic selection set. Across six checkpoints from three generator families, larger models do not consistently improve tracking under this readout. Our readout improves zero-shot correspondence estimation while keeping the video generator frozen.
+
+We show that readout design substantially improves point tracking from frozen video diffusion transformers, without training a tracking network. Our readout combines confidence-weighted attention heads, bilinear source sampling, local position decoding and visibility estimation from one transformer block. All settings are selected on 20 labelled synthetic clips and transferred unchanged to real videos. CogVideoX-2B reaches 45.21 average Jaccard (AJ) on TAP-Vid DAVIS and 44.00 on Kinetics. Evaluating released HeFT on the same videos, queries and checkpoints with the official TAP-Vid first-query metric establishes gains on both benchmarks for CogVideoX and Wan, including +18.62 and +12.77 AJ on Kinetics. Controlled ablations on both backbones show why localisation improves: bilinear source sampling and local decoding reinforce each other, and most of the local-decoding gain comes from predicting positions between token centres. On CogVideoX, confidence weighting further improves head aggregation, whereas tested block combinations give no clear gain on the synthetic selection set. Across six checkpoints from three generator families, larger models do not consistently improve tracking under this readout. Our readout improves zero-shot correspondence estimation while keeping the video generator frozen.
+
+</details>
+
+---
+
+## 23. Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming / Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming
+
+**Date**: 2026-12-03 | **arXiv**: [2612.05429v1](http://arxiv.org/abs/2612.05429v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.05429v1)
+
+**Categories**: cs.CV
+
+**Code**: https://github.com/shengshu-ai/Vidu-S3).
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+We present Vidu S3, a family of models for character interaction, video editing, and code-driven gaming. Each uses a large mixture-of-experts backbone and outputs 1080p video in real time on consumer GPUs. Vidu S3-Avatar generates character videos from speech, text instructions, and visual references. Users can ask characters to move, handle objects, or change clothes and backgrounds during a stream. Vidu S3-Editing edits incoming video streams, covering clothing changes, style transfer, background replacement, subject replacement, local editing, and visual effects. Vidu S3-Game turns game descriptions into playable worlds: agents write and update the game code, while a streaming video model renders low-fidelity RGB gameplay in a chosen visual style. All three models support synchronized left- and right-eye views for spatial interaction. Starting December 7, 2026, the model weights will be available on Hugging Face (https://huggingface.co/GensPI/Vidu-S3) and the code on GitHub (https://github.com/shengshu-ai/Vidu-S3).
+
+We present Vidu S3, a family of models for character interaction, video editing, and code-driven gaming. Each uses a large mixture-of-experts backbone and outputs 1080p video in real time on consumer GPUs. Vidu S3-Avatar generates character videos from speech, text instructions, and visual references. Users can ask characters to move, handle objects, or change clothes and backgrounds during a stream. Vidu S3-Editing edits incoming video streams, covering clothing changes, style transfer, background replacement, subject replacement, local editing, and visual effects. Vidu S3-Game turns game descriptions into playable worlds: agents write and update the game code, while a streaming video model renders low-fidelity RGB gameplay in a chosen visual style. All three models support synchronized left- and right-eye views for spatial interaction. Starting December 7, 2026, the model weights will be available on Hugging Face (https://huggingface.co/GensPI/Vidu-S3) and the code on GitHub (https://github.com/shengshu-ai/Vidu-S3).
+
+</details>
+
+---
+
+## 24. InterPlay: Bridging Physical Simulation and Flexible Video Generation / InterPlay: Bridging Physical Simulation and Flexible Video Generation
+
+**Date**: 2026-12-03 | **arXiv**: [2612.05419v1](http://arxiv.org/abs/2612.05419v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.05419v1)
+
+**Categories**: cs.CV, cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Image-to-video (I2V) models generate visually convincing videos, yet the physical interactions they produce often violate basic physics. Grounding generation in a physics simulator is a promising remedy, but existing simulation-grounded pipelines are rigid: they are tailored to specific scenarios, often require privileged inputs such as forces or material parameters, and can only depict phenomena that the simulator itself models. We present InterPlay, a training-free framework that bridges the gap between physical accuracy and generative flexibility by letting an agent balance the dynamics between a simulator and a video model. Rather than using the video model as a mere renderer, InterPlay lets it complete the dynamics: the simulator controls objects it models reliably, while the video model fills in everything else, from human motion to complex phenomena and optical effects. A vision-language model (VLM) agent connects the two: it decides which parts of the scene to simulate, supervising both the reconstruction and the scene dynamics with iterative refinements. Using our two-phase conditioning, the frozen video model is anchored to the simulated trajectories, while the rest of the scene remains free to evolve. This division of tasks extends simulation-grounded generation well beyond the simulator's scope. We evaluate it on the full Morpheus benchmark, and on InterBench, a new benchmark focused on the interaction between physics and complex phenomena. InterPlay consistently improves over its base video model on both benchmarks (MiniMax-H3: 0.750 -> 0.811 on Morpheus, 3.41 -> 3.81 on InterBench, 1-5 scale) and achieves state-of-the-art performance compared to recent video generation models and other simulation-grounded pipelines. Project page: https://genintel.github.io/InterPlay/.
+
+Image-to-video (I2V) models generate visually convincing videos, yet the physical interactions they produce often violate basic physics. Grounding generation in a physics simulator is a promising remedy, but existing simulation-grounded pipelines are rigid: they are tailored to specific scenarios, often require privileged inputs such as forces or material parameters, and can only depict phenomena that the simulator itself models. We present InterPlay, a training-free framework that bridges the gap between physical accuracy and generative flexibility by letting an agent balance the dynamics between a simulator and a video model. Rather than using the video model as a mere renderer, InterPlay lets it complete the dynamics: the simulator controls objects it models reliably, while the video model fills in everything else, from human motion to complex phenomena and optical effects. A vision-language model (VLM) agent connects the two: it decides which parts of the scene to simulate, supervising both the reconstruction and the scene dynamics with iterative refinements. Using our two-phase conditioning, the frozen video model is anchored to the simulated trajectories, while the rest of the scene remains free to evolve. This division of tasks extends simulation-grounded generation well beyond the simulator's scope. We evaluate it on the full Morpheus benchmark, and on InterBench, a new benchmark focused on the interaction between physics and complex phenomena. InterPlay consistently improves over its base video model on both benchmarks (MiniMax-H3: 0.750 -> 0.811 on Morpheus, 3.41 -> 3.81 on InterBench, 1-5 scale) and achieves state-of-the-art performance compared to recent video generation models and other simulation-grounded pipelines. Project page: https://genintel.github.io/InterPlay/.
+
+</details>
+
+---
+
+## 25. Text-Infused Attention and Foreground-Aware Modeling for Zero-Shot Temporal Action Detection / Text-Infused Attention and Foreground-Aware Modeling for Zero-Shot Temporal Action Detection
+
+**Date**: 2026-12-03 | **arXiv**: [2612.05297v1](http://arxiv.org/abs/2612.05297v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.05297v1)
+
+**Categories**: cs.CV
+
+**Code**: https://github.com/YearangLee/Ti-FAD.
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Zero-Shot Temporal Action Detection (ZSTAD) aims to classify and localize action segments in untrimmed videos for unseen action categories. Most existing ZSTAD methods utilize a foreground-based approach, limiting the integration of text and visual features due to their reliance on pre-extracted proposals. In this paper, we introduce a cross-modal ZSTAD baseline with mutual cross-attention, integrating both text and visual information throughout the detection process. Our simple approach results in superior performance compared to previous methods. Despite this improvement, we further identify a common-action bias issue that the cross-modal baseline over-focus on common sub-actions due to a lack of ability to discriminate text-related visual parts. To address this issue, we propose Text-infused attention and Foreground-aware Action Detection (Ti-FAD), which enhances the ability to focus on text-related sub-actions and distinguish relevant action segments from the background. Our extensive experiments demonstrate that Ti-FAD outperforms the state-of-the-art methods on ZSTAD benchmarks by a large margin: 41.2% (+ 11.0%) on THUMOS14 and 32.0% (+ 5.4%) on ActivityNet v1.3. Code is available at: https://github.com/YearangLee/Ti-FAD.
+
+Zero-Shot Temporal Action Detection (ZSTAD) aims to classify and localize action segments in untrimmed videos for unseen action categories. Most existing ZSTAD methods utilize a foreground-based approach, limiting the integration of text and visual features due to their reliance on pre-extracted proposals. In this paper, we introduce a cross-modal ZSTAD baseline with mutual cross-attention, integrating both text and visual information throughout the detection process. Our simple approach results in superior performance compared to previous methods. Despite this improvement, we further identify a common-action bias issue that the cross-modal baseline over-focus on common sub-actions due to a lack of ability to discriminate text-related visual parts. To address this issue, we propose Text-infused attention and Foreground-aware Action Detection (Ti-FAD), which enhances the ability to focus on text-related sub-actions and distinguish relevant action segments from the background. Our extensive experiments demonstrate that Ti-FAD outperforms the state-of-the-art methods on ZSTAD benchmarks by a large margin: 41.2% (+ 11.0%) on THUMOS14 and 32.0% (+ 5.4%) on ActivityNet v1.3. Code is available at: https://github.com/YearangLee/Ti-FAD.
+
+</details>
+
+---
+
+## 26. The Good, the Bad, and the Spurious: Interpreting and Editing Sparse Features in Vision-Language Models for Video Anomaly Detection / The Good, the Bad, and the Spurious: Interpreting and Editing Sparse Features in Vision-Language Models for Video Anomaly Detection
+
+**Date**: 2026-12-03 | **arXiv**: [2612.05272v1](http://arxiv.org/abs/2612.05272v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.05272v1)
+
+**Categories**: cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Vision-language and video models achieve strong performance across a wide range of downstream tasks, including video anomaly detection (VAD), yet their internal visual representations remain difficult to interpret. We trace individual feature activations back to representative frames and spatial regions, enabling direct inspection of the visual evidence associated with each feature. Using real-world videos containing both normal scenes and anomalous events, we identify recurring activation patterns corresponding to objects, visual states, motion, interactions, and higher-level events. We further compare these patterns across models to examine which visual concepts are shared and which exhibit model-specific characteristics. In the context of VAD, this analysis provides a representation-level view of the visual information underlying anomaly-related video understanding, beyond aggregate detection performance. Our study provides an empirical view of how modern video encoders organize visual information and demonstrates how sparse activations can serve as an interpretable lens for comparing internal video representations.
+
+Vision-language and video models achieve strong performance across a wide range of downstream tasks, including video anomaly detection (VAD), yet their internal visual representations remain difficult to interpret. We trace individual feature activations back to representative frames and spatial regions, enabling direct inspection of the visual evidence associated with each feature. Using real-world videos containing both normal scenes and anomalous events, we identify recurring activation patterns corresponding to objects, visual states, motion, interactions, and higher-level events. We further compare these patterns across models to examine which visual concepts are shared and which exhibit model-specific characteristics. In the context of VAD, this analysis provides a representation-level view of the visual information underlying anomaly-related video understanding, beyond aggregate detection performance. Our study provides an empirical view of how modern video encoders organize visual information and demonstrates how sparse activations can serve as an interpretable lens for comparing internal video representations.
+
+</details>
+
+---
+
+## 27. CoTAC: Codec-Prior-Guided Token Triage and Compression for Streaming Video Understanding / CoTAC: Codec-Prior-Guided Token Triage and Compression for Streaming Video Understanding
+
+**Date**: 2026-12-03 | **arXiv**: [2612.05248v1](http://arxiv.org/abs/2612.05248v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.05248v1)
+
+**Categories**: eess.IV, cs.CV, cs.MM
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Multimodal large language models (MLLMs) have made substantial progress in video understanding. However, continuously accumulated visual tokens in streaming inputs create growing computation and memory costs. Most existing streaming methods typically select or compress tokens only after visual encoding or prefill, leaving substantial frontend overhead during online inference. Recent studies have explored codec priors, which naturally encode the spatiotemporal redundancy of videos, but these methods often require costly training and are rarely designed for causal streaming scenarios. To address these limitations, we propose CoTAC (Codec-Prior-Guided Token Triage and Compression for Streaming Video Understanding), a strictly causal, training-free, and plug-and-play framework that uses codec priors to guide sampling, token triage, and KV cache compression. Specifically, CoTAC adaptively samples frames according to their coding costs: all I-frames are retained as scene anchors, whereas P-frames are sampled densely in rapidly changing segments and sparsely in static segments. It then uses macroblock-level motion vectors to classify visual tokens into dynamic, static details, and background. Finally, CoTAC applies type-aware KV cache compression to remove spatiotemporal redundancy from both static and dynamic memories. This design maintains bounded memory usage for video streams of arbitrary length. Under the same 6K KV cache budget, CoTAC reduces peak GPU memory by up to 8.3% and time to first token (TTFT) by up to 26.4% compared with the most efficient competing method in our evaluation. It further achieves a steady-state real-time factor of 0.429 and strong accuracy among training-free methods, reaching 81.96% on StreamingBench and 62.32% on OVO-Bench.
+
+Multimodal large language models (MLLMs) have made substantial progress in video understanding. However, continuously accumulated visual tokens in streaming inputs create growing computation and memory costs. Most existing streaming methods typically select or compress tokens only after visual encoding or prefill, leaving substantial frontend overhead during online inference. Recent studies have explored codec priors, which naturally encode the spatiotemporal redundancy of videos, but these methods often require costly training and are rarely designed for causal streaming scenarios. To address these limitations, we propose CoTAC (Codec-Prior-Guided Token Triage and Compression for Streaming Video Understanding), a strictly causal, training-free, and plug-and-play framework that uses codec priors to guide sampling, token triage, and KV cache compression. Specifically, CoTAC adaptively samples frames according to their coding costs: all I-frames are retained as scene anchors, whereas P-frames are sampled densely in rapidly changing segments and sparsely in static segments. It then uses macroblock-level motion vectors to classify visual tokens into dynamic, static details, and background. Finally, CoTAC applies type-aware KV cache compression to remove spatiotemporal redundancy from both static and dynamic memories. This design maintains bounded memory usage for video streams of arbitrary length. Under the same 6K KV cache budget, CoTAC reduces peak GPU memory by up to 8.3% and time to first token (TTFT) by up to 26.4% compared with the most efficient competing method in our evaluation. It further achieves a steady-state real-time factor of 0.429 and strong accuracy among training-free methods, reaching 81.96% on StreamingBench and 62.32% on OVO-Bench.
+
+</details>
+
+---
+
+## 28. Localizing Temporal Errors in AI-Generated Videos via JEPA Predictive Inconsistency / Localizing Temporal Errors in AI-Generated Videos via JEPA Predictive Inconsistency
+
+**Date**: 2026-12-03 | **arXiv**: [2612.05238v1](http://arxiv.org/abs/2612.05238v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.05238v1)
+
+**Categories**: cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Current video generation models produce various localized spatiotemporal defects, from low-level visual artifacts to high-level physically invalid motion. Existing evaluation metrics only measure global visual quality but fail to locate frame/segment-level errors, hindering fine-grained quality analysis and post-processing refinement. To resolve this gap, we define a binary temporal error localization task to identify localized generation flaws. We present JEPA-Loc, a lightweight reference-free framework utilizing V-JEPA/I-JEPA prediction surprises for temporal error localization. Instead of treating JEPA merely as a frozen encoder, we take its latent prediction discrepancies as core error cues and enhance them with multi-scale temporal aggregation and graph-based structural modeling for hierarchical fine-grained reasoning. Extensive experiments validate the effectiveness of our predictor-driven signals for temporal error localization. Our method establishes a robust lightweight baseline and provides practical insights for fine-grained quality assessment of synthetic videos.
+
+Current video generation models produce various localized spatiotemporal defects, from low-level visual artifacts to high-level physically invalid motion. Existing evaluation metrics only measure global visual quality but fail to locate frame/segment-level errors, hindering fine-grained quality analysis and post-processing refinement. To resolve this gap, we define a binary temporal error localization task to identify localized generation flaws. We present JEPA-Loc, a lightweight reference-free framework utilizing V-JEPA/I-JEPA prediction surprises for temporal error localization. Instead of treating JEPA merely as a frozen encoder, we take its latent prediction discrepancies as core error cues and enhance them with multi-scale temporal aggregation and graph-based structural modeling for hierarchical fine-grained reasoning. Extensive experiments validate the effectiveness of our predictor-driven signals for temporal error localization. Our method establishes a robust lightweight baseline and provides practical insights for fine-grained quality assessment of synthetic videos.
+
+</details>
+
+---
+
+## 29. PerturbationCity: Privacy-Preserving Synthetic Video / PerturbationCity: Privacy-Preserving Synthetic Video
+
+**Date**: 2026-12-03 | **arXiv**: [2612.05222v1](http://arxiv.org/abs/2612.05222v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.05222v1)
+
+**Categories**: cs.CR, cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+For privacy, videos used for person tracking should be deleted after use, yet there is demand to retain parts of them for secondary purposes such as behavior analysis. However, the privacy provided by blurring or skeletonization is hard to quantify, and gait recognition can identify individuals even from skeletons. We introduce Video-Indistinguishability, a video-specific instance of differential privacy, and propose a method that, with a fixed probability, replaces each person skeleton in a released video segment with that of a person sampled uniformly at random from the entire video. Thus, even if an individual is identified from a skeleton, they can plausibly deny having been at the location at the time of recording, while the motion of each skeleton is preserved. We implement the method in \textsc{PerturbationCity}, a synthetic video generation system, and prove that it satisfies $ε$-Video-Indistinguishability. Experiments on the PRW dataset show that the relative errors in person counts decrease from about 22--65\% at $ε= 1$ to below 8\% at $ε= 8$. Compared with releasing counts by the Laplace mechanism under the same guarantee, the synthetic video is less accurate for a few pre-specified aggregates but more accurate for per-frame counts, and it also supports behavior analysis.
+
+For privacy, videos used for person tracking should be deleted after use, yet there is demand to retain parts of them for secondary purposes such as behavior analysis. However, the privacy provided by blurring or skeletonization is hard to quantify, and gait recognition can identify individuals even from skeletons. We introduce Video-Indistinguishability, a video-specific instance of differential privacy, and propose a method that, with a fixed probability, replaces each person skeleton in a released video segment with that of a person sampled uniformly at random from the entire video. Thus, even if an individual is identified from a skeleton, they can plausibly deny having been at the location at the time of recording, while the motion of each skeleton is preserved. We implement the method in \textsc{PerturbationCity}, a synthetic video generation system, and prove that it satisfies $ε$-Video-Indistinguishability. Experiments on the PRW dataset show that the relative errors in person counts decrease from about 22--65\% at $ε= 1$ to below 8\% at $ε= 8$. Compared with releasing counts by the Laplace mechanism under the same guarantee, the synthetic video is less accurate for a few pre-specified aggregates but more accurate for per-frame counts, and it also supports behavior analysis.
+
+</details>
+
+---
+
+## 30. Semantic Token Ordering for Faithful Video Diffusion Acceleration / Semantic Token Ordering for Faithful Video Diffusion Acceleration
+
+**Date**: 2026-12-03 | **arXiv**: [2612.05158v1](http://arxiv.org/abs/2612.05158v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.05158v1)
+
+**Categories**: cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Training-free sparse attention accelerates video diffusion, but position-based blocks ignore visual content, while feature clusters either fit GPU tiles poorly or split coherent regions. We introduce SemCurve, which decouples semantic grouping from execution by ordering post-RoPE queries and keys along 1D semantic curves. Minimum-spanning-tree traversal and within-cluster seriation keep fixed-size blocks and pages coherent across cluster boundaries for unmodified paged attention kernels. A key-variance correction improves skipped-page compensation, and error-aware routing reserves budget for poorly compensated pages. Under classifier-free guidance (CFG), our coherent routing strategy shares pass-averaged semantic curves and unites per-pass page selections. This mitigates error amplification without dropping pass-specific pages. On 720p HunyuanVideo and Wan2.2, SemCurve improves PSNR against the dense video by 0.48--1.76dB over the strongest baseline, at equal or higher speed than clustering baselines, and reaches 36.90dB at a 1.69x speedup on HunyuanVideo.
+
+Training-free sparse attention accelerates video diffusion, but position-based blocks ignore visual content, while feature clusters either fit GPU tiles poorly or split coherent regions. We introduce SemCurve, which decouples semantic grouping from execution by ordering post-RoPE queries and keys along 1D semantic curves. Minimum-spanning-tree traversal and within-cluster seriation keep fixed-size blocks and pages coherent across cluster boundaries for unmodified paged attention kernels. A key-variance correction improves skipped-page compensation, and error-aware routing reserves budget for poorly compensated pages. Under classifier-free guidance (CFG), our coherent routing strategy shares pass-averaged semantic curves and unites per-pass page selections. This mitigates error amplification without dropping pass-specific pages. On 720p HunyuanVideo and Wan2.2, SemCurve improves PSNR against the dense video by 0.48--1.76dB over the strongest baseline, at equal or higher speed than clustering baselines, and reaches 36.90dB at a 1.69x speedup on HunyuanVideo.
+
+</details>
+
+---
+
+## 31. Fixed-Point Smoothing for Group-Wise Quantization / Fixed-Point Smoothing for Group-Wise Quantization
+
+**Date**: 2026-12-03 | **arXiv**: [2612.05140v1](http://arxiv.org/abs/2612.05140v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.05140v1)
+
+**Categories**: cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Smoothing enables low-bit quantization of diffusion transformers by scaling down each input activation channel while scaling up its corresponding weights. Existing methods determine the smoothing scale of each channel independently, using only that channel's statistics. Under group-wise quantization, however, multiple channels share a quantization scale, so rescaling one channel can change the quantization error of others in the same group. To account for this dependency, we formulate the minimization of the expected squared output quantization error as a fixed-point problem over the smoothing scales of all channels within each group. We then develop a training-free iterative algorithm that refines these scales jointly. The resulting scales consistently reduce output quantization error relative to existing heuristics across layers with different functions and at different block depths. This also translates to improved generation quality over existing methods across multiple model architectures and benchmarks for both image and video generation.
+
+Smoothing enables low-bit quantization of diffusion transformers by scaling down each input activation channel while scaling up its corresponding weights. Existing methods determine the smoothing scale of each channel independently, using only that channel's statistics. Under group-wise quantization, however, multiple channels share a quantization scale, so rescaling one channel can change the quantization error of others in the same group. To account for this dependency, we formulate the minimization of the expected squared output quantization error as a fixed-point problem over the smoothing scales of all channels within each group. We then develop a training-free iterative algorithm that refines these scales jointly. The resulting scales consistently reduce output quantization error relative to existing heuristics across layers with different functions and at different block depths. This also translates to improved generation quality over existing methods across multiple model architectures and benchmarks for both image and video generation.
+
+</details>
+
+---
+
+## 32. EgoWearGen: Egocentric Video Generation for Diverse Wearable Cameras from Third-Person Videos / EgoWearGen: Egocentric Video Generation for Diverse Wearable Cameras from Third-Person Videos
+
+**Date**: 2026-12-03 | **arXiv**: [2612.05088v1](http://arxiv.org/abs/2612.05088v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.05088v1)
+
+**Categories**: cs.CV, cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Egocentric video is valuable for training embodied agents, but collecting it at scale is expensive, and each recording is tied to a fixed camera placement. We present EgoWearGen, a framework that converts third-person videos into egocentric videos conditioned on explicit target camera poses, and we demonstrate it on six wearable camera placements across the head, face, chest, and wrists. We first estimate depth from the exocentric video and render the resulting point cloud from the target camera. This render provides camera motion and coarse scene layout, but under large viewpoint changes it is sparse and incomplete, weakening both scene content and camera control. To address both issues, we condition explicitly on Plücker embeddings of the target camera and introduce Cross-View Predictive Embedding (CVPE), which combines the exocentric video with the render to predict a dense semantic representation of the target view. By predicting features, not pixels, the model focuses on high-level content and layout and leaves ambiguous appearance to the generator. We inject this representation into a video diffusion model in a noise-dependent manner, guiding generation from global viewpoint and layout to local appearance and details. For in-the-wild videos without camera annotations, we further estimate the target camera trajectories from the exocentric video, extending the framework beyond calibrated datasets. Our method outperforms state-of-the-art baselines in video quality and camera accuracy. EgoWearGen opens a path to generating egocentric data for diverse wearable cameras from widely available third-person videos.
+
+Egocentric video is valuable for training embodied agents, but collecting it at scale is expensive, and each recording is tied to a fixed camera placement. We present EgoWearGen, a framework that converts third-person videos into egocentric videos conditioned on explicit target camera poses, and we demonstrate it on six wearable camera placements across the head, face, chest, and wrists. We first estimate depth from the exocentric video and render the resulting point cloud from the target camera. This render provides camera motion and coarse scene layout, but under large viewpoint changes it is sparse and incomplete, weakening both scene content and camera control. To address both issues, we condition explicitly on Plücker embeddings of the target camera and introduce Cross-View Predictive Embedding (CVPE), which combines the exocentric video with the render to predict a dense semantic representation of the target view. By predicting features, not pixels, the model focuses on high-level content and layout and leaves ambiguous appearance to the generator. We inject this representation into a video diffusion model in a noise-dependent manner, guiding generation from global viewpoint and layout to local appearance and details. For in-the-wild videos without camera annotations, we further estimate the target camera trajectories from the exocentric video, extending the framework beyond calibrated datasets. Our method outperforms state-of-the-art baselines in video quality and camera accuracy. EgoWearGen opens a path to generating egocentric data for diverse wearable cameras from widely available third-person videos.
+
+</details>
+
+---
+
+## 33. Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky / Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky
+
+**Date**: 2026-12-03 | **arXiv**: [2612.05086v1](http://arxiv.org/abs/2612.05086v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.05086v1)
+
+**Categories**: cs.CV, cs.LG
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Simulating a hypothetical scenario in a real city requires more than rendering it: one must determine what the scenario implies at that location, and where and from what height to observe it. A flood spreading across a district is best seen from above; a tree falling onto a street, from the ground. A recent real-city world model, Seoul World Model (SWM1), renders long-range videos across Seoul from retrieved street-view images, but it leaves these decisions to user-specified text prompts and camera paths, and it observes the city only from street level. To mitigate these limitations, we present Seoul World Model 2 (SWM2), an agentic world simulator that makes these decisions from a natural-language query and observes the city from street level to aerial views. Its agentic workflow derives scenario constraints from terrain, building, and other geospatial records, and plans a camera route at the altitude the scenario calls for. It then edits the retrieved references into a simulation draft that shows the scenario's extent and progression while preserving the surrounding cityscape, and the world model synthesizes the dynamics between these states. To observe the city from above, we synthesize flight videos from sparse aerial panoramas. The world model is trained jointly on aerial and street-level videos, with camera motion normalized to a shared scale so that the same camera control applies at both altitudes. SWM2 reduces street-level FVD by 27.3% and aerial camera error by 65.9% relative to SWM1. It also achieves the best simulation performance among the evaluated video world models and video editing models.
+
+Simulating a hypothetical scenario in a real city requires more than rendering it: one must determine what the scenario implies at that location, and where and from what height to observe it. A flood spreading across a district is best seen from above; a tree falling onto a street, from the ground. A recent real-city world model, Seoul World Model (SWM1), renders long-range videos across Seoul from retrieved street-view images, but it leaves these decisions to user-specified text prompts and camera paths, and it observes the city only from street level. To mitigate these limitations, we present Seoul World Model 2 (SWM2), an agentic world simulator that makes these decisions from a natural-language query and observes the city from street level to aerial views. Its agentic workflow derives scenario constraints from terrain, building, and other geospatial records, and plans a camera route at the altitude the scenario calls for. It then edits the retrieved references into a simulation draft that shows the scenario's extent and progression while preserving the surrounding cityscape, and the world model synthesizes the dynamics between these states. To observe the city from above, we synthesize flight videos from sparse aerial panoramas. The world model is trained jointly on aerial and street-level videos, with camera motion normalized to a shared scale so that the same camera control applies at both altitudes. SWM2 reduces street-level FVD by 27.3% and aerial camera error by 65.9% relative to SWM1. It also achieves the best simulation performance among the evaluated video world models and video editing models.
+
+</details>
+
+---
+
+## 34. CoLE: Coordinated Learning and Evolution of Acceleration Policies for Video Diffusion / CoLE: Coordinated Learning and Evolution of Acceleration Policies for Video Diffusion
+
+**Date**: 2026-12-03 | **arXiv**: [2612.05037v1](http://arxiv.org/abs/2612.05037v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.05037v1)
+
+**Categories**: cs.CV, cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Iterative denoising over long spatiotemporal sequences makes video diffusion inference prohibitively slow. While coordinating resolution scheduling, sparse attention, and prediction reuse promises substantial speedups, existing methods rely on isolated heuristics, static recipes, or deployment-level stacks, failing to address decisions that are both sample-dependent and sequentially coupled. We introduce CoLE (Coordinated Learning and Evolution), a two-stage framework that pairs sample-adaptive policy learning with trajectory-level program evolution. First, we design a shared, state-conditioned base controller trained on matched counterfactual trajectories to capture sample and phase preferences. Because combinatorial rollout costs force supervision to isolate mechanisms against fixed plans and miss joint cross-mechanism trade-offs, CoLE freezes this learned base and uses an offline LLM agent to evolve a coordinating conditional rule program. From execution feedback, the agent proposes joint edits, evaluates candidates with downstream decisions recomputed on complete trajectories, and adapts search guidance, while deployment incurs zero LLM overhead. On Wan2.1-T2V-1.3B, CoLE achieves 5.91$\times$ and 6.59$\times$ end-to-end speedups over Native Wan on VBench and EvalCrafter with under a 0.2-point VBench drop and a 1-point EvalCrafter gain, cutting latency by nearly 30% beyond our fully learned variant and transferring to CogVideoX-2B and Wan2.2-TI2V-5B. Project page: https://atsusawa.github.io/CoLE.
+
+Iterative denoising over long spatiotemporal sequences makes video diffusion inference prohibitively slow. While coordinating resolution scheduling, sparse attention, and prediction reuse promises substantial speedups, existing methods rely on isolated heuristics, static recipes, or deployment-level stacks, failing to address decisions that are both sample-dependent and sequentially coupled. We introduce CoLE (Coordinated Learning and Evolution), a two-stage framework that pairs sample-adaptive policy learning with trajectory-level program evolution. First, we design a shared, state-conditioned base controller trained on matched counterfactual trajectories to capture sample and phase preferences. Because combinatorial rollout costs force supervision to isolate mechanisms against fixed plans and miss joint cross-mechanism trade-offs, CoLE freezes this learned base and uses an offline LLM agent to evolve a coordinating conditional rule program. From execution feedback, the agent proposes joint edits, evaluates candidates with downstream decisions recomputed on complete trajectories, and adapts search guidance, while deployment incurs zero LLM overhead. On Wan2.1-T2V-1.3B, CoLE achieves 5.91$\times$ and 6.59$\times$ end-to-end speedups over Native Wan on VBench and EvalCrafter with under a 0.2-point VBench drop and a 1-point EvalCrafter gain, cutting latency by nearly 30% beyond our fully learned variant and transferring to CogVideoX-2B and Wan2.2-TI2V-5B. Project page: https://atsusawa.github.io/CoLE.
+
+</details>
+
+---
+
+## 35. Does Inference-Time Reasoning Really Improve Video Understanding? / Does Inference-Time Reasoning Really Improve Video Understanding?
+
+**Date**: 2026-12-03 | **arXiv**: [2612.04859v1](http://arxiv.org/abs/2612.04859v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.04859v1)
+
+**Categories**: cs.CV, cs.CL, cs.LG
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Video understanding models achieve impressive accuracy on recent benchmarks, but do these benchmarks truly measure genuine grounded understanding? We systematically investigate this question by controlling frame sampling density across VideoMME, Video-MMMU, and LVBench, pairing thinking and no-thinking modes on identical sampled frames. Our analysis identifies shortcuts in 33.33%, 41.00%, and 12.46% of questions, respectively, through world knowledge, answer-choice structure, or frame-level cues that allow models to answer correctly without engaging temporal visual evidence. Requiring temporal grounding---both correct answers and temporal localization---exposes a wide gap between answering questions and locating supporting evidence. To address these limitations, we introduce TGVMME, a temporally grounded benchmark with 1,500 questions requiring both answer correctness and temporal localization. Using TGVMME to analyze reasoning models, we find that inference-time reasoning yields small or mixed changes under sparse sampling and grows with frame sampling density across evaluated model families. On existing benchmarks, reasoning gains concentrate on detected shortcut questions in aggregate: +3.99 percentage points compared with -2.84 points on the remaining questions, a +6.83-point paired contrast with a 95% confidence interval of [+5.68, +7.98]. Finally, for Qwen3-VL on TGVMME, raising frame sampling density from 0.2 to 1 frame per second yields +19.84 answer-accuracy points, compared with +1.44 points from enabling reasoning at 1 frame per second, demonstrating the value of frame-efficient architectures and grounded video evaluation.
+
+Video understanding models achieve impressive accuracy on recent benchmarks, but do these benchmarks truly measure genuine grounded understanding? We systematically investigate this question by controlling frame sampling density across VideoMME, Video-MMMU, and LVBench, pairing thinking and no-thinking modes on identical sampled frames. Our analysis identifies shortcuts in 33.33%, 41.00%, and 12.46% of questions, respectively, through world knowledge, answer-choice structure, or frame-level cues that allow models to answer correctly without engaging temporal visual evidence. Requiring temporal grounding---both correct answers and temporal localization---exposes a wide gap between answering questions and locating supporting evidence. To address these limitations, we introduce TGVMME, a temporally grounded benchmark with 1,500 questions requiring both answer correctness and temporal localization. Using TGVMME to analyze reasoning models, we find that inference-time reasoning yields small or mixed changes under sparse sampling and grows with frame sampling density across evaluated model families. On existing benchmarks, reasoning gains concentrate on detected shortcut questions in aggregate: +3.99 percentage points compared with -2.84 points on the remaining questions, a +6.83-point paired contrast with a 95% confidence interval of [+5.68, +7.98]. Finally, for Qwen3-VL on TGVMME, raising frame sampling density from 0.2 to 1 frame per second yields +19.84 answer-accuracy points, compared with +1.44 points from enabling reasoning at 1 frame per second, demonstrating the value of frame-efficient architectures and grounded video evaluation.
+
+</details>
+
+---
+
+## 36. Did It Actually Happen? Benchmarking Hallucinations in Instruction-Guided Procedural Video Understanding / Did It Actually Happen? Benchmarking Hallucinations in Instruction-Guided Procedural Video Understanding
+
+**Date**: 2026-12-03 | **arXiv**: [2612.04816v1](http://arxiv.org/abs/2612.04816v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.04816v1)
+
+**Categories**: cs.CV, cs.AI, cs.RO
+
+**Code**: https://github.com/chen-psi/EgoProof.
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Multimodal large language models (MLLMs) are increasingly used to understand procedural activities from egocentric videos, often with the help of textual instructions. However, textual instructions may differ from what actually happens in the video, leading models to make claims that are not supported by visual evidence. Moreover, a correct final answer does not necessarily mean that the model has correctly understood the underlying actions. In this paper, we introduce EgoProof, a benchmark designed to investigate these failures in procedural video understanding. EgoProof contains 5,010 multiple-choice and 242 temporal-localization questions from three existing datasets: IMPACT, EgoOops, and HoloAssist. We evaluate models under four textual instruction conditions to measure how their predictions change when the accompanying instructions are neutral, helpful, or misleading. We further introduce Dependency-Complete Accuracy (DCA), which evaluates whether a model correctly answers not only a procedural question but also the underlying visual questions needed to support its answer. Our evaluation of 17 MLLMs reveals substantial weaknesses. Misleading instructions increase the selection of a designated incorrect answer by 42.9-81.3 percentage points (pp) compared to neutral instructions on questions initially answered correctly without instructions. Furthermore, seven hallucination mitigation configurations achieve at most 7.8% DCA under misleading instructions, showing that reducing susceptibility to misleading text does not necessarily improve the understanding of visual evidence. EgoProof provides a benchmark for evaluating both the reliability of procedural judgments and their consistency with the observed video evidence. Data, code, and evaluation tools are available at https://github.com/chen-psi/EgoProof.
+
+Multimodal large language models (MLLMs) are increasingly used to understand procedural activities from egocentric videos, often with the help of textual instructions. However, textual instructions may differ from what actually happens in the video, leading models to make claims that are not supported by visual evidence. Moreover, a correct final answer does not necessarily mean that the model has correctly understood the underlying actions. In this paper, we introduce EgoProof, a benchmark designed to investigate these failures in procedural video understanding. EgoProof contains 5,010 multiple-choice and 242 temporal-localization questions from three existing datasets: IMPACT, EgoOops, and HoloAssist. We evaluate models under four textual instruction conditions to measure how their predictions change when the accompanying instructions are neutral, helpful, or misleading. We further introduce Dependency-Complete Accuracy (DCA), which evaluates whether a model correctly answers not only a procedural question but also the underlying visual questions needed to support its answer. Our evaluation of 17 MLLMs reveals substantial weaknesses. Misleading instructions increase the selection of a designated incorrect answer by 42.9-81.3 percentage points (pp) compared to neutral instructions on questions initially answered correctly without instructions. Furthermore, seven hallucination mitigation configurations achieve at most 7.8% DCA under misleading instructions, showing that reducing susceptibility to misleading text does not necessarily improve the understanding of visual evidence. EgoProof provides a benchmark for evaluating both the reliability of procedural judgments and their consistency with the observed video evidence. Data, code, and evaluation tools are available at https://github.com/chen-psi/EgoProof.
+
+</details>
+
+---
+
+## 37. Nostos: Towards Place Permanence in Interactive World Generation / Nostos: Towards Place Permanence in Interactive World Generation
+
+**Date**: 2026-12-03 | **arXiv**: [2612.04759v1](http://arxiv.org/abs/2612.04759v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.04759v1)
+
+**Categories**: cs.CV, cs.AI, cs.GR, cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+When a user explores an interactive video world and returns to an earlier viewpoint, the surrounding scene should still be there even as characters and vehicles move on. Current streaming world models lack this place permanence: even with a full lifelong key-value (KV) cache, past tokens remain in their original camera views, so the scene drifts upon return. We present Nostos, a view-aligned projective memory for streaming video diffusion transformers (DiTs) that adds only 0.115% trainable parameters without modifying the backbone or its KV cache. At each segment, Nostos retrieves recent and long-lag past views by 3D frustum overlap, warps them into the live camera in pixel space, and re-encodes them with causal reliability cues. Simply injecting warped views would drag moving subjects back to past poses. Instead, a reader trained on causal past prefixes uses a static-surface prior and Null-slotted cross-attention to reuse static structure and keep foreground actors coherent and moving. Conditioning only the high-noise denoising steps anchors coarse 3D layout, while unconditioned low-noise steps avoid blurring fine texture under monocular warp errors. Nostos raises revisit background PSNR over native Hy-Nomas from 10.78 to 16.46 dB on third-person game loops and 8.55 to 14.46 dB in CARLA, and lifts held-out first-person endpoint PSNR from 9.72 to 13.67 dB. Across these benchmarks, it also outperforms Matrix-Game 3.5, Memorizon, and SANA-WM in revisit fidelity, even when they receive the initial frame on text-only prompts, and generalizes to single-image-initialized worlds.
+
+When a user explores an interactive video world and returns to an earlier viewpoint, the surrounding scene should still be there even as characters and vehicles move on. Current streaming world models lack this place permanence: even with a full lifelong key-value (KV) cache, past tokens remain in their original camera views, so the scene drifts upon return. We present Nostos, a view-aligned projective memory for streaming video diffusion transformers (DiTs) that adds only 0.115% trainable parameters without modifying the backbone or its KV cache. At each segment, Nostos retrieves recent and long-lag past views by 3D frustum overlap, warps them into the live camera in pixel space, and re-encodes them with causal reliability cues. Simply injecting warped views would drag moving subjects back to past poses. Instead, a reader trained on causal past prefixes uses a static-surface prior and Null-slotted cross-attention to reuse static structure and keep foreground actors coherent and moving. Conditioning only the high-noise denoising steps anchors coarse 3D layout, while unconditioned low-noise steps avoid blurring fine texture under monocular warp errors. Nostos raises revisit background PSNR over native Hy-Nomas from 10.78 to 16.46 dB on third-person game loops and 8.55 to 14.46 dB in CARLA, and lifts held-out first-person endpoint PSNR from 9.72 to 13.67 dB. Across these benchmarks, it also outperforms Matrix-Game 3.5, Memorizon, and SANA-WM in revisit fidelity, even when they receive the initial frame on text-only prompts, and generalizes to single-image-initialized worlds.
+
+</details>
+
+---
+
+## 38. WikiVideoQA: Linking Videos to Encyclopedic Knowledge / WikiVideoQA: Linking Videos to Encyclopedic Knowledge
+
+**Date**: 2026-12-02 | **arXiv**: [2612.04507v1](http://arxiv.org/abs/2612.04507v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.04507v1)
+
+**Categories**: cs.CV, cs.AI, cs.CL, cs.MM
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Many questions about real-world videos cannot be answered from their visual content alone, as they require identifying the specific entity on screen and recalling long-tail knowledge that video language models often lack. For images, this problem is typically addressed by retrieving external documents, assuming that the entity is clearly visible in a single, curated image. In videos, however, the same entity may appear only briefly, under occlusion, or across shifting viewpoints, making the localization of visual evidence about the entity an integral part of the problem. To foster research in this direction, we introduce WikiVideoQA, the first large-scale dataset for knowledge-based video question answering paired with controlled Wikipedia corpora. It contains 108.5k question--answer pairs over 15.5k video--entity pairs, filtered by a human-aligned multimodal judge and grounded in reference Wikipedia pages and supporting passages, together with two nested knowledge bases of 200k and 2M pages. Benchmarking several video language models, we show that retrieval is a more effective lever than scale, and that it enables a 9B model to surpass open models up to 40$\times$ larger. Still, current retrievers leave a large margin with respect to an oracle provided with the reference page, and their effectiveness on visually dynamic videos strongly depends on the selected input frames.
+
+Many questions about real-world videos cannot be answered from their visual content alone, as they require identifying the specific entity on screen and recalling long-tail knowledge that video language models often lack. For images, this problem is typically addressed by retrieving external documents, assuming that the entity is clearly visible in a single, curated image. In videos, however, the same entity may appear only briefly, under occlusion, or across shifting viewpoints, making the localization of visual evidence about the entity an integral part of the problem. To foster research in this direction, we introduce WikiVideoQA, the first large-scale dataset for knowledge-based video question answering paired with controlled Wikipedia corpora. It contains 108.5k question--answer pairs over 15.5k video--entity pairs, filtered by a human-aligned multimodal judge and grounded in reference Wikipedia pages and supporting passages, together with two nested knowledge bases of 200k and 2M pages. Benchmarking several video language models, we show that retrieval is a more effective lever than scale, and that it enables a 9B model to surpass open models up to 40$\times$ larger. Still, current retrievers leave a large margin with respect to an oracle provided with the reference page, and their effectiveness on visually dynamic videos strongly depends on the selected input frames.
+
+</details>
+
+---
+
+
+
+</details>
+
 <details><summary><b>2026-12-04 (39 papers)</b></summary>
 
 # arXiv Video Papers - 2026-12-04
