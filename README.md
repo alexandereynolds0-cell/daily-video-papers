@@ -7,6 +7,7 @@
 ## 📚 论文索引
 
 <!-- PAPERS_INDEX_START -->
+- [2026-12-10](papers/2026-12-10.md) - 11 papers
 - [2026-12-09](papers/2026-12-09.md) - 35 papers
 - [2026-12-08](papers/2026-12-08.md) - 31 papers
 - [2026-12-07](papers/2026-12-07.md) - 1 papers
@@ -199,6 +200,194 @@
 ## Daily Papers
 
 <!-- PAPERS_CONTENT_START -->
+<details><summary><b>2026-12-10 (11 papers)</b></summary>
+
+# arXiv Video Papers - 2026-12-10
+
+**Paper Count**: 11
+
+---
+
+## 1. A Benchmark for Zero-Shot Temporal Action Detection with Multimodal Large Language Models / 多模态大语言模型的零样本时间动作检测基准
+
+**Date**: 2026-12-09 | **arXiv**: [2612.15254v1](http://arxiv.org/abs/2612.15254v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.15254v1)
+
+**Categories**: cs.RO, cs.AI, cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Annotating untrimmed video for embodied learning demands both accurate temporal localization and faithful semantic description of fine-grained interactions. Although general-purpose multimodal large language models (MLLMs) can readily summarize video content, their ability to produce precise, event-level annotations directly remains underexplored. We benchmark six general-purpose MLLMs across six datasets spanning conventional action detection, egocentric interactions, and robotic manipulation under explicit zero-shot constraints, without target-task training or labeled demonstrations. A unified prompting interface elicits temporal boundaries and semantic attributes, while evaluation preserves each dataset's native schema and metrics. To extend this evaluation to embodied manipulation, we introduce Ego-Engine, a dataset of 402 videos and 5,188 annotated events covering everyday human activity and factory robot execution. Both subsets provide event boundaries and descriptions, while the human subset additionally supports hand-action-object evaluation, with 200 human videos reserved for a competition with non-public ground truth. Controlled studies with Qwen isolate the effects of visual sampling, spatial resolution, temporal context, reasoning effort, and timestamp placement. Complementary diagnostics show that strong temporal overlap can conceal imprecise boundaries, semantic errors persist among temporally matched events, and model rankings shift across tasks and localization tolerances. Together, our benchmark, dataset, and diagnostic analyses pinpoint where current MLLMs fall short of reliable temporal annotation and clarify how inference choices govern annotation quality.
+
+为体现学习注释未修剪的视频需要准确的时间定位和细粒度交互的忠实语义描述。尽管通用多模态大语言模型 (MLLM) 可以轻松概括视频内容，但它们直接生成精确的事件级注释的能力仍未得到充分开发。我们在六个数据集上对六个通用 MLLM 进行了基准测试，这些数据集涵盖传统动作检测、以自我为中心的交互以及显式零样本约束下的机器人操作，无需目标任务训练或标记演示。统一的提示界面引出时间边界和语义属性，而评估则保留每个数据集的本机模式和指标。为了将这种评估扩展到具体操作，我们引入了 Ego-Engine，这是一个包含 402 个视频和 5,188 个带注释事件的数据集，涵盖日常人类活动和工厂机器人执行。两个子集都提供事件边界和描述，而人类子集还支持手部动作对象评估，并保留 200 个人类视频用于与非公开的真实情况进行竞争。使用 Qwen 进行的对照研究隔离了视觉采样、空间分辨率、时间背景、推理工作和时间戳放置的影响。补充诊断表明，强烈的时间重叠可以隐藏不精确的边界，语义错误在时间匹配的事件中持续存在，并且模型排名在任务和定位容差之间发生变化。我们的基准、数据集和诊断分析共同查明了当前 MLLM 缺乏可靠时间注释的地方，并阐明了推理选择如何控制注释质量。
+
+</details>
+
+---
+
+## 2. Genius-Holo: Unified Robot Learning with Semantic World Prediction / Genius-Holo：具有语义世界预测的统一机器人学习
+
+**Date**: 2026-12-09 | **arXiv**: [2612.15208v1](http://arxiv.org/abs/2612.15208v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.15208v1)
+
+**Categories**: cs.RO, cs.AI, cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+World-action models (WAMs) enhance dynamics modeling in robotic policies by predicting physical world changes. However, their visual prediction representations struggle to balance physical fidelity with action relevance. Moreover, existing WAMs encode task semantics and given actions through separate conditioning pathways. Their understanding module remains isolated from prediction and control objectives, which decouples task semantics from action-induced state changes. We propose Genius-Holo, a Mixture-of-Transformers (MoT) model that jointly learns vision-language understanding, world prediction, and action generation. First, we introduce the Temporally Consistent Representation Autoencoder (T-RAE), which combines pretrained visual semantic features with temporally consistent reconstruction to construct a semantically rich, decodable video latent space. This space maintains video generation fidelity while providing more effective visual prediction supervision for action learning. Second, Genius-Holo encodes all task conditions in a single understanding tower, jointly optimized for vision-language understanding, world prediction, and action generation. This representation integrates task semantics with action-induced state changes and conditions a separately parameterized generation tower. Following joint pretraining on multiple data sources and post-training on target tasks, the model supports independent or joint generation of actions and future videos. Genius-Holo achieves state-of-the-art performance on the LIBERO and RoboTwin 2.0 simulation benchmarks and four real-world robotic manipulation tasks.
+
+世界动作模型 (WAM) 通过预测物理世界的变化来增强机器人策略中的动态建模。然而，他们的视觉预测表示很难平衡物理保真度和动作相关性。此外，现有的 WAM 通过单独的调节路径对任务语义和给定动作进行编码。他们的理解模块仍然与预测和控制目标隔离，这将任务语义与动作引起的状态变化分离。我们提出了 Genius-Holo，一种变形金刚混合 (MoT) 模型，可以共同学习视觉语言理解、世界预测和动作生成。首先，我们介绍时间一致表示自动编码器（T-RAE），它将预训练的视觉语义特征与时间一致重建相结合，构建语义丰富、可解码的视频潜在空间。该空间保持视频生成保真度，同时为动作学习提供更有效的视觉预测监督。其次，Genius-Holo 将所有任务条件编码在一个理解塔中，并针对视觉语言理解、世界预测和动作生成进行联合优化。这种表示将任务语义与动作引起的状态变化和条件集成到单独参数化的发电塔中。经过多个数据源的联合预训练和目标任务的后训练，该模型支持独立或联合生成动作和未来视频。 Genius-Holo 在 LIBERO 和 RoboTwin 2.0 模拟基准以及四个现实世界的机器人操作任务上实现了最先进的性能。
+
+</details>
+
+---
+
+## 3. From Local Scores to Local Laws: Limits and Guarantees of Temporal Locality in Video Diffusion / 从局部分数到局部法律：视频传播中时间局部性的限制和保证
+
+**Date**: 2026-12-09 | **arXiv**: [2612.14941v1](http://arxiv.org/abs/2612.14941v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.14941v1)
+
+**Categories**: cs.AI, cs.IT, cs.LG
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Temporally local scores are attractive for long-video diffusion, but local denoising accuracy need not imply a correct local output law. We locate this implication boundary for variance-preserving reverse diffusions. First, an exact Gaussian VP counterexample has zero score residual on an observed coordinate at every time and state, yet a hidden-coordinate perturbation changes its output marginal. We then prove continuous-time and Gaussian-innovation Euler buffered finite-propagation bounds. A row-hybrid and coalescing-control argument bounds observed-path TV by residual energy inside a buffer plus a Poisson-tail propagation factor multiplying controlled exterior energy; the Euler factor truncates at its finite step cone. For fixed windows the bounds have no explicit clip-length factor when these quantities are uniform. For Gaussian autoregressive videos with banded precision and uniform spectral bounds, we prove geometric decay of noised-score interactions and, for a fixed noise schedule, an end-to-end, clip-length-uniform worst-window TV rate from \(N(0,I)\) for an oracle, symmetrically precision-truncated reverse Euler sampler. Full-joint error can accumulate, and its bound carries a \(\sqrt L\) factor. A secondary global decomposition separates initialization, approximation, temporal truncation, and discretization; bounding its approximation term by training-law error requires a separate sampler-law transfer condition. Controlled checks reported in the extended version, using exact Gaussian calculations and a nonlinear mixture-of-AR score oracle, exhibit the predicted global/local separation and radius-versus-estimation tradeoff; they are not evidence that current video generators satisfy the assumptions. The results identify the dynamical control missing between local score accuracy and local-law convergence.
+
+时间局部分数对于长视频扩散很有吸引力，但局部去噪精度不一定意味着正确的局部输出规律。我们为保留方差的反向扩散找到了这个蕴含边界。首先，精确的高斯 VP 反例在每个时间和状态的观察坐标上的残差为零，但隐藏坐标扰动会改变其输出边际。然后我们证明连续时间和高斯创新欧拉缓冲的有限传播界限。行混合和合并控制参数通过缓冲器内的剩余能量加上泊松尾传播因子乘以受控的外部能量来限制观察路径电视；欧拉因子在其有限步锥处截断。对于固定窗口，当这些数量均匀时，边界没有明确的剪辑长度因子。对于具有带状精度和统一频谱边界的高斯自回归视频，我们证明了噪声分数相互作用的几何衰减，并且对于固定噪声计划，来自 \(N(0,I)\) 的端到端、剪辑长度均匀的最差窗口电视速率用于预言机、对称精度截断反向欧拉采样器。全关节误差可以累积，并且其界限带有 \(\sqrt L\) 因子。二次全局分解将初始化、近似、时间截断和离散化分开；通过训练律误差来限制其近似项需要单独的采样器律传递条件。扩展版本中报告的受控检查，使用精确的高斯计算和非线性混合 AR 分数预言机，展示了预测的全局/局部分离和半径与估计的权衡；它们并不是当前视频生成器满足假设的证据。结果发现局部分数精度和局部规律收敛之间存在动态控制缺失。
+
+</details>
+
+---
+
+## 4. PAD-WAM: Predict As Needed in World Action Model / PAD-WAM：根据世界行动模型的需要进行预测
+
+**Date**: 2026-12-09 | **arXiv**: [2612.14844v1](http://arxiv.org/abs/2612.14844v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.14844v1)
+
+**Categories**: cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+In World-Action Models (WAMs), action generation is typically coupled with future prediction. However, it remains unclear whether every prediction benefits action generation. Future generation, especially future video generation, is computationally expensive and can introduce misleading information into control when prediction accuracy is limited. More essentially, if a policy can selectively invoke predictions when they are most informative, much like human decision-making, it is more likely to capture task-relevant information while avoiding unnecessary computation. To this end, we introduce Predict As Needed (PAD), which jointly learns when to predict and how to act within a shared WAM. A lightweight gating module uses current-state features to route between a frozen predictive branch and a direct branch equipped with trainable visual and action adapters, prior to future or action denoising. The gate and adapters are trained from shared returns on mixed-policy trajectories, with online action distillation from the predictive branch supporting direct control. On LIBERO-Plus, PAD achieves 73.7% success versus 68.4% for always-predict Fast-WAM-IDM, only invoking prediction on 58.9% of executed action chunks, leading to a 1.35x inference speedup over Fast-WAM-IDM. Across two long-horizon real-world precise manipulation tasks, PAD achieves 46.7% average success including unseen tests, exceeding Fast-WAM-IDM by 32.3 percentage points. These results support jointly adapting prediction allocation and direct control for efficient, robust manipulation.
+
+在世界动作模型（WAM）中，动作生成通常与未来预测相结合。然而，目前尚不清楚每个预测是否都有利于行动的产生。未来的生成，尤其是未来的视频生成，计算成本很高，并且当预测精度有限时可能会在控制中引入误导性信息。更本质的是，如果策略可以在信息最丰富时有选择地调用预测，就像人类决策一样，那么它更有可能捕获与任务相关的信息，同时避免不必要的计算。为此，我们引入了按需预测 (PAD)，它共同学习何时预测以及如何在共享 WAM 中采取行动。在未来或动作去噪之前，轻量级门控模块使用当前状态特征在冻结预测分支和配备可训练视觉和动作适配器的直接分支之间进行路由。门和适配器通过混合策略轨迹上的共享回报进行训练，并从支持直接控制的预测分支中进行在线操作蒸馏。在 LIBERO-Plus 上，PAD 取得了 73.7% 的成功率，而始终预测的 Fast-WAM-IDM 的成功率为 68.4%，仅对 58.9% 的已执行操作块调用预测，与 Fast-WAM-IDM 相比，推理速度提高了 1.35 倍。在两项长期现实世界精确操作任务中，PAD 取得了 46.7% 的平均成功率（包括未见过的测试），比 Fast-WAM-IDM 高出 32.3 个百分点。这些结果支持联合调整预测分配和直接控制，以实现高效、稳健的操作。
+
+</details>
+
+---
+
+## 5. GazeMem: Gaze-Guided Object Memory for Long Egocentric Video Question Answering / GazeMem：用于长自我中心视频问答的凝视引导对象记忆
+
+**Date**: 2026-12-09 | **arXiv**: [2612.14510v1](http://arxiv.org/abs/2612.14510v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.14510v1)
+
+**Categories**: cs.CV, cs.AI, cs.CL, cs.LG
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+A wearable assistant could help users recall details from past activities, such as where they left a water bottle, which requires locating relevant object observations within hours or days of video. Existing long-video question answering (QA) systems often rely on clip-level scene descriptions for retrieval, but these can omit individual objects and their details. Tracking and describing every detected object is costly, while the objects relevant to future questions are unknown. We introduce GazeMem, a gaze-guided object memory that augments existing QA systems with detailed object evidence. The wearer's gaze determines which objects receive detailed records. Because a brief look may not reveal an object's state or location, GazeMem tracks selected objects before and after moments of attention to gather complementary views. Describing these views together makes object observations searchable even when scene descriptions omit them, while retained images support inspection of visual details. At question time, GazeMem retrieves relevant object records and supplies them alongside the existing QA system's evidence, without modifying its retrieval or answering model. Across two long egocentric video QA benchmarks, GazeMem improves accuracy on object-related questions by 4.8-16.4 percentage points when integrated with two memory-based QA systems. By using gaze to select which objects receive detailed records, GazeMem matches exhaustive selection in coverage of queried objects while producing 42% fewer records.
+
+可穿戴助手可以帮助用户回忆过去活动的细节，例如他们把水瓶放在哪里，这需要在视频的几小时或几天内找到相关的物体观察结果。现有的长视频问答（QA）系统通常依赖于剪辑级场景描述来进行检索，但这些系统可能会忽略单个对象及其细节。跟踪和描述每个检测到的对象的成本很高，而与未来问题相关的对象是未知的。我们引入了 GazeMem，这是一种凝视引导的对象记忆，可以通过详细的对象证据增强现有的 QA 系统。佩戴者的目光决定了哪些物体会收到详细记录。由于短暂的观察可能无法揭示对象的状态或位置，因此 GazeMem 会在关注时刻之前和之后跟踪选定的对象以收集补充视图。即使场景描述省略了这些视图，一起描述这些视图也可以搜索对象观察结果，同时保留的图像支持视觉细节的检查。在提问时，GazeMem 检索相关对象记录并将其与现有 QA 系统的证据一起提供，而无需修改其检索或回答模型。在两个以自我为中心的长视频 QA 基准测试中，当与两个基于内存的 QA 系统集成时，GazeMem 将对象相关问题的准确性提高了 4.8-16.4 个百分点。通过使用凝视来选择哪些对象接收详细记录，GazeMem 可以匹配查询对象覆盖范围的详尽选择，同时生成的记录数量减少 42%。
+
+</details>
+
+---
+
+## 6. StreamST: Real-Time Streaming Space-Time Video Super-Resolution with Diffusion Models / StreamST：具有扩散模型的实时流时空视频超分辨率
+
+**Date**: 2026-12-09 | **arXiv**: [2612.14373v1](http://arxiv.org/abs/2612.14373v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.14373v1)
+
+**Categories**: cs.CV, cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Space-time video super-resolution (STVSR) aims to increase both the spatial resolution and frame rate of videos. Existing diffusion-based methods achieve strong restoration quality, but their high inference cost limits real-time processing of continuous video streams. To address this limitation, we propose StreamST, to the best of our knowledge, the first diffusion-based framework for real-time streaming STVSR. StreamST aggregates temporal context through block-causal modeling, restores the input frames at high resolution in a single step, and uses them to guide intermediate frame generation. To exploit spatial priors from image super-resolution models, we introduce rolling reference memory (RRM) and image prior distillation (IPD). RRM enhances selected input frames with an image super-resolution model and keeps the latest reference available to subsequent chunks even after it leaves the history window. IPD transfers spatial priors from an image super-resolution teacher to the video model, improving detail restoration and perceptual quality. Experiments on both synthetic and real-world benchmarks show that StreamST achieves competitive perceptual quality while delivering 1080p video at 48 FPS in real time, $40.3\times$ faster than existing diffusion-based STVSR methods such as OSDEnhancer.
+
+时空视频超分辨率（STVSR）旨在提高视频的空间分辨率和帧速率。现有的基于扩散的方法实现了很强的恢复质量，但其高推理成本限制了连续视频流的实时处理。为了解决这一限制，据我们所知，我们提出了 StreamST，这是第一个基于扩散的实时流 STVSR 框架。 StreamST 通过块因果建模聚合时间上下文，一步以高分辨率恢复输入帧，并使用它们来指导中间帧生成。为了利用图像超分辨率模型的空间先验，我们引入了滚动参考存储器（RRM）和图像先验蒸馏（IPD）。 RRM 使用图像超分辨率模型增强选定的输入帧，并为后续块保留最新的参考，即使在它离开历史窗口后也是如此。 IPD 将空间先验从图像超分辨率教师传输到视频模型，从而提高细节恢复和感知质量。合成基准和真实世界基准的实验表明，StreamST 实现了具有竞争力的感知质量，同时以 48 FPS 实时提供 1080p 视频，比现有基于扩散的 STVSR 方法（例如 OSDEnhancer）快 40.3 美元\倍$。
+
+</details>
+
+---
+
+## 7. Back to Structure: Refining Object State Predictions in World Models with Latent Graph Representations / 回到结构：使用潜在图表示细化世界模型中的对象状态预测
+
+**Date**: 2026-12-09 | **arXiv**: [2612.14321v1](http://arxiv.org/abs/2612.14321v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.14321v1)
+
+**Categories**: cs.LG, cs.AI, cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+World models predict scene evolution by learning how objects change and interact. Their learned perception and dynamics components provide a reusable foundation, yet the underlying object relations are often left implicit, lacking explicit structural inductive biases. This motivates a relational plug-in that brings explicit structure to predictions while reusing pretrained components. It must fit the host's existing prediction interfaces and refine states without distorting its learned representations. We therefore introduce RelWorld, a graph-structured plug-in that organizes object dependencies through latent graph representations without retraining the host. RelWorld comprises two core components for input-side and output-side adaptation. Temporal discrete interaction modeling maintains history-dependent edge modes to selectively route relational messages to the frozen predictor. Building on the resulting predictions, continuous relation-weighted state refinement learns directed cross-object influences to produce bounded state corrections within the host's learned space, retaining its original prediction as a reference. Extensive experiments across six pretrained hosts show that RelWorld's plug-in adaptation outperforms unmodified hosts and representative plug-ins in video prediction, physical scene understanding, and goal-conditioned planning, while requiring less than 5\% of the host training time for additional adaptation.
+
+世界模型通过学习对象如何变化和交互来预测场景演变。他们学到的感知和动力学组件提供了可重用的基础，但底层的对象关系通常是隐含的，缺乏明确的结构归纳偏差。这催生了一个关系插件，它可以在重用预训练组件的同时为预测带来明确的结构。它必须适合主机现有的预测接口并完善状态，而不扭曲其学习的表示。因此，我们引入了 RelWorld，这是一个图结构插件，它通过潜在图表示来组织对象依赖关系，而无需重新训练主机。 RelWorld包含输入侧和输出侧适配的两个核心组件。时间离散交互建模维护历史相关的边缘模式，以选择性地将关系消息路由到冻结的预测器。基于所得预测，连续关系加权状态细化学习定向跨对象影响，以在宿主的学习空间内产生有界状态校正，并保留其原始预测作为参考。在六个预训练主机上进行的大量实验表明，RelWorld 的插件适配在视频预测、物理场景理解和目标条件规划方面优于未修改的主机和代表性插件，同时需要不到 5\% 的主机训练时间来进行额外的适配。
+
+</details>
+
+---
+
+## 8. QUASAR: Query-Adaptive Sparse Attention with Recovery for Video Generation / QUASAR：具有视频生成恢复功能的查询自适应稀疏注意力
+
+**Date**: 2026-12-09 | **arXiv**: [2612.14231v1](http://arxiv.org/abs/2612.14231v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.14231v1)
+
+**Categories**: cs.CV, cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Long spatiotemporal attention in video Diffusion Transformers becomes an inference bottleneck as sequences grow. Existing sparse attention methods can be tightly coupled to sparse-operator implementations, while accuracy compensation may be insufficient or overly complex, limiting the speed-accuracy trade-off of sparse attention. We propose QUASAR, which uses a block-relevance score to select KV blocks for exact computation and restores the contributions of the remaining blocks. Selection has two variants: Full-Domain scores all legal KV blocks, while Candidate-Constrained applies the same score within a candidate set provided by an external sparse-attention method. Recovery estimates the contributions of unselected blocks within the selection domain by default from block summaries of their key/value statistics and combines them with exact attention under the same normalization, with Recovery states at different query granularities. We prove a candidate coverage theorem, an exact selected-set change bound, and a hierarchical recovery bound that separates value dispersion, mass mismatch, and branch normalization. In Wan2.1, QUASAR with per-query Recovery at 85% sparsity achieves VBench AVG5 of 0.8301 (Dense: 0.8347) with 1.54x end-to-end speedup. At 720p, QUASAR reaches up to 2.41x end-to-end speedup with more than 93% sparsity while retaining AVG5 0.8215, within 0.0053 of dense attention. Results across sparse-attention backends, video models, KV-block geometries, and hardware demonstrate portability of QUASAR.
+
+随着序列的增长，视频扩散变压器中的长时空注意力成为推理瓶颈。现有的稀疏注意力方法可以与稀疏算子实现紧密耦合，而精度补偿可能不足或过于复杂，从而限制了稀疏注意力的速度与精度权衡。我们提出了 QUASAR，它使用块相关性分数来选择 KV 块进行精确计算并恢复剩余块的贡献。选择有两种变体：全域对所有合法 KV 块进行评分，而候选约束在外部稀疏注意力方法提供的候选集中应用相同的分数。默认情况下，恢复根据其键/值统计信息的块摘要估计选择域内未选定块的贡献，并在相同的标准化下将它们与精确注意结合起来，并在不同的查询粒度下恢复状态。我们证明了候选覆盖定理、精确的选择集变化界限以及分离值离散、质量失配和分支归一化的分层恢复界限。在 Wan2.1 中，每查询恢复为 85% 稀疏度的 QUASAR 实现了 0.8301 的 VBench AVG5（密集：0.8347），端到端加速为 1.54 倍。在 720p 时，QUASAR 的端到端加速高达 2.41 倍，稀疏性超过 93%，同时保留 AVG5 0.8215，在密集注意力的 0.0053 以内。稀疏注意力后端、视频模型、KV 块几何结构和硬件的结果证明了 QUASAR 的可移植性。
+
+</details>
+
+---
+
+## 9. Out of Nowhere: Geometry-Grounded, Training-Free Insertion of Vulnerable Road Users for Stress-Testing Driving Models / 凭空而来：以几何为基础、无需培训即可插入弱势道路使用者以进行压力测试驾驶模型
+
+**Date**: 2026-12-09 | **arXiv**: [2612.14180v1](http://arxiv.org/abs/2612.14180v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.14180v1)
+
+**Categories**: cs.CV, cs.AI, cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+The events that decide the safety of a driving model (a child darting out from behind a parked car) are almost absent from recorded fleet data and dangerous to stage. We present a pipeline that inserts such events into real monocular driving video and uses them to stress-test open driving models. Current video editors are not made for this: text-driven editors cannot be told where the child should go, and most insertion models that follow a box or a trajectory must be trained for the task and can still leave the box empty. Our pipeline needs no training. A scenario is written like a test protocol and a planner turns it into a path in the scene and a box in every frame, so each inserted child comes with planned ground truth: 2D boxes and 3D ground-plane positions, occlusion masks, the reveal frame and the time to collision. The renderer is a training-free wrapper around a pretrained video diffusion model: it changes only the sampling loop, not the model. An SDEdit-style masked-blend pass turns a person-shaped hint in the box into a child that fits the scene, and keeps the source unchanged outside the edited region; without the hint, the same pass leaves the box empty. Pinning the real car's latent makes the child emerge from behind the car, not painted over it. We build OoN-Bench, a corner-case benchmark inspired by Euro NCAP child tests, in which every threat clip has a matched clip without the child, so that, together with perception controls, scenario failures can be told apart from synthesis artifacts. We test four open driving models, with a 2D detector as a perception reference, and measure whether they perceive the child and whether their plans change because of it. On windows with the child verified visible, 1 s after it appears, the models perceive it in only 35-71% of cases, against 84% for the detector; the plans cross the child's path as often with the child as without it.
+
+记录的车队数据中几乎不存在决定驾驶模型安全性的事件（一个孩子从停放的汽车后面冲出来），并且对舞台来说是危险的。我们提出了一个管道，将此类事件插入真实的单目驾驶视频中，并使用它们对开放驾驶模型进行压力测试。当前的视频编辑器并不是为此而设计的：文本驱动的编辑器无法被告知孩子应该去哪里，并且大多数遵循盒子或轨迹的插入模型必须针对该任务进行训练，并且仍然可以将盒子留空。我们的管道不需要培训。场景的编写方式类似于测试协议，规划器​​将其转换为场景中的路径和每个帧中的盒子，因此每个插入的子项都带有计划的地面实况：2D 盒子和 3D 地平面位置、遮挡蒙版、显示帧和碰撞时间。渲染器是预训练视频扩散模型的免训练包装器：它仅更改采样循环，而不更改模型。 SDEdit 风格的蒙版混合通道将框中的人形提示转变为适合场景的子项，并在编辑区域之外保持源不变；如果没有提示，同样的通行证会让盒子空着。固定真实汽车的潜伏，使孩子从汽车后面出现，而不是涂在汽车上。我们构建了 OoN-Bench，这是一个受 Euro NCAP 儿童测试启发的极端情况基准测试，其中每个威胁剪辑都有一个没有儿童的匹配剪辑，这样，与感知控制一起，可以将场景故障与合成工件区分开来。我们测试了四种开放式驾驶模型，以 2D 探测器作为感知参考，并测量它们是否感知到孩子以及他们的计划是否因此而改变。在孩子被验证可见的窗户上，孩子出现 1 秒后，模型仅在 35-71% 的情况下感知到它，而探测器为 84%；无论有孩子还是没有孩子，这些计划都会经常与孩子发生冲突。
+
+</details>
+
+---
+
+## 10. Towards Fine-Grained Scalable Video Compression / 迈向细粒度可扩展视频压缩
+
+**Date**: 2026-12-09 | **arXiv**: [2612.14173v1](http://arxiv.org/abs/2612.14173v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.14173v1)
+
+**Categories**: eess.IV, cs.CV, cs.MM
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Scalable video coding encodes a video once and lets each receiver decode, from a subset of the same bitstream, the quality that matches its bandwidth. However, existing neural scalable video coding methods usually rely on a small number of predefined layers or stages, resulting in sparse reconstruction points and a limited quality range. When the desired reconstruction quality falls outside this scalable range, additional layers must be trained or independently encoded bitstreams are still required, which weakens the main advantage of scalable coding. In this paper, we propose a fine-grained quality-scalable neural video codec with a wide operating range. Building on an invertible video codec, we reformulate its entropy-coded latent grid as a prefix-decodable representation, in which every cumulative group of latent channels forms a valid reconstruction point and each additional group refines the quality. To make the intermediate prefixes reliable, we introduce a schedule-aware Matryoshka-style rate--distortion objective that jointly optimizes sampled prefixes during training. Experiments on the UVG dataset show that a single bitstream can provide fine-grained decoding points covering over 20 dB in PSNR with smooth prefix-wise rate--distortion behavior. Compared with JSVM and SHM, the proposed method saves 30.0% and 12.8% BD-rate in terms of PSNR and 61.7% and 45.7% in terms of MS-SSIM.
+
+可扩展视频编码对视频进行一次编码，然后让每个接收器从同一比特流的子集解码与其带宽相匹配的质量。然而，现有的神经可扩展视频编码方法通常依赖于少量的预定义层或阶段，导致重建点稀疏且质量范围有限。当所需的重建质量超出此可扩展范围时，必须训练附加层或仍然需要独立编码的比特流，这削弱了可扩展编码的主要优势。在本文中，我们提出了一种具有广泛操作范围的细粒度质量可扩展神经视频编解码器。在可逆视频编解码器的基础上，我们将其熵编码的潜在网格重新表述为可前缀解码的表示，其中每个累积的潜在通道组形成一个有效的重建点，并且每个附加组都改进了质量。为了使中间前缀可靠，我们引入了一个调度感知的俄罗斯套娃风格的率失真目标，该目标在训练期间联合优化采样的前缀。 UVG 数据集上的实验表明，单个比特流可以提供覆盖超过 20 dB PSNR 的细粒度解码点，并具有平滑的前缀速率失真行为。与JSVM和SHM相比，该方法在PSNR方面节省了30.0%和12.8%的BD-rate，在MS-SSIM方面节省了61.7%和45.7%。
+
+</details>
+
+---
+
+## 11. ANIMACT: What Breaks When Characters Meet? A Capability Taxonomy for Multi-Reference Animated Video Generation / ANIMACT：角色相遇时会发生什么？多参考动画视频生成的能力分类法
+
+**Date**: 2026-12-08 | **arXiv**: [2612.13992v1](http://arxiv.org/abs/2612.13992v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.13992v1)
+
+**Categories**: cs.CV, cs.LG
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Reference-conditioned animated video generation requires models to preserve visually specified characters and props while executing a short story with the correct actions, interactions, and bindings. Animation makes this evaluation particularly challenging: stylized deformation and exaggerated motion may be intentional, while identity, contact, weight, and who-acted-on-whom must remain visually clear. Existing benchmarks capture parts of this problem, but do not jointly evaluate reference-grounded story execution within a single generated clip. We introduce ANIMACT, a human evaluation benchmark that combines 14 overall criteria with eight targeted capability probes, covering reference fidelity, action execution, role assignment, interaction, identity preservation, and temporal, spatial, and physical stability. The benchmark contains 317 human-verified stories spanning 64 characters and 13 props; 95% are multi-character, and each conditions on 1--4 reference assets together with evaluation-only visual and action annotations. Across 1,902 clips from six reference-to-video systems, Seedance-2.5 is the clear overall leader, yet substantial failures remain: 40% of scripted character-to-character interaction edges do not occur, appearance consistency degrades as reference load increases while entity presence remains stable, and only 6.4% of clips pass all applicable evaluation axes. Finally, we show that AI judges recover aggregate model trends much better than individual human judgments, making them useful for relative model comparisons but not yet a replacement for fine-grained human evaluation.
+
+参考条件动画视频生成要求模型保留视觉上指定的角色和道具，同时使用正确的动作、交互和绑定执行短篇故事。动画使这种评估特别具有挑战性：风格化的变形和夸张的动作可能是故意的，而身份、接触、重量和谁对谁做了动作必须在视觉上保持清晰。现有的基准测试捕获了该问题的部分内容，但并未在单个生成的剪辑中联合评估基于参考的故事执行情况。我们推出了 ANIMACT，这是一个人类评估基准，它结合了 14 项总体标准和 8 个有针对性的能力探针，涵盖参考保真度、动作执行、角色分配、交互、身份保存以及时间、空间和物理稳定性。该基准包含 317 个经过人工验证的故事，涉及 64 个角色和 13 个道具； 95% 是多角色，每个条件都基于 1--4 个参考资产以及仅评估的视觉和动作注释。在来自六个参考视频系统的 1,902 个剪辑中，Seedance-2.5 明显处于领先地位，但仍然存在重大缺陷：40% 的脚本字符间交互边缘没有出现，外观一致性随着参考负载的增加而降低，而实体存在保持稳定，并且只有 6.4% 的剪辑通过了所有适用的评估轴。最后，我们表明人工智能法官比人类个人判断更好地恢复总体模型趋势，这使得它们对于相对模型比较很有用，但尚未取代细粒度的人类评估。
+
+</details>
+
+---
+
+
+
+</details>
+
 <details><summary><b>2026-12-09 (35 papers)</b></summary>
 
 # arXiv Video Papers - 2026-12-09
