@@ -5,6 +5,7 @@ Daily updates of world model related arXiv papers.
 ## Papers Index
 
 <!-- PAPERS_INDEX_START -->
+- [2026-12-18](papers/2026-12-18.md) - 23 papers
 - [2026-12-17](papers/2026-12-17.md) - 27 papers
 - [2026-12-16](papers/2026-12-16.md) - 18 papers
 - [2026-12-11](papers/2026-12-11.md) - 17 papers
@@ -203,6 +204,386 @@ Daily updates of world model related arXiv papers.
 ## Daily Papers
 
 <!-- PAPERS_CONTENT_START -->
+<details><summary><b>2026-12-18 (23 papers)</b></summary>
+
+# arXiv World Model Papers - 2026-12-18
+
+**Paper Count**: 23
+
+---
+
+## 1. Nambu World Model with Volume Preservation / 具有体积保留的南部世界模型
+
+**Date**: 2026-12-17 | **arXiv**: [2612.28314v1](http://arxiv.org/abs/2612.28314v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.28314v1)
+
+**Categories**: cs.LG, cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+World models learn predictive representations of environmental dynamics, but unconstrained latent transitions can distort state distributions and accumulate errors over long horizons. We propose Nambu World Model (NWM), which explicitly incorporates multiple invariants to better constrain the learning of physical dynamics. The learned Nambu dynamics preserve latent volume, providing a structural constraint against latent volume collapse in long-horizon world-model rollouts. To retain this property under discretization, we adopt a volume-preserving Strang splitting scheme that exactly preserves latent volume at each prediction step. Experiments on an image-only planar-binary task across three seeds show that NWM combines improved long-horizon prediction accuracy, stable latent volume evolution, and robustness to moderate step-size changes.
+
+世界模型学习环境动态的预测表示，但不受约束的潜在转变可能会扭曲状态分布并在长期内累积误差。我们提出了南部世界模型（NWM），它明确地结合了多个不变量以更好地约束物理动力学的学习。学习到的 Nambu 动力学保留了潜在体积，为长期世界模型推出中的潜在体积崩溃提供了结构约束。为了在离散化下保留这一属性，我们采用了体积保留斯特朗分割方案，该方案在每个预测步骤中精确保留潜在体积。对三个种子的纯图像平面二值任务进行的实验表明，NWM 结合了改进的长范围预测精度、稳定的潜在体积演化以及对适度步长变化的鲁棒性。
+
+</details>
+
+---
+
+## 2. PianoDream: Sample-Efficient Dexterous Piano Playing through Differentiable World Models / PianoDream：通过可微的世界模型进行高效采样的灵巧钢琴演奏
+
+**Date**: 2026-12-17 | **arXiv**: [2612.28310v1](http://arxiv.org/abs/2612.28310v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.28310v1)
+
+**Categories**: cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Bimanual piano playing is a demanding test of dexterous manipulation. Reinforcement learning for this task typically trains a separate model-free policy for each piece over millions of environment steps, and the contact physics it acquires remains implicit in a value function tied to that piece's score. Different pieces, however, share the same hand and key dynamics and differ only in the score, which also specifies the reward directly. We introduce PianoDream, a differentiable world-model reinforcement learning method that learns a single score-independent model of these dynamics and turns a score into motion by differentiating its reward through a few predicted steps. Three designs adapt it to contact-rich control: idle fingers are prepared before their notes, short rollouts cover the near-term effects of each action, and state values are learned at real states for the current policy. Across the 12 ETUDE-12 pieces, PianoDream reaches a mean F1 of 0.785, compared with 0.561 for DroQ, scores higher on every piece, and reaches 0.522 after only 64k environment steps, compared with 0.122. One multi-piece PianoDream policy plays ten held-out pieces zero-shot with F1 0.516, compared with 0.270 for DroQ. Our analysis bounds the policy-gradient error by model and critic errors, explaining why a few model steps from real states suffice and why experience transfers across pieces only with reachable goals.
+
+双手弹奏钢琴是对灵巧操作的严格考验。此任务的强化学习通常会在数百万个环境步骤中为每个部分训练单独的无模型策略，并且它获得的接触物理仍然隐含在与该部分得分相关的价值函数中。然而，不同的棋子共享相同的手牌和关键动力，仅分数不同，分数也直接指定奖励。我们引入了 PianoDream，这是一种可微的世界模型强化学习方法，它学习这些动态的单个分数独立模型，并通过几个预测步骤区分其奖励，将分数转化为运动。三种设计使其适应接触丰富的控制：闲置的手指在记录之前做好准备，短暂的推出涵盖每个操作的近期影响，以及在当前策略的真实状态下学习状态值。在 12 首 ETUDE-12 乐曲中，PianoDream 的平均 F1 为 0.785，而 DroQ 的平均 F1 为 0.561，每首乐曲的得分都更高，并且仅在 64k 环境步骤后就达到了 0.522，而 DroQ 的平均 F1 为 0.122。一项多件 PianoDream 策略以 F1 0.516 零射击播放十个保留的件，而 DroQ 为 0.270。我们的分析通过模型和批评家错误限制了政策梯度错误，解释了为什么来自真实状态的几个模型步骤就足够了，以及为什么经验只能在可实现的目标下跨部分转移。
+
+</details>
+
+---
+
+## 3. GoWAM: World Action Models with Subgoal Imagination / GoWAM：具有子目标想象力的世界行动模型
+
+**Date**: 2026-12-17 | **arXiv**: [2612.28160v1](http://arxiv.org/abs/2612.28160v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.28160v1)
+
+**Categories**: cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+World Action Models (WAMs) jointly predict future visual dynamics and robot actions, offering a promising paradigm for robotic manipulation. However, predicting how the environment evolves does not necessarily indicate what state the robot should reach to complete its current subtask, limiting progress awareness in long-horizon tasks. We propose GoWAM, a goal-aware World Action Model that introduces subgoal imagination to guide long-horizon action learning. By jointly predicting short-horizon future frames and subtask completion states, GoWAM complements local dynamics prediction with goal-directed visual supervision. We further incorporate subtask-structured historical memory to capture task progress and joint video--action self-distillation to transfer memory-conditioned knowledge to a memory-free student, enabling efficient action prediction without historical memory or video rollout at inference. Experiments on LIBERO-Plus and RoboDojo demonstrate competitive performance without prior robot-data pretraining, including an average score of 10.64 on RoboDojo. Across three real-world manipulation tasks, GoWAM achieves 90% overall success. Notably, on a challenging 20-subtask handbag-packing task involving deformable objects, GoWAM outperforms the robot-data-pretrained $π_{0.5}$ by 50 percentage points in success rate.
+
+世界动作模型（WAM）共同预测未来的视觉动态和机器人动作，为机器人操纵提供了一个有前景的范例。然而，预测环境如何演变并不一定表明机器人应该达到什么状态才能完成当前的子任务，从而限制了长视野任务中的进度意识。我们提出了 GoWAM，一种目标感知的世界行动模型，它引入了子目标想象力来指导长期行动学习。通过联合预测短期未来帧和子任务完成状态，GoWAM 通过目标导向的视觉监督补充了局部动态预测。我们进一步结合子任务结构的历史记忆来捕获任务进度和联合视频动作自蒸馏，将记忆调节的知识转移给无记忆的学生，从而在推理时无需历史记忆或视频展示即可实现高效的动作预测。 LIBERO-Plus 和 RoboDojo 上的实验展示了无需事先进行机器人数据预训练的竞争性能，其中 RoboDojo 的平均得分为 10.64。在三个现实世界的操作任务中，GoWAM 取得了 90% 的总体成功率。值得注意的是，在涉及可变形物体的具有挑战性的 20 个子任务的手提包包装任务中，GoWAM 的成功率比机器人数据预训练的 $π_{0.5}$ 高出 50 个百分点。
+
+</details>
+
+---
+
+## 4. See as I Move, Move as I See: World Modeling with Human Motion / 随我移动而看，随我所见而移动：利用人体运动进行世界建模
+
+**Date**: 2026-12-17 | **arXiv**: [2612.28024v1](http://arxiv.org/abs/2612.28024v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.28024v1)
+
+**Categories**: cs.CV, cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Human motion and egocentric vision are inherently coupled, allowing humans to anticipate what they see from how they move, and infer how they move from what they see. Yet existing approaches largely model these two directions separately, overlooking their reciprocal dependencies. In this paper, we introduce SeeMo, a human motion world model that unifies motion-conditioned future video generation (See as I Move) and 3D motion reconstruction from egocentric video (Move as I See). Our key insight is that these complementary capabilities can emerge by learning only how independently pretrained video and motion generators interact, without jointly retraining them. To this end, we propose Visuomotor Bridges (VMBs), a bidirectional conditioning mechanism that connects frozen generators through joint attention, allowing either modality to serve as a condition or generation target while mutually exchanging information. Furthermore, VMB exploits temporal correspondence through Temporally Local Grouped (TLG) Attention, improving both performance and computational efficiency. By keeping both generators frozen, SeeMo preserves their pretrained generative priors and retains their original conditioning capabilities, enabling flexible inference pipelines such as text-guided motion reconstruction without additional training. Extensive experiments show that SeeMo achieves 6.6% lower PA-MPJPE than the strongest GT camera conditioned baseline without requiring camera trajectories, while reducing motion conditioned video FVD by 28.9% compared with EgoControl.
+
+人类运动和以自我为中心的视觉本质上是耦合的，使人类能够根据自己的移动方式预测自己所看到的内容，并根据所看到的内容推断自己如何移动。然而，现有的方法很大程度上分别对这两个方向进行建模，忽略了它们的相互依赖关系。在本文中，我们介绍了 SeeMo，这是一种人类运动世界模型，它统一了运动调节的未来视频生成（See as I Move）和基于自我中心视频的 3D 运动重建（Move as I See）。我们的主要见解是，这些互补功能可以通过仅学习独立预训练的视频和运动生成器如何交互而出现，而不需要联合重新训练它们。为此，我们提出了视觉运动桥（VMB），这是一种双向调节机制，通过联合注意力连接冻结的生成器，允许任一模态作为条件或生成目标，同时相互交换信息。此外，VMB 通过时间局部分组（TLG）注意力来利用时间对应性，从而提高性能和计算效率。通过保持两个生成器冻结，SeeMo 保留了其预先训练的生成先验并保留了其原始调节功能，从而无需额外的训练即可实现灵活的推理流程，例如文本引导的运动重建。大量实验表明，SeeMo 的 PA-MPJPE 比最强 GT 相机条件基线低 6.6%，无需相机轨迹，同时与 EgoControl 相比，运动条件视频 FVD 降低了 28.9%。
+
+</details>
+
+---
+
+## 5. Multiple Shooting for Gradient-Based Planning with World Models / 使用世界模型进行基于梯度的规划的多次拍摄
+
+**Date**: 2026-12-17 | **arXiv**: [2612.27954v1](http://arxiv.org/abs/2612.27954v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.27954v1)
+
+**Categories**: cs.RO, cs.LG
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Planning with world models is typically framed as a trajectory optimization problem where the goal is to find an action sequence that drives a system from an initial to a target state. Since world models are trained purely for prediction, the task-specific objective is specified only at inference, making the planner a key determinant of success. Standard approaches formulate this as a single shooting problem, where actions are the only optimization variables and the objective is evaluated by unrolling a learned latent dynamics model. However, optimizing through these rollouts compounds model errors, exposes the optimizer to many local minima, and is inherently sequential. Multiple shooting formulations sidestep these issues by treating states as additional optimization variables but traditionally rely on second-order methods that scale poorly to high-dimensional latent spaces. We propose PALM, a first-order multiple shooting planner for learned latent spaces. PALM treats latent states as explicit optimization variables and enforces dynamics consistency through an augmented Lagrangian. By relaxing dynamics constraints during optimization, PALM can move through infeasible regions and find better solutions on tasks where single shooting methods stall. We evaluate PALM on navigation (Wall, PointMaze) and manipulation (PushT) tasks. On Wall and PointMaze, PALM outperforms gradient-based baselines on average and degrades more slowly as the goal gets further: on the longest Wall crossing tasks, it succeeds on $82\%$ of tasks, against at most $31\%$ for other gradient-based planners. CEM achieves higher final success, but PALM reaches competitive success in less wall-clock time. On PushT, all planners reach similar success rates.
+
+使用世界模型进行规划通常被视为轨迹优化问题，其目标是找到驱动系统从初始状态到目标状态的动作序列。由于世界模型纯粹是为了预测而训练的，因此特定于任务的目标仅在推理时指定，这使得规划器成为成功的关键决定因素。标准方法将其表述为单个射击问题，其中动作是唯一的优化变量，并且通过展开学习的潜在动力学模型来评估目标。然而，通过这些推出进行优化会加剧模型错误，使优化器面临许多局部最小值，并且本质上是顺序的。多重射击公式通过将状态视为额外的优化变量来回避这些问题，但传统上依赖于难以扩展到高维潜在空间的二阶方法。我们提出 PALM，一种用于学习潜在空间的一阶多重射击规划器。 PALM 将潜在状态视为显式优化变量，并通过增强拉格朗日来强制动态一致性。通过在优化过程中放松动态约束，PALM 可以穿过不可行的区域，并在单次射击方法停滞的任务上找到更好的解决方案。我们评估 PALM 的导航（Wall、PointMaze）和操作（PushT）任务。在 Wall 和 PointMaze 上，PALM 的平均性能优于基于梯度的基线，并且随着目标的进一步降低，性能下降得更慢：在最长的穿越墙任务中，它成功完成了 $82\%$ 的任务，而其他基于梯度的规划器最多只能完成 $31\%$ 的任务。 CEM 取得了更高的最终成功，但 PALM 在更短的时间内取得了竞争成功。在 PushT 上，所有规划者都达到了相似的成功率。
+
+</details>
+
+---
+
+## 6. SuperDose: Sample-Efficient Treatment Learning Inside a Neural World Model for Mechanistic Physiological Models / SuperDose：机械生理模型的神经世界模型内的样本有效治疗学习
+
+**Date**: 2026-12-17 | **arXiv**: [2612.27897v1](http://arxiv.org/abs/2612.27897v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.27897v1)
+
+**Categories**: cs.LG
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Mechanistic models of physiology can serve as virtual patients for learning treatment policies, but model-free reinforcement learning may require tens of millions of simulated steps. We examined whether fitting a neural world model to simulator transitions could reduce this computational cost, including when the simulator provides no usable gradient. SuperDose fits a world model to predict physiological state one control step ahead and trains a dosing policy by backpropagating the treatment objective through 32-step rollouts of the learned model. We evaluated SuperDose using a published potassium homeostasis model and the UVA/Padova type 1 diabetes simulator with insulin-pump rules. World-model training matched the treatment score achieved by direct training through the mechanistic model while requiring up to 8.9-fold fewer simulations. With insulin-pump rules, for which the exact gradient is zero almost everywhere, it matched training through a manually relaxed simulator. Learned policies maintained normal-range potassium as long as a tuned dosing rule and kept glucose in range 83.5% of the time, compared with 77.5% for a tuned proportional-integral-derivative controller. A world model fitted once to one million designed simulations also reproduced published experiments within 0.04 mmol/L and supported additional applications without further mechanistic simulation, although rollouts diverged for some held-out virtual adults with diabetes. Neural world models can substantially reduce the mechanistic-model simulations required to learn treatment policies, including when the simulator provides no usable gradient. Their reliability, however, depends on adequate coverage of the relevant states and interventions in the training data. These findings apply to simulated physiological systems and do not establish clinical treatment performance.
+
+生理学的机械模型可以作为虚拟患者来学习治疗策略，但无模型的强化学习可能需要数千万个模拟步骤。我们研究了将神经世界模型拟合到模拟器转换是否可以降低这种计算成本，包括当模拟器不提供可用梯度时。 SuperDose 拟合了一个世界模型，可以提前一个控制步骤来预测生理状态，并通过学习模型的 32 步部署反向传播治疗目标来训练剂量策略。我们使用已发表的钾稳态模型和具有胰岛素泵规则的 UVA/Padova 1 型糖尿病模拟器来评估 SuperDose。世界模型训练与通过机械模型直接训练获得的治疗分数相匹配，同时所需的模拟次数减少了 8.9 倍。根据胰岛素泵规则，几乎所有地方的精确梯度都为零，它可以通过手动放松的模拟器进行训练。只要调整剂量规则，学习策略就能将钾维持在正常范围内，并将葡萄糖保持在 83.5% 的范围内，而调整比例积分微分控制器的这一比例为 77.5%。一个适合一百万个设计模拟的世界模型也重现了 0.04 mmol/L 范围内已发表的实验，并支持其他应用，而无需进一步的机械模拟，尽管针对一些坚持使用的虚拟成人糖尿病患者的推出有所不同。神经世界模型可以大大减少学习治疗策略所需的机械模型模拟，包括当模拟器不提供可用梯度时。然而，它们的可靠性取决于相关状态的充分覆盖和训练数据的干预。这些发现适用于模拟生理系统，并不确定临床治疗效果。
+
+</details>
+
+---
+
+## 7. Inside the Maze: Explicit Planning Costs for Navigation Latent World Models / 迷宫内部：导航潜在世界模型的显式规划成本
+
+**Date**: 2026-12-17 | **arXiv**: [2612.27870v1](http://arxiv.org/abs/2612.27870v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.27870v1)
+
+**Categories**: cs.CV, cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Latent world models support visual planning by predicting and evaluating the consequences of candidate actions. In partially observed image-goal navigation, short imagined rollouts often end at intermediate viewpoints, whose latent similarity to the goal can misrepresent progress along the remaining route. We introduce NavLWM, a task-directed latent world model with a joint-embedding predictive architecture (JEPA). It jointly learns visual dynamics, remaining geodesic distance, and blocked-motion risk, and uses these costs to evaluate imagined action sequences. On 200 Gibson episodes, learning and planning with explicit distance costs increases arrival success from 40.5% to 62.5%. Incorporating blocked-motion prediction and its corresponding planning cost further raises success to 71.0% and reduces the blocked-action rate from 35.4% to 17.8%. Training and planning ablations further show benefits from jointly learning these costs with latent dynamics and combining them during action selection. These results establish the value of explicit costs for guiding progress through partially observed spaces.
+
+潜在世界模型通过预测和评估候选行为的后果来支持视觉规划。在部分观察的图像目标导航中，短期想象的推出通常以中间视点结束，其与目标的潜在相似性可能会歪曲剩余路线的进展。我们介绍 NavLWM，一种具有联合嵌入预测架构（JEPA）的任务导向的潜在世界模型。它共同学习视觉动态、剩余测地距离和阻塞运动风险，并使用这些成本来评估想象的动作序列。在 200 个吉布森剧集中，具有明确距离成本的学习和规划将到达成功率从 40.5% 提高到 62.5%。结合阻塞运动预测及其相应的规划成本，进一步将成功率提高到 71.0%，并将阻塞动作率从 35.4% 降低到 17.8%。培训和规划消融进一步显示了共同学习这些成本与潜在动态并在行动选择期间将它们结合起来的好处。这些结果确定了通过部分观察的空间引导进展的显性成本的价值。
+
+</details>
+
+---
+
+## 8. ToyBlocks: A Simulation Framework for Scalable, Controlled Experiments in Robot Manipulation / ToyBlocks：机器人操作中可扩展、受控实验的模拟框架
+
+**Date**: 2026-12-16 | **arXiv**: [2612.27334v1](http://arxiv.org/abs/2612.27334v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.27334v1)
+
+**Categories**: cs.RO, cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Evidence on how well robot foundation models generalize, or why they fail, is often inconclusive. Real-world evaluations rarely vary camera viewpoints, object layouts, or task structure independently, and the training data of most large robot models is not available for auditing. Simulation benchmarks are reproducible, but they rarely provide large-scale training data or control over how that data is generated. This paper presents ToyBlocks, a simulation framework for contact-rich and non-prehensile manipulation of semantically annotated blocks, in which one symbolic task specification drives data generation, policy training, and evaluation. ToyBlocks generates verified long-horizon demonstrations without teleoperation by sequencing motion-planned and reinforcement-learned skills with a task and skill planner across hundreds of parallel environments, trains hierarchical and end-to-end policies on the resulting data, and evaluates them with predicate-based measures of success and partial progress. Because the same specification is available at evaluation time, ToyBlocks can withhold parts of the task space by construction and replace either level of a hierarchical policy with an oracle. We use ToyBlocks for five studies. They show that fine-tuned vision-language-action models generalize poorly to withheld workspace regions and stack heights, and that simple changes to the training data recover much of the lost success; that the failures of a hierarchical VLA can be attributed to its planner or to its controller; that a frontier model acting through ToyBlocks skills plans reliably but makes perceptual errors; that video world models predict block interactions better than latent ones; and that policies trained only on ToyBlocks data transfer to a physical robot zero-shot. We release all code, data, models, and training recipes.
+
+关于机器人基础模型的泛化能力或失败原因的证据通常是不确定的。现实世界的评估很少独立地改变相机视角、物体布局或任务结构，并且大多数大型机器人模型的训练数据无法用于审核。模拟基准是可重复的，但它们很少提供大规模训练数据或控制数据的生成方式。本文提出了 ToyBlocks，一种用于对语义注释块进行丰富接触和非全面操作的模拟框架，其中一个符号任务规范驱动数据生成、策略训练和评估。 ToyBlocks 通过在数百个并行环境中使用任务和技能规划器对运动规划和强化学习技能进行排序，生成经过验证的长期演示，无需远程操作，根据结果数据训练分层和端到端策略，并使用基于谓词的成功和部分进度度量来评估它们。因为在评估时可以使用相同的规范，所以 ToyBlocks 可以通过构造保留部分任务空间，并用预言机替换分层策略的任一级别。我们使用 ToyBlocks 进行了五项研究。他们表明，经过微调的视觉-语言-动作模型对于保留的工作空间区域和堆栈高度的泛化效果很差，并且对训练数据的简单更改可以恢复大部分失去的成功；分层 VLA 的故障可归因于其规划器或控制器；通过 ToyBlocks 技能发挥作用的前沿模型可以可靠地进行计划，但会出现感知错误；视频世界模型比潜在模型更好地预测块交互；并且该策略仅在 ToyBlocks 数据传输上进行训练，零样本传输到物理机器人。我们发布所有代码、数据、模型和训练方法。
+
+</details>
+
+---
+
+## 9. Miro: Predicted Covariates as an Internal Reference for Forecast Revision in Time Series World Models / Miro：预测协变量作为时间序列世界模型中预测修正的内部参考
+
+**Date**: 2026-12-16 | **arXiv**: [2612.27313v1](http://arxiv.org/abs/2612.27313v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.27313v1)
+
+**Categories**: cs.LG, cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Forecasting electricity prices or solar power often relies on external forecasts of future demand or weather, yet existing models treat incoming covariates as static inputs, bypassing internal covariate rollout or discarding it once an external forecast arrives. Even an accurate external forecast, however, carries opposite innovations depending on the model's prior expectation. We introduce Miro, a time series world model that brings horizon-wide state updating to future covariate space: it jointly predicts a coupled prior over future targets and covariates, updates predicted covariates via a Kalman-inspired gain, and revises targets from both updated covariates and their shift. Keeping both preserves the prior expectation even under full trust, while separating local covariate updates from a multi-step target gate lets nearby forecasts inform missing steps. Under a shared frozen prior, reading predicted covariates lowers five-task MSE from 0.271 to 0.255 with external forecasts (no average gain when zeroed); across 12 benchmarks, Miro improves clean accuracy over WorldTS and cuts strong-noise error by 19.8% over noise-trained WorldTS.
+
+预测电价或太阳能通常依赖于对未来需求或天气的外部预测，但现有模型将传入的协变量视为静态输入，绕过内部协变量推出或在外部预测到达后将其丢弃。然而，即使是准确的外部预测，也会根据模型的先前预期带来相反的创新。我们介绍 Miro，一种时间序列世界模型，它将水平范围的状态更新引入未来的协变量空间：它联合预测未来目标和协变量的耦合先验，通过卡尔曼启发的增益更新预测的协变量，并根据更新的协变量及其变化修改目标。即使在完全信任的情况下，保留两者也能保留先前的期望，同时将本地协变量更新与多步骤目标门分开，可以让附近的预测告知缺失的步骤。在共享冻结先验下，读取预测协变量可将五任务 MSE 从 0.271 降低至 0.255，并进行外部预测（归零时没有平均增益）；在 12 个基准测试中，Miro 比 WorldTS 提高了干净精度，并且比经过噪声训练的 WorldTS 减少了 19.8% 的强噪声误差。
+
+</details>
+
+---
+
+## 10. LeShell: Planning on the Gaussian Shell of LeWorldModel / LeShell：LeWorldModel高斯壳的规划
+
+**Date**: 2026-12-16 | **arXiv**: [2612.27309v1](http://arxiv.org/abs/2612.27309v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.27309v1)
+
+**Categories**: cs.LG, cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+LeWorldModel (LeWM) uses SIGReg to regularize visual embeddings toward a standard isotropic Gaussian, stabilizing latent dynamics. In high dimensions, embeddings concentrate on a thin Gaussian shell of radius $\sqrt{d_z}$. Distant states are nearly orthogonal, so ambient $\ell_2$ distances plateau near $\sqrt{2d_z}$ and static angular distances saturate. We find that temporal progress remains recoverable from frozen embeddings even on this plateau. Building on this finding, we introduce LeShell, an offline latent planner for frozen single-step LeWM that requires no world-model retraining, rewards, or online interaction. LeShell leverages the goal-directed information retained in frozen embeddings to learn both action proposals and progress estimates from the same offline trajectories. Action-Proposal Beam Search uses a goal-conditioned Gaussian mixture $π_θ$ to expand candidate trajectories in groups under a fixed budget. Progress-Aware Guidance uses a remaining-step estimator $V_φ$ for far-field pruning and ambient $\ell_2$ distance for terminal alignment. Across all four LeWM benchmarks, LeShell improves mean closed-loop success over LeWM + CEM by 14.6-38.3 percentage points and achieves a $49.3\times$ planning speedup (7.0 ms). As goal offsets increase, LeShell maintains high success rates and widens its lead over recent learned planners.
+
+LeWorldModel (LeWM) 使用 SIGReg 将视觉嵌入规范化为标准各向同性高斯，从而稳定潜在动态。在高维度中，嵌入集中在半径为 $\sqrt{d_z}$ 的薄高斯壳上。遥远的状态几乎是正交的，因此环境 $\ell_2$ 距离在 $\sqrt{2d_z}$ 附近趋于稳定，静态角距离饱和。我们发现，即使在这个平台上，时间进展仍然可以从冻结的嵌入中恢复。基于这一发现，我们引入了 LeShell，一种用于冻结单步 LeWM 的离线潜在规划器，不需要世界模型再训练、奖励或在线交互。 LeShell 利用冻结嵌入中保留的目标导向信息来从相同的离线轨迹中学习行动建议和进度估计。 Action-Proposal Beam Search 使用目标条件高斯混合 $π_θ$ 在固定预算下扩展组中的候选轨迹。进度感知指导使用剩余步估计器 $V_φ$ 进行远场修剪，并使用环境 $\ell_2$ 距离进行终端对齐。在所有四个 LeWM 基准中，LeShell 比 LeWM + CEM 将平均闭环成功率提高了 14.6-38.3 个百分点，并实现了 49.3 美元\倍的计划加速（7.0 毫秒）。随着目标抵消的增加，LeShell 保持了较高的成功率，并扩大了其对最近博学的规划者的领先优势。
+
+</details>
+
+---
+
+## 11. Cardea: Learning How Much Robot Policies Should Rely on Imagination / Cardea：了解机器人政策应在多大程度上依赖想象力
+
+**Date**: 2026-12-16 | **arXiv**: [2612.27229v1](http://arxiv.org/abs/2612.27229v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.27229v1)
+
+**Categories**: cs.RO, cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Joint video-action models, or world action models, generate an imagined future with each action chunk, which their actions attend to. The joint-modeling policy always fully relies on it and the video-free policy never does, yet neither is best on every task. We present Cardea, which learns how much to rely on the imagined future in each state. An imagination gate scales the attention from action tokens to the imagined future and leaves the future itself unchanged. Its two ends recover the two fixed policies exactly, and training only at these ends yields plausible actions at every gate in between. A lightweight gate policy, learned from task success on top of the frozen model, then sets the gate before each action chunk. On RoboTwin 2.0, Cardea reaches a success rate of 63.8% on seven hard tasks, outperforming the best endpoint policies (59.7%) and best-of-three fixed gate oracle (61.3%). On a real robot, Cardea (45%) also outperforms both fixed policies (25.0% and 30.0%). Moreover, the learned gates reveal how the reliance on the imagined future changes as the state evolves. Code and models will be released at https://orangesodahub.github.io/Cardea/
+
+联合视频动作模型，或世界动作模型，通过其动作所涉及的每个动作块生成一个想象的未来。联合建模策略总是完全依赖它，而无视频策略则永远不会依赖它，但两者都不是在每项任务上都是最好的。我们推出了 Cardea，它可以了解每个州对想象未来的依赖程度。想象门将注意力从行动标记扩展到想象的未来，并保持未来本身不变。它的两端精确地恢复了两个固定策略，并且仅在这两端进行训练才能在中间的每个门上产生合理的动作。从冻结模型之上的任务成功中学习到的轻量级门策略，然后在每个操作块之前设置门。在 RoboTwin 2.0 上，Cardea 在七项艰巨任务上达到了 63.8% 的成功率，优于最佳端点策略 (59.7%) 和三局最佳固定门预言机 (61.3%)。在真实的机器人上，Cardea (45%) 也优于两种固定策略（25.0% 和 30.0%）。此外，学习门揭示了对想象的未来的依赖如何随着国家的演变而变化。代码和模型将在 https://orangesodahub.github.io/Cardea/ 发布
+
+</details>
+
+---
+
+## 12. You Only Denoise Once: $L_1$ Fine-Tuning for One-Step Action Prediction in World Action Models / 您只需去噪一次：世界行动模型中的一步行动预测的 $L_1$ 微调
+
+**Date**: 2026-12-16 | **arXiv**: [2612.27170v1](http://arxiv.org/abs/2612.27170v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.27170v1)
+
+**Categories**: cs.RO, cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Recent advances in world action models (WAMs) have reduced the time spent on future imagination at inference. Yet many of these methods still retain iterative action denoising, which is becoming a major bottleneck of WAMs' inference efficiency. Simply reducing action denoising to one step can substantially degrade task success. We introduce L1FT ($L_1$-based one-step fine-tuning), a simple fine-tuning recipe that turns pretrained WAMs from iterative action denoising to one-pass prediction. L1FT directly supervises one-step denoised actions with only an $L_1$ loss against demonstrated action chunks. It retains the architecture, task conditioning, and non-action training objectives, without relying on teacher distillation or additional critic models. We evaluate L1FT on FastWAM, ImageWAM, and FasterWAM, where multi-step action denoising dominates the inference time. On LIBERO and RoboTwin 2.0, L1FT matches or exceeds all three models' original multi-step success rates with one-pass action prediction. On RoboTwin 2.0, it improves success over native one-step denoising by 22.2, 57.4, and 24.6 percentage points, respectively, and achieves 3.3$\sim$4.3$\times$ speedups over the original multi-step policies. With hardware acceleration, the speedup further becomes 15.6$\sim$24.4$\times$ (I/O excluded). Real-world dynamic grasping results with FastWAM also support L1FT's ability to replace iterative action denoising with one-pass prediction while preserving task success. Project page: https://haodong2000.github.io/L1FT.
+
+世界行动模型（WAM）的最新进展减少了推理中未来想象所花费的时间。然而，其中许多方法仍然保留迭代动作去噪，这正在成为 WAM 推理效率的主要瓶颈。简单地将动作去噪减少到一步可能会大大降低任务的成功率。我们引入了 L1FT（基于 $L_1$ 的单步微调），这是一种简单的微调方法，可将预训练的 WAM 从迭代动作去噪转变为一次性预测。 L1FT 直接监督一步去噪动作，与演示的动作块相比仅损失 $L_1$。它保留了架构、任务调节和非动作训练目标，而不依赖于教师蒸馏或额外的批评模型。我们在 FastWAM、ImageWAM 和 FasterWAM 上评估 L1FT，其中多步动作去噪主导推理时间。在 LIBERO 和 RoboTwin 2.0 上，L1FT 通过一次性动作预测匹配或超过了所有三个模型的原始多步成功率。在 RoboTwin 2.0 上，它比原生一步去噪的成功率分别提高了 22.2、57.4 和 24.6 个百分点，并且比原始多步策略实现了 3.3$\sim$4.3$\times$ 加速。通过硬件加速，加速比进一步变为 15.6$\sim$24.4$\times$（不包括 I/O）。 FastWAM 的真实世界动态抓取结果也支持 L1FT 能够用一次性预测取代迭代动作去噪，同时保持任务成功。项目页面：https://haodong2000.github.io/L1FT。
+
+</details>
+
+---
+
+## 13. Mind and Hand: Unifying Visual Imagination and Tool Use for Visual Reasoning / 头脑和手：统一视觉想象力和视觉推理工具的使用
+
+**Date**: 2026-12-16 | **arXiv**: [2612.27115v2](http://arxiv.org/abs/2612.27115v2) | **PDF**: [Link](http://arxiv.org/pdf/2612.27115v2)
+
+**Categories**: cs.CV, cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Visual reasoning often benefits from intermediate visual steps. Multimodal models can obtain them through one of two routes: generating images themselves (visual imagination) or calling external programs that return images (visual tool use). However, existing visual reasoning models typically rely on a single route, which has two drawbacks. No route works best across all tasks, and a model cannot turn to an alternative when its current route fails. We introduce ThinkMorph-MiHa (Mind and Hand), a single model that learns both, alongside direct answering and text reasoning. To make this possible, every route is demonstrated on the same questions, so that the choice of route is not tied to the dataset a question comes from. A small share of training trajectories also switch to the other visual route when the first one fails. Learned this way, the routes strengthen each other, and each route usually matches or beats the same route trained alone. When the first visual step fails on a navigation benchmark, training with the switching trajectories raises the accuracy from 44.7% to 65.2%. With supervised fine-tuning alone, our model achieves the highest five-benchmark average among the published models we compare with. Reinforcement learning with only a final-answer reward then shifts its route use toward the visual routes and strengthens the routes it favors, raising this average further. A visual reasoner need not choose between mind and hand.
+
+视觉推理通常受益于中间视觉步骤。多模态模型可以通过两种途径之一获取它们：本身生成图像（视觉想象）或调用返回图像的外部程序（视觉工具使用）。然而，现有的视觉推理模型通常依赖于单一路线，这有两个缺点。没有任何路线能够在所有任务中发挥最佳效果，并且当当前路线失败时，模型无法转向替代路线。我们推出了 ThinkMorph-MiHa（Mind 和 Hand），这是一个可以同时学习两者、以及直接回答和文本推理的单一模型。为了实现这一点，每条路线都会在相同的问题上进行演示，因此路线的选择不会与问题来源的数据集相关联。当第一个视觉路线失败时，一小部分训练轨迹也会切换到其他视觉路线。通过这种方式学习，路线相互加强，每条路线通常可以匹配或击败单独训练的同一条路线。当第一个视觉步骤在导航基准上失败时，使用切换轨迹进行训练可将准确度从 44.7% 提高到 65.2%。仅通过监督微调，我们的模型就在我们比较的已发布模型中达到了最高的五个基准平均值。仅具有最终答案奖励的强化学习会将其路线使用转向视觉路线，并加强其喜欢的路线，从而进一步提高平均水平。视觉推理者不需要在头脑和手之间做出选择。
+
+</details>
+
+---
+
+## 14. PAWM+: A Policy-Agnostic Plug-in World Model for Generalist Production Scheduling via Latent Action Imagination / PAWM+：通过潜在行动想象进行通用生产调度的与政策无关的插件世界模型
+
+**Date**: 2026-12-16 | **arXiv**: [2612.26977v1](http://arxiv.org/abs/2612.26977v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.26977v1)
+
+**Categories**: cs.LG
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Neural approaches to shop scheduling, especially those handling multiple problem variants, are gaining increasing attention. However, existing methods are only general at the framework level: they still train a separate model for each problem type. To address this limitation, we propose PAWM+, a plug-and-play universal world model that solves a wide range of shop scheduling problems with a single set of trained weights. First, we build the first world model for shop scheduling: on top of an existing base policy, it imagines the consequences of candidate actions in a latent space and grounds them in the exact scheduling environment, coupling virtual prediction with real simulation; this lends the base policy foresight and lets PAWM+ slot in as a plug-in. Second, we design a generalized disjunctive graph that unifies the operations, machines, and constraints of all problem types, so that one set of weights processes any problem type and size. Third, we introduce a relative comparator that weighs each candidate against the base action in the imagined future, letting virtual foresight steer real execution: PAWM+ departs from the base policy only when the imagined outcome is better. Extensive experiments on JSSP, FJSP, FFSP, and PFSP show that a single PAWM+ model outperforms dispatching rules and state-of-the-art neural models designed for specific variants across problem types, scales, and distributions. Furthermore, as a plug-in, PAWM+ enhances diverse neural schedulers without additional policy training, underscoring its transferability across solver architectures.
+
+车间调度的神经方法，特别是那些处理多种问题变体的方法，正受到越来越多的关注。然而，现有的方法仅在框架层面上是通用的：它们仍然为每种问题类型训练单独的模型。为了解决这一限制，我们提出了 PAWM+，这是一种即插即用的通用世界模型，可以使用一组经过训练的权重解决各种车间调度问题。首先，我们构建了第一个车间调度世界模型：在现有的基本策略之上，它想象了潜在空间中候选动作的后果，并将它们置于精确的调度环境中，将虚拟预测与真实模拟相结合；这提供了基本的策略远见，并让 PAWM+ 作为插件插入。其次，我们设计了一个广义的析取图，它统一了所有问题类型的操作、机器和约束，以便一组权重可以处理任何问题类型和大小。第三，我们引入一个相对比较器，将每个候选者与想象中的未来的基本行动进行权衡，让虚拟远见引导实际执行：只有当想象的结果更好时，PAWM+ 才会偏离基本策略。对 JSSP、FJSP、FFSP 和 PFSP 的大量实验表明，单个 PAWM+ 模型的性能优于针对跨问题类型、规模和分布的特定变体设计的调度规则和最先进的神经模型。此外，作为一个插件，PAWM+ 无需额外的策略训练即可增强多种神经调度器，强调了其跨求解器架构的可移植性。
+
+</details>
+
+---
+
+## 15. Generative Artificial Intelligence / 生成人工智能
+
+**Date**: 2026-12-16 | **arXiv**: [2612.26960v1](http://arxiv.org/abs/2612.26960v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.26960v1)
+
+**Categories**: cs.CL, cs.AI, cs.LG
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+This Element offers a philosophical analysis of generative artificial intelligence, with a focus on language models and their variants. Rather than meeting these systems with uncritical enthusiasm or blanket dismissal, we evaluate them against explicit criteria, drawing on three sources of evidence: facts about how generative models are built and trained, behavioral evidence about what they can and cannot do across tasks, and mechanistic evidence about the internal causal structures that produce their outputs. After introducing the technical foundations of deep learning and the transformer architecture, we distinguish rote memorization from local and broad generalization and examine the limits of purely behavioral evaluation. We then turn to mechanistic interpretability, drawing on philosophical work on levels of analysis, representation, and causal abstraction, and ask what this evidence implies for meaning and reference, world models and grounding, reasoning, agency, and consciousness.
+
+该元素提供了生成人工智能的哲学分析，重点是语言模型及其变体。我们不是以不加批判的热情或一概否定的态度来满足这些系统，而是根据明确的标准来评估它们，利用三个证据来源：关于如何构建和训练生成模型的事实，关于它们在任务中可以做什么和不能做什么的行为证据，以及关于产生其输出的内部因果结构的机械证据。在介绍了深度学习和 Transformer 架构的技术基础之后，我们将死记硬背与局部泛化和广泛泛化区分开来，并研究了纯粹行为评估的局限性。然后，我们转向机械可解释性，借鉴分析、表征和因果抽象层面的哲学著作，并询问这些证据对意义和参考、世界模型和基础、推理、能动性和意识意味着什么。
+
+</details>
+
+---
+
+## 16. Autonomous Multi-Agent Collaboration for Healthcare IoT Service Loops / 医疗保健物联网服务循环的自主多代理协作
+
+**Date**: 2026-12-16 | **arXiv**: [2612.26944v1](http://arxiv.org/abs/2612.26944v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.26944v1)
+
+**Categories**: cs.LG, eess.SP
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Healthcare IoT systems need to integrate contextual understanding, autonomous decision-making, and multi-agent collaboration to support complex service tasks in dynamic environments. Coordinating heterogeneous agents and jointly managing sensing, communication, computing, and control under changing task requirements and resource constraints remain key challenges. To address these challenges, this article presents an event-driven multi-agent framework for healthcare IoT that combines agent-side local intelligence with base-station-side global coordination. We introduce the framework's main characteristics, hierarchical architecture, and key enabling technologies, and discuss how large language models support task understanding and autonomous execution within local teams. We further examine dynamic team formation, task and resource orchestration, and world-model-enabled prediction, together with feedback-driven updates to models and strategy libraries. A healthcare monitoring case study is presented to demonstrate the effectiveness of the proposed framework in supporting local autonomy and intra-team resource coordination. Finally, open problems and future research directions are discussed.
+
+医疗保健物联网系统需要集成上下文理解、自主决策和多代理协作，以支持动态环境中的复杂服务任务。在不断变化的任务要求和资源限制下协调异构代理并联合管理传感、通信、计算和控制仍然是关键挑战。为了应对这些挑战，本文提出了一种用于医疗保健物联网的事件驱动的多代理框架，该框架将代理端本地智能与基站端全局协调相结合。我们介绍了该框架的主要特征、层次架构和关键使能技术，并讨论了大型语言模型如何支持本地团队内的任务理解和自主执行。我们进一步研究动态团队形成、任务和资源编排、世界模型支持的预测，以及反馈驱动的模型和策略库更新。提出了一个医疗保健监测案例研究，以证明所提出的框架在支持地方自治和团队内资源协调方面的有效性。最后，讨论了未解决的问题和未来的研究方向。
+
+</details>
+
+---
+
+## 17. TrustIntervene: Certified Interventions via World Modeling for Real-Robot Agentic Reinforcement Learning / TrustIntervene：通过真实机器人代理强化学习的世界建模进行认证干预
+
+**Date**: 2026-12-16 | **arXiv**: [2612.26920v1](http://arxiv.org/abs/2612.26920v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.26920v1)
+
+**Categories**: cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Human-in-the-Loop reinforcement learning (HIL-RL) enables robots to learn precise manipulation in the real world, but its training relies on extensive interventions from human supervisors. Recent work introduces intervention agents that automate these interventions by replaying demonstrations or learning from human recovery experience. However, existing agents intervene open-loop, without anticipating the consequences of their corrections. Unverified corrections waste costly robot interaction and contaminate the replay buffer, trading sample efficiency for reduced human effort. We propose TrustIntervene, a closed-loop agentic intervention framework in which a hierarchical policy proposes corrections and a world model certifies them before execution. Specifically, we train RoleWorld, an action-conditioned world model that imagines the future as task-role masks with metric depth and estimates task progress. We then compose skills for stage recognition, progress recovery, and safe fallback into a training-free intervention hierarchy. Finally, the agent imagines each correction with RoleWorld and filters out those that would reduce progress and degrade task-role relations before execution. Experiments on six real-robot tasks show that TrustIntervene achieves the highest 93.8% task success rate and reduces the human intervention rate by 9.0%, substantially improving the training efficiency of real-world RL.
+
+人在环强化学习（HIL-RL）使机器人能够在现实世界中学习精确的操作，但其训练依赖于人类监督者的广泛干预。最近的工作引入了干预代理，通过重放演示或学习人类恢复经验来自动化这些干预措施。然而，现有的智能体会进行开环干预，而不会预期其纠正的后果。未经验证的更正会浪费昂贵的机器人交互并污染重放缓冲区，以牺牲样本效率来减少人力。我们提出了 TrustIntervene，这是一种闭环代理干预框架，其中分层策略提出修正建议，世界模型在执行前对其进行验证。具体来说，我们训练 RoleWorld，这是一个以动作为条件的世界模型，它将未来想象为具有度量深度的任务角色掩码并估计任务进度。然后，我们将阶段识别、进度恢复和安全回退到无需培训的干预层次结构中的技能组合起来。最后，代理用 RoleWorld 想象每一次修正，并在执行前过滤掉那些会减少进度和降低任务角色关系的修正。在六个真实机器人任务上的实验表明，TrustIntervene 实现了最高 93.8% 的任务成功率，并降低了 9.0% 的人为干预率，大幅提高了现实世界 RL 的训练效率。
+
+</details>
+
+---
+
+## 18. Towards a medical world model: architecture, roadmap and endgame / 迈向医学世界模式：架构、路线图和最终结果
+
+**Date**: 2026-12-16 | **arXiv**: [2612.26808v1](http://arxiv.org/abs/2612.26808v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.26808v1)
+
+**Categories**: cs.AI, eess.IV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Artificial intelligence (AI) systems can now interpret medical images, take a patient history through dialogue and, increasingly, act as agents. To learn from the consequences of their actions, these agents need an environment that can simulate those consequences. Patient care offers little room for learning by trial and error. Medicine has used simulation for decades to practice encounters, rehearse procedures and study how patients respond to treatment. It also organizes its knowledge into practice, form and function. We argue that medicine's simulators and this division of its knowledge, combined with recent advances in world models, define the architecture of a medical world model. It has three layers that follow this division: an interactive layer for encounters and procedures, a structural layer for anatomy, and a dynamic layer for physiology and the course of health and disease over time. Each layer is checked against the discipline it draws on, and approaches to world modeling from AI and from medicine can each contribute to one or more layers. Models of each layer, now mostly built and used separately, would first be coupled decision by decision and then integrated into one jointly learned model. The endgame is a model from which a digital twin can be made for each person and updated as their condition changes. On that twin, a treatment's outcome over days, months and years could be forecast before it is given. The same model could also be sampled as a virtual population or populated with a hospital's patients, staff and resources, to serve drug and device development, the training of clinicians, the testing of AI agents and the organization of care.
+
+人工智能 (AI) 系统现在可以解读医学图像、通过对话获取患者病史，并且越来越多地充当代理。为了从其行为的后果中学习，这些代理需要一个可以模拟这些后果的环境。病人护理几乎没有通过反复试验来学习的空间。几十年来，医学界一直在使用模拟来练习遭遇、排练程序以及研究患者对治疗的反应。它还将知识组织成实践、形式和功能。我们认为，医学模拟器及其知识的划分，与世界模型的最新进展相结合，定义了医学世界模型的架构。它具有遵循这种划分的三层：用于遭遇和程序的交互层，用于解剖学的结构层，以及用于生理学以及健康和疾病随时间变化的过程的动态层。每一层都会根据它所借鉴的学科进行检查，人工智能和医学的世界建模方法都可以对一层或多层做出贡献。现在，每一层的模型大多是单独构建和使用的，首先将逐个决策耦合，然后集成到一个联合学习的模型中。最终游戏是一个模型，可以根据该模型为每个人制作数字孪生，并根据他们的状况变化进行更新。对于这对双胞胎来说，治疗前几天、几个月甚至几年的结果是可以预测的。同一模型还可以作为虚拟人群进行采样，或者填充医院的患者、员工和资源，以服务于药物和设备开发、临床医生培训、人工智能代理测试和护理组织。
+
+</details>
+
+---
+
+## 19. AuraWorld: An Agent Harness for Self-Evolving Code to World / AuraWorld：向世界自我进化代码的代理工具
+
+**Date**: 2026-12-16 | **arXiv**: [2612.26709v1](http://arxiv.org/abs/2612.26709v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.26709v1)
+
+**Categories**: cs.CV, cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+In code-driven world models, coding agents author a world as an executable program whose coarse proxy videos guide a video diffusion model toward realistic observations. As the creator of this world, the agent should be responsible for observing it, revising it, and making it increasingly realistic and faithful to its intended design. We introduce AuraWorld, an agent harness for self-evolving code world models in which agents leverage their coding and review capabilities to continually improve the video diffusion model that renders code-defined worlds. Specifically, placing the agent at the center of world creation, our harness optimizes a dedicated renderer for each world so that the renderer adapts to the agent's imagination. Starting from a single reference image, agents first build an executable world with validated task proxies, then train a lightweight world-specific adapter over iterative rounds. In each round, the current renderer generates proxy-video pairs, which agents review and repair to curate training data. By tackling increasingly challenging tasks guided by diagnosed weaknesses in each round, the renderer progressively realizes the world as the agent envisions it. Extensive evaluations show that AuraWorld consistently outperforms existing code-driven and interactive video world models in control fidelity, world consistency, and overall quality.
+
+在代码驱动的世界模型中，编码代理将世界编写为可执行程序，其粗代理视频引导视频扩散模型实现真实观察。作为这个世界的创造者，智能体应该负责观察它、修改它，并使其变得越来越现实并忠实于其预期的设计。我们引入了 AuraWorld，这是一种用于自我进化代码世界模型的代理工具，其中代理利用其编码和审查功能来不断改进呈现代码定义世界的视频传播模型。具体来说，将代理置于世界创建的中心，我们的工具为每个世界优化了专用渲染器，以便渲染器适应代理的想象力。从单个参考图像开始，代理首先使用经过验证的任务代理构建一个可执行世界，然后通过迭代训练一个轻量级的特定于世界的适配器。在每一轮中，当前渲染器都会生成代理视频对，代理会对其进行审查和修复以管理训练数据。通过在每一轮中诊断出的弱点的指导下处理日益具有挑战性的任务，渲染器逐渐实现智能体所设想的世界。广泛的评估表明，AuraWorld 在控制保真度、世界一致性和整体质量方面始终优于现有的代码驱动和交互式视频世界模型。
+
+</details>
+
+---
+
+## 20. Context as Action: Composable Language Interventions for Time-Series World Models / 上下文作为行动：时间序列世界模型的可组合语言干预
+
+**Date**: 2026-12-16 | **arXiv**: [2612.26681v1](http://arxiv.org/abs/2612.26681v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.26681v1)
+
+**Categories**: cs.LG, cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Multimodal time-series forecasters typically fuse text context into a series representation as an input feature. When text describes an intervention (such as a scheduled outage, price cap, or policy shock), we argue it should instead act on a latent world model, just as actions do in model-based control. We build a two-stage JEPA world model whose predictor receives text events with externally provided onset timestamps on a causal timeline, affecting predictions only from each event's onset onward. At matched parameters, data, and training budget, we compare this actuation interface against one-shot cross-attention and concatenation fusion on our synthetic causal benchmark (SynthCW) and RealCW, a new semi-synthetic benchmark injecting language interventions with exact ground-truth effects into real series. Our main finding is a composition law: the advantage is small for a single event, but grows with the number of composed interventions $K$. Theory and a timing knockout (closing 36-42% of the gap) trace this to onset timing: onset-blind summaries incur error growing linearly in $K$. Adding numeric onsets to one-shot fusion suffices for ranking additive effects on RealCW, whereas our causal interface retains the lead on dynamical effects (SynthCW) and timed ranking. Across a 4x capacity increase, tested fusion controls gain no average CRPS from text while actuation preserves its gain, and supports goal-conditioned intervention selection over discrete schedules as well as energy demand-response ranking.
+
+多模态时间序列预测器通常将文本上下文融合到序列表示中作为输入特征。当文本描述干预措施（例如计划停电、价格上限或政策冲击）时，我们认为它应该根据潜在的世界模型采取行动，就像基于模型的控制中的行动一样。我们构建了一个两阶段的 JEPA 世界模型，其预测器接收带有外部提供的因果时间线上开始时间戳的文本事件，仅影响每个事件开始之后的预测。在匹配的参数、数据和训练预算下，我们将这种驱动接口与我们的合成因果基准（SynthCW）和 RealCW 上的一次性交叉注意和级联融合进行比较，RealCW 是一种新的半合成基准，将具有精确地面实况效果的语言干预注入到真实序列中。我们的主要发现是一个组合法则：对于单个事件来说，优势很小，但随着组合干预措施 $K$ 的数量而增加。理论和时间淘汰（缩小 36-42% 的差距）将其追溯到起始时间：起始盲总结会产生以 $K$ 线性增长的误差。将数字起始点添加到一次性融合足以对 RealCW 上的加性效果进行排名，而我们的因果接口在动态效果 (SynthCW) 和定时排名方面保持领先地位。在容量增加 4 倍的过程中，经过测试的融合控制没有从文本中获得平均 CRPS，而驱动则保留其增益，并支持离散时间表上的目标条件干预选择以及能源需求响应排名。
+
+</details>
+
+---
+
+## 21. PMM: Physicalizing the Motion Manifold through Supervised Tracking / PMM：通过监督跟踪物理化运动流形
+
+**Date**: 2026-12-16 | **arXiv**: [2612.26671v1](http://arxiv.org/abs/2612.26671v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.26671v1)
+
+**Categories**: cs.GR, cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Kinematic motion generators learn the motion manifold of captured data, yet their residual errors surface as motion that no body could perform. Physics-based tracking executes generated motion on a simulated body, but its policy is trained on captured motion or on the output of a fixed generator, so the body's response never reaches the generator that caused it. We present PMM, the first framework that trains a kinematic generator together with its tracking policy and returns this response to the generator as a first-order gradient, thereby physicalizing the motion manifold. A tracking policy trained through a learned dynamics model of the body forms a differentiable physical decoder, and a round trip through it draws the generator toward the physical motion manifold, the motions that the body performs nearly unchanged, while the generator's own objective holds it to the data. In the same loop, the policy practices on a generator that learns with it, so training advances both networks at once. We characterize the optimum of the generator's objective for a given decoder as a proximal map toward the physical motion manifold and verify this characterization on a body whose executable set is known. Drawn by the round trip, the purely kinematic generator needs less residual force than when trained on data alone, and executed by its co-trained tracker it falls an order of magnitude less often than generate-then-track on flat ground and less often on every set of rough-terrain maps. The same loop scales to four generators on different bodies, and the trained networks form a fully neural character that runs in real time. The video, code, checkpoints, and demo are available at https://physicalizing.github.io/.
+
+运动生成器学习捕获数据的运动流形，但它们的残余误差表现为任何物体都无法执行的运动。基于物理的跟踪在模拟身体上执行生成的运动，但其策略是根据捕获的运动或固定生成器的输出进行训练的，因此身体的响应永远不会到达引起它的生成器。我们提出了 PMM，这是第一个框架，它训练运动学生成器及其跟踪策略，并将此响应作为一阶梯度返回给生成器，从而物理化运动流形。通过学习的身体动力学模型训练的跟踪策略形成可微分的物理解码器，并且通过它的往返行程将生成器拉向物理运动流形，身体执行的运动几乎不变，而生成器自己的目标将其保存到数据。在同一个循环中，生成器上的策略实践会随之学习，因此训练会同时推进两个网络。我们将给定解码器的生成器目标的最优特征描述为物理运动流形的近端映射，并在可执行集已知的主体上验证此特征。通过往返行程，纯运动生成器比单独训练数据时需要更少的残余力，并且由其共同训练的跟踪器执行时，它比在平坦地面上生成然后跟踪的情况要少一个数量级，并且在每组崎岖地形地图上的情况也更少。相同的循环可扩展到不同身体上的四个生成器，经过训练的网络形成实时运行的完全神经角色。视频、代码、检查点和演示可在 https://physicalizing.github.io/ 上获取。
+
+</details>
+
+---
+
+## 22. Sampling-based Model Predictive Control over Latent World Models for Interaction-Aware Planning / 针对交互感知规划的潜在世界模型的基于采样的模型预测控制
+
+**Date**: 2026-12-16 | **arXiv**: [2612.26579v1](http://arxiv.org/abs/2612.26579v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.26579v1)
+
+**Categories**: cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Robots operating in interactive environments must anticipate how their actions affect both their own state and the surrounding world. We address this challenge with a motion-planning framework that combines an offline-trained latent world model, which decouples learning interaction dynamics from specifying downstream tasks, with sampling-based model predictive control, also referred to as Model Predictive Path Integral Control (MPPI). A history- and action-conditioned predictor generates autoregressive rollouts in latent space, while a jointly trained decoder recovers the physical state variables required for task-cost evaluation. MPPI uses these predictions to optimize actions in a receding-horizon loop, enabling task objectives to be changed without retraining the dynamics model. We evaluate the approach with a simulated mobile manipulator interacting with a box. Training uses interaction data recorded from an expert that reaches goal positions with the end effector producing incidental box motion, rather than demonstrations tailored to every downstream objective. The framework is evaluated on reaching, reaching with base and box clearance, and box pushing tasks. The proposed method achieves higher observed success than IQL and TD3+BC offline reinforcement learning baselines with the same encoder architecture and observation history, demonstrating its higher effectiveness even in tasks that are different from the ones of the expert in the dataset recording.
+
+在交互式环境中运行的机器人必须预测它们的行为如何影响它们自己的状态和周围的世界。我们通过运动规划框架来应对这一挑战，该框架结合了离线训练的潜在世界模型，该模型将学习交互动态与指定下游任务分离，与基于采样的模型预测控制（也称为模型预测路径积分控制（MPPI））。历史和动作条件预测器在潜在空间中生成自回归推出，而联合训练的解码器则恢复任务成本评估所需的物理状态变量。 MPPI 使用这些预测来优化后退循环中的操作，从而无需重新训练动态模型即可更改任务目标。我们通过与盒子交互的模拟移动操纵器来评估该方法。培训使用专家记录的交互数据，该数据到达目标位置，末端执行器产生附带的盒子运动，而不是针对每个下游目标量身定制的演示。该框架根据到达、到达底座和箱子间隙以及箱子推动任务进行评估。与具有相同编码器架构和观察历史的 IQL 和 TD3+BC 离线强化学习基线相比，所提出的方法取得了更高的观察成功率，即使在与数据集记录中专家的任务不同的任务中，也证明了其更高的有效性。
+
+</details>
+
+---
+
+## 23. Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators / 相关性并非一致：重新思考作为机器人政策评估者的世界模型
+
+**Date**: 2026-12-16 | **arXiv**: [2612.26425v1](http://arxiv.org/abs/2612.26425v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.26425v1)
+
+**Categories**: cs.RO, cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Action-conditioned world models are increasingly used to evaluate robot policies without real rollouts, and recent systems report near-perfect correlation between imagined and real success rates. Yet prior work scores open-loop replay by video fidelity and closed-loop rollouts by aggregate correlation, leaving unclear whether individual verdicts agree with the real robot and which imagined rollouts can be trusted. We introduce TwinTrial, a paired protocol on a Franka DROID setup in which open-loop replay and closed-loop rollouts start from the initial frames of the same 419 real trials of three policies and are scored by one judge calibrated on real video (97.1% agreement with human labels). To study what makes such an evaluator reliable, we design Ego-100k, a world model pretrained on egocentric human video that needs no camera calibration. With its controlled variants and Ctrl-World as an external reference, it separates the effects of human-video pretraining, post-training length, and real policy rollouts. We find that correlation is not agreement: a world model can rank policies in the exact real order ($τ=1$) while getting 46% of its verdicts wrong and underestimating success rates by 43 points. Even on measured motion, world models reproduce only 39-61% of real verdicts, and almost all errors are real successes rendered as clean failures, contrary to the optimism reported in prior work. In closed loop, agreement is only 48-52%, well below the 71% between repeated real trials. Human-video pretraining and longer post-training reduce these false failures, and real policy rollouts improve agreement in the setting they come from. Finally, single-rollout trust signals catch degraded videos and hesitant verdicts but miss the clean false failures on which the judge is most confident, so they must be validated against real outcomes for each world model.
+
+行动条件世界模型越来越多地用于评估没有实际部署的机器人策略，并且最近的系统报告了想象的成功率和实际的成功率之间近乎完美的相关性。然而，之前的工作通过视频保真度对开环重放进行评分，通过聚合相关性对闭环展示进行评分，从而不清楚个人的判断是否与真实的机器人一致，以及哪些想象的展示可以信任。我们引入了 TwinTrial，这是一种基于 Franka DROID 设置的配对协议，其中开环重放和闭环推出从三种策略的相同 419 次真实试验的初始帧开始，并由一名根据真实视频校准的法官进行评分（与人类标签的一致性为 97.1%）。为了研究这种评估器的可靠性，我们设计了 Ego-100k，这是一种根据以自我为中心的人类视频进行预训练的世界模型，无需相机校准。凭借其受控变体和 Ctrl-World 作为外部参考，它将人类视频预训练、训练后长度和实际策略推出的效果分开。我们发现相关性并不一致：世界模型可以按照准确的真实顺序（$τ=1$）对政策进行排名，但其判决中有 46% 是错误的，并且将成功率低估了 43 个百分点。即使在测量的运动上，世界模型也只能再现 39-61% 的真实结论，而且几乎所有错误都是真正的成功，被渲染为干净的失败，这与之前工作中报告的乐观情绪相反。在闭环中，一致性仅为 48-52%，远低于重复实际试验之间的 71%。人类视频预训练和更长的训练后时间可以减少这些错误的失败，而真正的策略推出可以提高它们所在环境中的一致性。最后，单次推出的信任信号捕获了质量下降的视频和犹豫不决的判决，但错过了法官最有信心的干净的错误失败，因此必须根据每个世界模型的真实结果来验证它们。
+
+</details>
+
+---
+
+
+
+</details>
+
 <details><summary><b>2026-12-17 (27 papers)</b></summary>
 
 # arXiv World Model Papers - 2026-12-17
