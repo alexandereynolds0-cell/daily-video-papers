@@ -5,6 +5,7 @@ Daily updates of world model related arXiv papers.
 ## Papers Index
 
 <!-- PAPERS_INDEX_START -->
+- [2026-12-24](papers/2026-12-24.md) - 19 papers
 - [2026-12-23](papers/2026-12-23.md) - 26 papers
 - [2026-12-22](papers/2026-12-22.md) - 9 papers
 - [2026-12-19](papers/2026-12-19.md) - 13 papers
@@ -207,6 +208,324 @@ Daily updates of world model related arXiv papers.
 ## Daily Papers
 
 <!-- PAPERS_CONTENT_START -->
+<details><summary><b>2026-12-24 (19 papers)</b></summary>
+
+# arXiv World Model Papers - 2026-12-24
+
+**Paper Count**: 19
+
+---
+
+## 1. Fine-Tuning World Models Without Losing Their Sense of External Forces / 在不丧失外部力感知的情况下对世界模型进行微调
+
+**Date**: 2026-12-23 | **arXiv**: [2612.38820v1](http://arxiv.org/abs/2612.38820v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.38820v1)
+
+**Categories**: cs.RO, cs.LG, math.OC
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+World models give gradients for training controllers and learn from a robot's logs what is hard to model by hand, such as wear. Unlike the equations of an analytical model, a world model has no input for an outside force, yet a robot that is led by the hand or carries a load must sense such forces. When such forces act but are not recorded, fine-tuning teaches the model that the pulled motion is the robot's own, a bias that system identification avoids by measuring the force. We measure what this costs a world model by replaying each simulated step without the force. After fine-tuning on walks during which the hand was tugged and the tugs were not recorded, the model of a simulated Unitree G1 humanoid detects 2% of 20 N tugs. Fine-tuned on walks without tugs, it detects 98%. Its prediction error improves in both cases, so the usual check does not show the loss. Tugs in only 2% of the walks do nearly the same, and a wheeled quadruped's model responds half as strongly. The loss matches what the robot's state and recorded motor commands reveal about the force. To keep the sensing without a force sensor, we give the original model's own force estimate to fine-tuning as an extra input that is set to zero in use. The model then detects 100% of the tugs, also on a G1 with simulated joint wear, where hiding the force leaves 14%, and a person who leads it by the hand needs less pull than with a classical momentum observer. Carrying and pushing remain to be tested.
+
+世界模型为训练控制器提供梯度，并从机器人的日志中学习难以手动建模的内容，例如磨损。与分析模型的方程不同，世界模型没有外部力的输入，但被手牵引或携带负载的机器人必须感知到这些力。当此类力作用但未被记录时，微调会使模型“学到”被拉动的运动是机器人自身的运动，而系统辨识通过测量力来避免这种偏差。我们通过在没有外力的情况下重播每个模拟步来衡量这对于世界模型来说的代价。在对有人手拉动但未记录拉动情况的行走进行微调后，模拟的 Unitree G1 类人机器人模型能够检测到 2% 的 20 N 拉动。在没有拉拽的行走中进行微调后，它可以检测到98%的拉拽。在两种情况下，其预测误差都有所改善，因此常规检查不会显示损失。仅在2%的行走中施加拉力，效果几乎相同，而轮式四足机器人的模型响应强度只有一半。损失与机器人的状态和记录的电机指令所揭示的力相符。为了在没有力传感器的情况下保持传感能力，我们将原始模型自身的力估计值作为额外输入用于微调，该输入在使用时设置为零。然后，该模型能够检测到100%的牵拉，即使是在模拟关节磨损的G1上也是如此，在这种情况下，隐藏力会导致14%的漏检，而用手牵引机器人的人所需的牵拉力比使用经典动量观测器时更小。背负和推行仍有待测试。
+
+</details>
+
+---
+
+## 2. Generalizable Racing at the Limit Directly from Hardware Interaction via Reinforcement Learning / 通过强化学习，直接从硬件交互实现可泛化的极限赛车
+
+**Date**: 2026-12-23 | **arXiv**: [2612.38754v1](http://arxiv.org/abs/2612.38754v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.38754v1)
+
+**Categories**: cs.RO, cs.LG
+
+**Code**: https://github.com/dsubhasish09/Infoprop-JAX.
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Reinforcement learning (RL) is a popular method for pushing agile robots to their performance limits. Most RL approaches train policies in randomized simulation and deploy them on hardware. However, doing so requires substantial engineering to design accurate simulators and domain randomization strategies that capture complex near-limit dynamics. In this work, we instead learn aggressive, generalizable racing directly from hardware interaction on a challenging, unstable platform, the Mini Wheelbot. Central to our approach is Infoprop Dyna, a recent model-based RL algorithm whose principled uncertainty quantification yields reliable long-horizon rollouts. This enables us to treat the learned dynamics model as a trusted simulator. Therefore, we can readily adopt strategies from the sim-to-real playbook, such as task context randomization and large-scale parallelization. We introduce a model-based data augmentation scheme that exploits the system's dynamics invariances to generalize beyond the strict support of real-world data. From just nine minutes of hardware interaction on a single track, we achieve more than three times the average speed of a joystick-driven nonlinear model predictive controller. The learned policy generalizes to tracks never seen in the real world, discovering aggressive corner-braking strategies absent from this operator-driven controller. It also outperforms model-based and model-free RL baselines given the same amount of hardware interaction. We release our large-scale parallel training pipeline as an open-source, robot-agnostic library, along with training and evaluation videos: https://github.com/dsubhasish09/Infoprop-JAX.
+
+强化学习（RL）是一种流行的方法，可将敏捷机器人的性能推至极限。大多数强化学习方法在随机模拟中训练策略，然后将它们部署到硬件上。然而，这样做需要大量的工程工作来设计准确的模拟器和域随机化策略，以捕捉复杂的近极限动态。在本文中，我们则直接从一个具有挑战性且不稳定的平台（Mini Wheelbot）上的硬件交互中学习激进且具有可推广性的赛车驾驶。我们方法的核心是Infoprop Dyna，这是一种近期提出的基于模型的强化学习算法，其有原则的不确定性量化可实现可靠的远期 rollout。这使我们能够将所学习的动力学模型视为一个可信的模拟器。因此，我们可以轻松地采用模拟到现实的策略，例如任务上下文随机化和大规模并行化。我们引入了一种基于模型的数据增强方案，该方案利用系统的动力学不变性，实现超越现实世界数据严格支持范围的泛化。仅通过在单条赛道上9分钟的硬件交互，我们就实现了比操纵杆驱动的非线性模型预测控制器平均速度高出三倍以上的速度。所学习的策略可以推广到现实世界中从未见过的赛道上，并发现了这种由操作员驱动的控制器所不具备的激进的弯道刹车策略。在硬件交互量相同的情况下，它也优于基于模型和无模型的强化学习基准。我们
+
+</details>
+
+---
+
+## 3. IC$^2$: Imagine-Compare-Correct Planning with World Models for Aerial Image-Goal Navigation / IC$^2$：使用世界模型进行空中图像-目标导航的想象-比较-校正规划
+
+**Date**: 2026-12-23 | **arXiv**: [2612.38689v1](http://arxiv.org/abs/2612.38689v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.38689v1)
+
+**Categories**: cs.RO, cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Aerial image-goal navigation requires a drone to fly to the location where a single goal image was taken. Existing world-model-based methods imagine the future views of many candidate trajectories, score each one against the goal image, and select the best. However, this score compresses the visual discrepancy between the imagined view and the goal image into a scalar, discarding the direction in which the trajectory should be corrected. As a result, these methods must evaluate many candidates to compensate, which leads to heavy computation and high planning latency. To address this limitation, we propose Imagine-Compare-Correct (IC$^2$), which reformulates trajectory planning as discrepancy-guided trajectory correction. Specifically, IC$^2$ imagines a trajectory's endpoint view with a frozen world model, and a lightweight comparator predicts a position and heading correction from its discrepancy with the goal image. This lets IC$^2$ directly use the directional information in the visual discrepancy to correct the trajectory, with very few world-model rollouts. Extensive offline and closed-loop simulation experiments show that IC$^2$ outperforms state-of-the-art methods, improving navigation performance substantially while using more than an order of magnitude fewer world-model rollouts.
+
+空中图像目标导航需要无人机飞往拍摄单张目标图像的位置。现有的基于世界模型的方法会想象出许多候选轨迹的未来视图，将每个视图与目标图像进行比较并打分，然后选择最佳视图。然而，这个得分将想象视图与目标图像之间的视觉差异压缩为一个标量，从而舍弃了应修正轨迹的方向。因此，这些方法必须评估许多候选轨迹以进行补偿，这导致计算量大且规划延迟高。为了解决这一局限性，我们提出了“想象-比较-校正”（IC$^2$）方法，将轨迹规划重新表述为由差异引导的轨迹校正。具体而言，IC$^2$使用冻结的世界模型来想象一条轨迹的端点视图，然后由一个轻量级比较器根据该视图与目标图像的差异来预测位置和航向的修正。这使IC$^2$能够直接利用视觉差异中的方向信息来校正轨迹，并且仅需极少的世界模型 rollout。大量离线和闭环模拟实验表明，IC$^2$的性能优于最先进的方法，在显著提升导航性能的同时，世界模型rollout的次数减少了一个数量级以上。
+
+</details>
+
+---
+
+## 4. Predicting What Matters: Calibrated Action Risk for Accepting Latent Forecasts in Dynamic Robot Manipulation / 预测重要事项：在动态机器人操作中接受潜在预测的校准行动风险
+
+**Date**: 2026-12-23 | **arXiv**: [2612.38688v1](http://arxiv.org/abs/2612.38688v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.38688v1)
+
+**Categories**: cs.RO, cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+A robot that grasps a moving object must act on where the object will be when the gripper arrives, not where the camera last saw it. A recent latent world model for vision-language-action (VLA) policies forecasts the visual tokens that a frozen policy consumes and stops forecasting further ahead when the variance across sampled forecasts crosses a threshold. This variance weights every token equally, whereas the policy's action depends on some tokens far more than on others, so a low-variance forecast can still change the action. We propose action-risk halting, which keeps the forecast model and the policy unchanged and replaces only the rule that accepts a forecast. A lightweight risk head, trained in simulation and calibrated on held-out episodes, predicts from inference-time statistics whether the policy's action on a forecast would differ from its action on the true future observation by more than a tolerance. A horizon selector extends the forecast until this calibrated risk exceeds a threshold and falls back to the current observation if it accepts no horizon. We evaluate action-risk halting with an OpenVLA policy in 12 simulated dynamic manipulation settings against seven baselines, including matched variance halting and direct sampled action disagreement. Latent variance ranks action error weakly (Spearman correlation 0.31), and the risk head raises the AUROC for detecting high-error forecasts from 0.71 to 0.79 relative to calibrated variance. At the same horizon cap and deadline, action-risk halting raises macro task success by 6.8 percentage points over matched variance halting (paired 95% confidence interval [3.2, 10.4]), with a 0.6-point drop in success on static scenes. The results suggest that accepting forecasts by their predicted effect on the action, rather than by latent uncertainty, aids dynamic manipulation with a frozen policy.
+
+抓取移动物体的机器人必须根据夹具到达时物体将所在的位置采取行动，而不是根据摄像头最后看到物体的位置采取行动。最近一种用于视觉-语言-动作（VLA）策略的潜在世界模型可以预测冻结策略所消耗的视觉标记，并在抽样预测之间的方差超过阈值时停止进一步的预测。这种方差对每个标记的权重都相同，而策略的动作对某些标记的依赖程度远大于对其他标记的依赖程度，因此低方差的预测仍可能改变动作。我们提出了行动风险中止（action-risk halting）方法，该方法保持预测模型和策略不变，仅替换接受预测的规则。一个轻量级风险头在模拟中进行训练，并在留出片段上进行校准，它根据推理时的统计数据预测，策略对预测的行动是否会与它对真实未来观测的行动存在超过容差的差异。时域选择器将预测延长至该校准风险超过阈值，如果其不接受任何时域，则回退到当前观测值。我们在12个模拟动态操纵环境中，使用OpenVLA策略对行动风险中止进行了评估，并将其与七个基准进行了比较，其中包括匹配的方差中止和直接采样的行动分歧。潜在方差对动作误差的排序较弱（斯皮尔曼相关系数为0.31），而与校准方差相比，风险头将检测高误差预测的AUROC从0.71提高到0.79。在相同的时间范围上限下，
+
+</details>
+
+---
+
+## 5. ERP-JEPA: A Latent World Model for Planning in Enterprise Software / ERP-JEPA：用于企业软件规划的潜在世界模型
+
+**Date**: 2026-12-23 | **arXiv**: [2612.38630v1](http://arxiv.org/abs/2612.38630v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.38630v1)
+
+**Categories**: cs.AI, cs.LG
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Enterprise resource planning (ERP) software hides most of its state: one click can change the visible form while also moving stock or posting ledger entries in the database, so a world model of ERP software must predict both the next page and the hidden business state. We present ERP-JEPA, an action-conditioned joint-embedding world model that predicts learned latents of the next page and of the database, without generating text. We also release ERP-200k, 218,509 ERPNext transitions recorded with the database before and after every action in a self-hosted deployment with synthetic records; to our knowledge it is the first public dataset that pairs enterprise GUI actions with hidden business states. We evaluate on four document types never seen in training. In Planning, choosing which candidate action produces a given database change, ERP-JEPA picks the correct action in 68.9% of cases on average over three runs and ranks it above each wrong candidate 94.8% of the time; the same network trained to predict values instead of latents, and a fine-tuned 2-billion-parameter language model, pick it in only 1.6% and 1.0% of cases. Our results suggest that planning on unseen parts of an ERP system requires predicting hidden state in a learned latent space.
+
+企业资源规划 (ERP) 软件隐藏了其大部分状态：一次点击即可更改可见表单，同时还能在数据库中移动库存或过账分录，因此 ERP 软件的世界模型必须同时预测下一页和隐藏的业务状态。我们推出了 ERP-JEPA，这是一种以行动为条件的联合嵌入式世界模型，能够预测下一页和数据库的学习到的潜在变量，而无需生成文本。我们还发布了 ERP-200k，即在包含合成记录的自托管部署中，在每次操作前后使用数据库记录的 218,509 个 ERPNext 转换；据我们所知，这是首个将企业 GUI 操作与隐藏的业务状态配对的公开数据集。我们对训练中从未见过的四种文档类型进行了评估。在规划中，要选择哪种候选操作会产生给定的数据库变更，ERP-JEPA 在三次运行中平均有 68.9% 的情况下选择了正确操作，并且 94.8% 的情况下将其排在每个错误候选操作之上；而经过训练以预测值而非潜在变量的同一网络，以及一个经过微调的 20 亿参数语言模型，仅在 1.6% 和 1.0% 的情况下选择了正确操作。我们的结果表明，对 ERP 系统中未见过的部分进行规划，需要在一个经过学习的潜在空间中预测隐藏状态。
+
+</details>
+
+---
+
+## 6. 2CWAIL: Disentangling Suboptimality from Dynamics Mismatch in Cross-Domain Imitation Learning / 2CWAIL：在跨域模仿学习中将次优性与动态不匹配区分开来
+
+**Date**: 2026-12-23 | **arXiv**: [2612.38318v1](http://arxiv.org/abs/2612.38318v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.38318v1)
+
+**Categories**: cs.LG, cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Imitation Learning (IL) usually assumes demonstrations that are optimal, action-labelled, and generated in the same domain as the learner. We study the setting in which all three assumptions fail at once: suboptimal, action-free demonstrations collected in a source domain whose transition dynamics differ from the learner's. Existing confidence-based methods use source-quality information to reweight imperfect demonstrations. Such information alone does not establish whether a source transition is compatible with target dynamics, motivating an additional target-compatibility signal. We propose Cross-domain Confidence Weighted Adversarial Imitation Learning (2CWAIL), a unified framework with three components: (i) a cycle-consistent latent alignment module that maps source expert observations into the target latent space without paired data; (ii) an Inverse Dynamics Model (IDM) that recovers proxy actions in the target domain, enabling imitation without expert actions; and (iii) a cross-domain confidence weighting scheme that adjusts supplied or predicted source-confidence scores using the Kullback-Leibler (KL) divergence between learned transferred and target transition models, and reweights the Generative Adversarial Imitation Learning (GAIL) objective accordingly. Extensive experiments on continuous-control benchmarks with imperfect demonstrations demonstrate that 2CWAIL consistently outperforms existing confidence-based IL methods, both within the source domain and under cross-domain transfer.
+
+模仿学习（IL）通常假设示范是最佳的、带有动作标签的，并且是在与学习者相同的域中生成的。我们研究的是所有这三个假设同时不成立的情形：在源域中收集的次优、无动作的示范，其转移动态与学习者的转移动态不同。现有的基于置信度的（confidence-based）方法使用源域质量信息来对不完美的示范进行重新加权。仅凭此类信息并不能确定源域转移是否与目标域动态兼容，因此需要引入额外的目标域兼容性信号。我们提出了跨域置信度加权对抗性模仿学习（2CWAIL），这是一个由三个组件组成的统一框架：(i) 一个循环一致的潜在对齐模块，它在没有配对数据的情况下将源专家观测映射到目标潜在空间；(ii) 一个逆动力学模型（IDM），它在目标域中恢复代理动作，从而能够在没有专家动作的情况下进行模仿；(iii) 一个跨域置信度加权方案，它使用所学习的迁移模型与目标转移模型之间的Kullback-Leibler（KL）散度来调整提供的或预测的源置信度分数，并相应地重新加权生成式对抗性模仿学习（GAIL）目标。在具有不完美示范的连续控制基准上进行的广泛实验表明，2CWAIL在源域内和……下始终优于现有的基于置信度的IL方法。
+
+</details>
+
+---
+
+## 7. WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model / WorldRUA：具有内置世界模型的零样本机器人使用代理
+
+**Date**: 2026-12-23 | **arXiv**: [2612.38306v1](http://arxiv.org/abs/2612.38306v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.38306v1)
+
+**Categories**: cs.RO, cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Robot-use agents let an off-the-shelf language-model agent operate a robot through software, with no robot data and no training. A coding agent, however, owes much of its competence to its environment: a repository keeps what it has learned, and tests check a change before it ships. A robot's world offers neither and has no undo, so robot-use agents learn by trial and error on the robot and largely relearn in every task. We argue that the agent should grow its own world model while it acts, and present WorldRUA, which rehearses every program in this model and runs on the robot only the steps that the rehearsal certifies as safe. Growing the model raises three questions. How much to model: only enough to decide the next step, a criterion we call plan sufficiency, which yields a foveated model, coarse everywhere and precise where the next contact depends on it. When to look: only when a step cannot be certified; the model then names what is in doubt, and the agent actively moves a camera to find out. What to keep: the model itself, which is persistent and stays with the scene, so later tasks start from what is already known. On RoboTwin 2.0, WorldRUA succeeds in 90.6% of episodes, against 85.0% for the strongest robot-use agent with the same agent model, and takes 37% less time per episode. The gain holds with a weaker open-weights agent model, with which WorldRUA takes 58% fewer environment steps than the same baseline on LIBERO-PRO. Relative to the stronger model, the weaker one doubles the model calls but adds only a tenth more environment steps: its extra trial and error stays in the world model, off the robot. On a real dual-arm robot, the same system completes 8 of 12 trials across three multi-stage tasks without human intervention, against 5 for the best prior robot-use agent, and scene memory makes later tasks in a familiar scene 1.7x faster.
+
+机器人使用型智能体让一个现成的语言模型智能体通过软件来操作机器人，无需机器人数据，也无需训练。然而，编码智能体的能力在很大程度上归功于其环境：代码仓库保存了它所学到的内容，测试会在更改发布之前对其进行检查。机器人的世界既不提供上述两种机制，也没有撤销功能，因此机器人使用型智能体通过在机器人上进行试错来学习，并且在每项任务中都要重新学习大部分内容。我们认为，智能体在行动时应构建自己的世界模型，并提出WorldRUA，它会在该模型中演练每个程序，并且仅在机器人上运行演练确认安全的步骤。构建模型提出了三个问题。建模的程度：仅需达到足以决定下一步的程度，我们称之为“计划充分性”的标准，它会生成一个“注视点”模型，该模型在所有地方都比较粗糙，但在下一步接触所依赖的地方则非常精确。何时观察：仅在无法认证某个步骤时才观察；然后，模型会指出存在疑问之处，而智能体则主动移动摄像头以查明情况。保留什么：模型本身，它是持久的，并与场景保持一致，因此后续任务从已知信息开始。在 RoboTwin 2.0 上，WorldRUA 在 90.6% 的情景中取得成功，而使用相同智能体模型的最强大机器人使用智能体仅在 85.0% 的情景中取得成功，并且 WorldRUA 每个情景所用时间减少了 37%。使用较弱的开放权重智能体模型也能保持这种优势，在这种情况下，WorldRUA 在 LIBERO-PRO 上所需的环境步骤比同等基线少 58%。与更强的模型相比，较弱的
+
+</details>
+
+---
+
+## 8. Deep Reinforcement Learning for Planetary Exploration: Deploying IoT Networks During Descent to Titan / 用于行星探索的深度强化学习：在下降至土卫六期间部署物联网网络
+
+**Date**: 2026-12-22 | **arXiv**: [2612.37969v1](http://arxiv.org/abs/2612.37969v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.37969v1)
+
+**Categories**: cs.RO, cs.LG, eess.SY
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Titan's dense atmosphere and methane-based hydrological cycle make Saturn's largest moon a major exploration target, yet thick haze hides its surface until the final kilometers of descent, preventing prior deployment planning. Conventional missions are limited to single-site or sequential exploration, missing the simultaneous wide-area in situ coverage needed to study spatially distributed, time-varying processes. To address this, we propose dropping an IoT mesh network of small sensor nodes and gateways from a descending probe to monitor broad regions concurrently, including priority sites like shorelines. This deployment requires coupled, sequential steering and release decisions in real time. To compute them for an unpowered, gridfin-steered probe, we investigate deep reinforcement learning (DRL) policies. These policies are trained and evaluated in a procedural Titan simulator combining synthetic terrains (hydrocarbon lakes, dry basins, and importance maps), uncertain polar winds, point-mass ballistics, and multihop radio connectivity. Effective policies are learned rapidly through a model-based DRL approach, the footprint world model (FWM), which fits compact models only for probe motion and landing drift while evaluating survival, connectivity, and coverage directly from known physical rules. Measuring guaranteed importance (weighted-surface value covered at 90% confidence) across over 3,000 unseen terrains, FWM outperforms the strongest hand-designed controllers by 30% on average and 47% on the worst tenth. By contrast, DreamerV3, a state-of-the-art DRL agent that infers network formation from images and scalar rewards, slightly trails those controllers, whereas FWM surpasses it by 44% using under one-thirtieth of its 13.5-million-step training budget.
+
+土卫六的大气层稠密，水文循环以甲烷为基础，这使得这颗土星最大的卫星成为一个重要的探索目标。然而，浓密的霾层遮蔽了它的表面，直到下降到最后几公里才显露出来，因此无法提前进行部署规划。传统任务仅限于单点或顺序探索，无法实现研究空间分布、随时间变化的性过程所需的同步大范围原位覆盖。为了解决这个问题，我们建议从下降的探测器上投下由小型传感器节点和网关组成的物联网网状网络，以同时监测大片区域，包括海岸线等重点区域。这种部署需要实时做出耦合的、顺序的转向和释放决策。为了针对无动力、格栅翼导向的探测器计算这些决策，我们研究了深度强化学习（DRL）策略。这些策略在一个过程式泰坦模拟器中进行训练和评估，该模拟器结合了合成地形（烃湖、干涸盆地和重要性地图）、不确定的极地风、质点弹道和多跳无线电连接。通过基于模型的DRL方法（足迹世界模型，FWM）可以快速学习有效的策略。FWM仅针对探测器运动和着陆漂移拟合紧凑模型，同时直接根据已知的物理定律评估生存能力、连通性和覆盖范围。FWM 在超过 3,000 个未见过的地形上测量保证的重要性（90% 置信度下覆盖的加权表面值），其表现优于最强的人工设计控制器，具体表现为
+
+</details>
+
+---
+
+## 9. DreamJEPA: Scaling Observation Fidelity from Traffic Maps to Cameras / DreamJEPA：从交通地图到摄像头，提升观察保真度
+
+**Date**: 2026-12-22 | **arXiv**: [2612.37926v1](http://arxiv.org/abs/2612.37926v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.37926v1)
+
+**Categories**: cs.LG, cs.AI, cs.CV, cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Learning a sufficient representation is a key ingredient of successful world modelling. Such a representation encodes the information that downstream tasks need and can omit detail that these tasks do not need. Joint-embedding predictive architectures (JEPAs) are a promising approach to learning such representations. They predict the embeddings of future observations instead of reconstructing the observations, so their encoder does not need to keep detail that does not help this prediction. In this work, we investigate to what extent reconstruction-free representation learning focuses on the information relevant for world modelling when the observations change from privileged 2D map renderings to camera images of 3D driving scenes. For this comparison, we introduce DreamJEPA, a DreamerV3 agent that replaces the pixel decoder with a JEPA objective, a Sketched Isotropic Gaussian Regularization (SIGReg) term, and a floor on the spread of the encoder output to learn sufficient representations for world modelling, with one configuration for all benchmarks. On 15 CarDreamer driving tasks, DreamJEPA outperforms DreamerV3 on camera observations, with an interquartile mean success rate of 68.7% against 47.3%, while it falls behind on the simpler bird's-eye-view maps (77.3% against 88.5%). With the same configuration, DreamJEPA is competitive with DreamerV3 and R2-Dreamer on the 26 Atari 100k games (interquartile mean human-normalized score 0.41 against 0.34 and 0.47).
+
+学习一种充分的表征是成功进行世界建模的关键要素。这样的表征对下游任务所需的信息进行编码，并且可以省略这些任务不需要的细节。联合嵌入式预测架构（JEPA）是一种很有前途的学习此类表示的方法。它们预测未来观测的嵌入向量，而不是重构观测，因此它们的编码器不需要保留对这种预测无益的细节。在本文中，我们研究了当观测数据从特权2D地图渲染图像变为3D驾驶场景的摄像头图像时，无重建表示学习在多大程度上侧重于与世界建模相关的信息。为了进行这种比较，我们引入了DreamJEPA，这是一种DreamerV3智能体，它用JEPA目标、草图化各向同性高斯正则化（SIGReg）项以及编码器输出方差的下限来替代像素解码器，以便学习用于世界建模的充分表征，并且所有基准都采用同一配置。在15项CarDreamer驾驶任务中，DreamJEPA在摄像头观测方面优于DreamerV3，四分位距平均成功率为68.7%，而后者为47.3%；但在更简单的鸟瞰图方面，DreamJEPA的表现落后（77.3%对88.5%）。在相同的配置下，DreamJEPA 在 26 款 Atari 100k 游戏中与 DreamerV3 和 R2-Dreamer 具有竞争力（四分位距平均人类归一化分数为 0.41，而 DreamerV3 和 R2-Dreamer 分别为 0.34 和 0.47）。
+
+</details>
+
+---
+
+## 10. Spectral Latent World Models for Cadence-Flexible Planning / 用于步频灵活规划的频谱潜在世界模型
+
+**Date**: 2026-12-22 | **arXiv**: [2612.37900v1](http://arxiv.org/abs/2612.37900v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.37900v1)
+
+**Categories**: cs.RO, cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Latent world models for planning are grid-locked in time: an autoregressive predictor trained at frameskip 5 emits latents only on its 5-frame grid, and predicting all action-prefix latents in one parallel pass lands them on the same block boundaries, so a controller replanning on a finer clock must round or interpolate. We present Spectral WM, which emits a whole chunk of future latents in one forward pass as temporal DCT coefficients in a basis fixed to the window's full raw-frame resolution, a curve rather than a sequence of hops, so a state at any raw-frame offset is a single inverse-transform readout at identical cost. A single Spectral WM checkpoint, deployed without retraining, holds its success as replanning is refined from every 25 frames to every frame, leading the strongest autoregressive off-grid strategy at every-frame replanning by +5.8 pp on average. The same trunk with a plain five-latent head and linear interpolation (Direct) matches Spectral WM (at 91.8) and has lower off-grid latent error, so the robustness comes from one-shot chunk prediction; the DCT curve adds a native off-grid readout at identical cost, but no measurable gain in success. Rerun in one harness at the on-grid cadences, Spectral WM has the best average of five predictors in every planner and cadence block, within seed noise of Direct; its margin over the released Fast-LeWM checkpoint is significant pooled across environments under Standard CEM, not in most environments on their own. It plans ~3.6x faster than LeWM. Fine-cadence replanning also needs a stationary scoring deadline: a receding one costs LeWM and Fast-LeWM 8-64 pp at their worst cadence.
+
+用于规划的潜在世界模型在时间上被网格锁定：在帧跳5处训练的自回归预测器仅在其5帧网格上输出潜在变量，并且在一次并行传递中预测所有动作前缀潜在变量，使其落在相同的块边界上，因此，在更精细的时钟上进行重新规划的控制器必须进行四舍五入或插值。我们提出了Spectral WM，它在一个前向传递中以固定于窗口完整原始帧分辨率的基底上的时间DCT系数的形式输出一大块未来隐变量，这是一个曲线而非一系列跳跃，因此，在任何原始帧偏移处的状态都是一次逆变换读出，且成本相同。单个谱域WM检查点在无需再训练的情况下部署，随着重新规划从每25帧细化到每帧，其成功率得以保持，在每帧重新规划时，平均领先最强的自回归非网格策略5.8个百分点。具有普通五隐变量头和线性插值（Direct）的相同主干与谱域WM（91.8）相当，并且具有更低的非网格隐变量误差，因此鲁棒性源自一次性块预测；DCT曲线以相同的成本增加了一个原生非网格读出，但成功率没有显著提高。在网格内频率下使用一个测试框架重新运行，Spectral WM 在每个规划器和频率块中五个预测器的平均表现最佳，且在 Direct 的种子噪声范围内；其优于已发布的 Fast-LeWM 检查点的优势在标准 CEM 下跨环境汇总时显著，但在大多数单个环境中并不显著。它
+
+</details>
+
+---
+
+## 11. Emergence of a minimal world model in model-free agents -- shaped by the body it helps regulate / 无模型智能体中最小化世界模型的涌现——由其所帮助调节的身体塑造
+
+**Date**: 2026-12-22 | **arXiv**: [2612.37772v1](http://arxiv.org/abs/2612.37772v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.37772v1)
+
+**Categories**: cs.LG, cs.AI, q-bio.NC
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Animals remember where they found water and return when thirsty. Such behaviour requires integrating information about the external world and the body's internal state. Whether model-free reinforcement learning agents spontaneously develop such interacting representations remains largely unexplored. We probed and edited the recurrent state of agents trained to survive in a partially observable multi-agent environment under a homeostatic reward. The state encoded the agent's bodily condition, position, recent path and out-of-view resources. Removing the encoded path disrupted forward movement, while rotating it redirected movement. Weakening the representation of a familiar water source reduced the likelihood of drinking there next. Conversely, perceived thirst accelerated returns to remembered water, and perceived need increased the persistence of spatial memories even under identical external observations. Model-free reinforcement learning can thus give rise to a minimal world model that supports bodily regulation and is itself shaped by the needs it helps satisfy.
+
+动物会记住它们找到水源的地方，并在口渴时返回。这种行为需要整合有关外部世界和身体内部状态的信息。无模型强化学习智能体是否会自发地形成这种相互作用的表征，目前仍未得到充分研究。我们探查并编辑了经过训练的智能体的循环状态，这些智能体在部分可观测的多智能体环境中接受稳态奖励的训练，以求生存。该状态编码了智能体的身体状况、位置、近期路径和视野之外的资源。移除编码的路径会扰乱向前移动，而旋转编码的路径则会使移动方向发生改变。削弱对熟悉水源的表征会降低接下来在那里饮水的可能性。相反，感知到的口渴加速了对记忆中水源的返回，感知到的需求增加了空间记忆的持久性，即使在相同的外部观察下也是如此。因此，无模型强化学习可以产生一个支持身体调节的最小世界模型，而该模型本身又受到其所帮助满足的需求的塑造。
+
+</details>
+
+---
+
+## 12. VoxWM: A Self-Evolving Voxel World Model / VoxWM：一种自我演化的体素世界模型
+
+**Date**: 2026-12-22 | **arXiv**: [2612.37697v1](http://arxiv.org/abs/2612.37697v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.37697v1)
+
+**Categories**: cs.CV, cs.AI, cs.LG
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Interactive world models struggle to combine unbounded spatial persistence, faithful editing, autonomous dynamics, and drift-free observation because existing video and coupled 3D-state pipelines entangle memory, physics, and appearance inside bounded rollouts. We introduce VoxWM (Self-Evolving Voxel World Model), a decoupled paradigm centered on an unbounded, explicit Global Voxel Map as the sole cross-module and cross-frame state interface. Deterministic external storage handles spatial addressing and user interaction exactly, while independent neural operators--communicating strictly via discrete voxel reads and writes--perform neighbor-conditioned spatial expansion (VoxGen), autonomous off-screen physical evolution with static-preservation gating (VoxEvolve), and stateless single-frame rendering (Vox2Pix). On closed-loop end-to-end benchmarks, VoxWM cuts long-horizon revisit LPIPS by 76%-81%, retains 100% of live structural edits after extended excursions, and improves off-screen dynamic evolution IoU by 3.4x-4.4x, with component benchmarks confirming strong evolution stability, coherent 3D completion, and drift-free rendering. These results highlight explicit external 3D state paired with modular neural operators as an effective, promising design for persistent, self-evolving world models.
+
+交互式世界模型难以将无界空间持久性、忠实编辑、自主动态和无漂移观测结合起来，因为现有的视频和耦合的3D状态管道在有界展开中将内存、物理和外观纠缠在一起。我们推出了VoxWM（自进化体素世界模型），这是一种解耦范式，以无界、显式的全局体素地图作为唯一的跨模块和跨帧状态接口。确定性外部存储精确处理空间寻址和用户交互，而独立的神经算子（严格通过离散体素读写进行通信）则执行邻域条件的空间扩展（VoxGen）、具有静态保持门控的自主屏外物理演化（VoxEvolve）以及无状态单帧渲染（Vox2Pix）。在闭环端到端基准测试中，VoxWM 将长时程重访 LPIPS 降低了 76%-81%，在长时间游历后仍能 100% 保留实时结构编辑，并将屏外动态演化的 IoU 提升了 3.4 倍至 4.4 倍。各组件基准测试结果证实了其具备出色的演化稳定性、一致的 3D 补全以及无漂移渲染。这些结果凸显了显式外部3D状态与模块化神经算子的结合，是一种有效且有前景的设计，适用于持久性、自我演化的世界模型。
+
+</details>
+
+---
+
+## 13. Keep-In-Touch (KIT): Preserving Task-Critical Contact in Humanoid Loco-Manipulation Using Generated Human Video / 保持联系（KIT）：使用生成的真人视频，在人形机器人运动操纵中保持任务关键性接触
+
+**Date**: 2026-12-22 | **arXiv**: [2612.37691v1](http://arxiv.org/abs/2612.37691v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.37691v1)
+
+**Categories**: cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Recording human demonstrations for every new humanoid loco-manipulation task is costly. A video model can instead generate one from an image and an instruction. Errors in 3D reconstruction and retargeting can shift the hands away from the demonstrated contacts, leaving the policy to rediscover how to grasp each object. We present Keep-In-Touch (KIT), which represents when and where the body contacts objects and the floor in a generated demonstration. The same contacts guide 3D human reconstruction, retargeting to a humanoid with dexterous hands, and policy learning through a differentiable world model of the robot and multiple objects. We evaluate KIT on three multi-object tasks, each learned from one generated video. The humanoid loads a box onto a wheeled carrier and moves the carrier by its handle. The retargeted hands meet the reference proximity and penetration criteria in over 99% of evaluated hand-frames. Successful delivery alone can conceal substantial differences in grasp fidelity. On the suitcase task, policies trained on KIT and OmniRetarget references both deliver the load in 98.1% of trials, yet only 92.5% and 17.2%, respectively, also reproduce the demonstrated grasps. Across all three tasks, KIT achieves 83.8-92.5% success. Removing contact supervision during training lowers success on all three tasks. KIT averages 2.7 GPU hours per policy. With the same number of simulator steps, PPO completes no deliveries in testing. In extended runs with modified settings, PPO first delivers both objects in validation after 10-18 times as many steps. We demonstrate all three tasks on a real Unitree G1 humanoid. Project website: https://hojjunekim.github.io/kit
+
+为每个新的人形机器人运动-操纵任务录制人类演示的成本很高。而视频模型则可以根据图像和指令生成演示。3D重建和重定向中的误差可能会使手部偏离演示中的接触点，导致策略需要重新探索如何抓取每个物体。我们提出了Keep-In-Touch (KIT)，它表示在生成的演示中身体何时何地与物体和地面接触。同样的接触点指导3D人体重建、重新定位到具有灵巧双手的类人机器人，并通过机器人和多个物体的可微化世界模型进行策略学习。我们在三项多物体任务上对KIT进行了评估，每项任务都从一个生成的视频中学习。人形机器人将一个箱子装到带轮子的搬运车上，然后通过搬运车的把手移动搬运车。在超过99%的评估手部帧中，重定向的手部都满足参考近度和穿透标准。仅成功完成任务就可能掩盖抓取保真度方面的显著差异。在行李箱任务中，使用KIT和OmniRetarget参考数据训练的策略在98.1%的试验中都能将负载运送到位，但分别只有92.5%和17.2%的试验也能够重现演示的抓握动作。在所有三项任务中，KIT的成功率达到83.8%-92.5%。在训练过程中移除接触监督会降低所有三项任务的成功率。KIT的平均值为每项策略2.7个GPU小时。在相同数量的模拟器步数下，PPO在测试中没有完成任何递送。在经过修改的扩展运行中，
+
+</details>
+
+---
+
+## 14. RAP: Resolution-Aware World-Model Planning via Error-Guided Early Stopping / RAP：通过误差引导的早期停止实现分辨率感知型世界模型规划
+
+**Date**: 2026-12-22 | **arXiv**: [2612.37619v1](http://arxiv.org/abs/2612.37619v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.37619v1)
+
+**Categories**: cs.RO, cs.AI, cs.CV, cs.LG
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+World-model planners choose a robot's actions by refining candidate action sequences over a fixed number of search rounds, and each round evaluates every candidate with the world model. However, additional rounds can keep lowering the predicted goal cost while the executed plan gets worse. Choosing the number of rounds for a new task is difficult, because tuning it requires success labels or scene resets, and stopping rules that monitor the predicted cost keep searching as long as that cost falls. Through theoretical analysis and controlled error injections, we show that prediction errors that persist across rounds repeatedly favor plans whose cost is underestimated, turning small predicted improvements into execution losses. Building on this analysis, we introduce Resolution-Aware Planning (RAP), which stops search once a round's predicted gain falls below an estimated cost resolution, the predicted-gain level at which the expected improvement in actual goal cost becomes zero. RAP estimates this resolution by scaling the typical cost prediction error of executed plans with a coefficient calibrated on other image-encoder families, and therefore requires no target-task success labels or scene resets. A complementary progress check limits the search when execution realizes little of the predicted progress. Experiments span four world models and two planners on manipulation tasks and recorded real-world navigation queries. Across 12 closed-loop budget tests, RAP uses 29% fewer world-model evaluations per decision on average, with success rates comparable to the default. On Meta-World Reach, RAP improves success by 15.5 percentage points while using 43% of the default model evaluations.
+
+世界模型规划器通过在固定数量的搜索轮次中优化候选动作序列来选择机器人的动作，并且每轮都使用世界模型评估每个候选动作。然而，额外的轮次可能会使预测的目标成本不断降低，而执行的计划却变得更糟。为新任务选择轮数很困难，因为调整轮数需要成功标签或场景重置，而监测预测成本的停止规则会在成本下降时持续搜索。通过理论分析和受控误差注入，我们表明，在多轮中持续存在的预测误差会反复偏向于成本被低估的计划，从而将微小的预测改进转化为执行损失。在此分析的基础上，我们引入了分辨率感知规划（RAP），当一轮的预测收益降至估计的成本分辨率以下时（即实际目标成本的预期改善变为零时的预测收益水平），RAP就会停止搜索。RAP通过使用在其他图像编码器系列上校准的系数来对已执行计划的典型成本预测误差进行缩放，从而估算该分辨率，因此不需要目标任务成功标签或场景重置。当执行过程中实现的预测进展甚微时，补充性进展检查会限制搜索。实验涵盖了四个世界模型和两个规划器，涉及操纵任务和记录的真实世界导航查询。在12项闭环预算测试中，RAP使用的资源减少了29%。
+
+</details>
+
+---
+
+## 15. Decouple to Plan, Recouple to Control: Long Horizon Goal Reaching using a World Model / 解耦以规划，耦合并以控制：使用世界模型实现长期目标
+
+**Date**: 2026-12-22 | **arXiv**: [2612.37544v1](http://arxiv.org/abs/2612.37544v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.37544v1)
+
+**Categories**: cs.RO, cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+World models can plan towards goals a few steps away, but a goal far away requires knowing where to go over the whole distance and how to act along the way. Existing methods answer both by training additional models. We show that two components suffice. A diffusion planner, trained on observations without actions, proposes several paths to the goal, and a frozen world model turns them into actions through standard model predictive control. Combining the two is not trivial: the planner does not know the dynamics, and the actions can move the learned state in only a few directions at a time. We address this with two signals computed while acting. How much the planner's paths disagree tells the controller which parts of a path to follow closely. The world model tells which part of the gap to the path the actions can close within their limits, which sets how far ahead to aim and which path the system is on. On four simulated tasks with goals a full demonstration away and a DROID 3D robotic manipulation benchmark in Isaac Lab, the method reaches the highest average success, recovers from mid-episode perturbations, gains further from a better world model, and runs faster than searching over actions.
+
+世界模型可以规划距离目标仅有几步之遥的路径，但对于遥远的目标，则需要知道在整个路程中该往哪里走，以及在途中该如何行动。现有方法通过训练额外的模型来回答这两个问题。我们展示了两个组件就足够了。一个扩散规划器在没有动作的观测数据上进行训练，提出通往目标的几条路径，而一个冻结的世界模型通过标准模型预测控制将这些路径转化为动作。将两者结合起来并非易事：规划器不知道动态，并且动作一次只能将学习到的状态朝几个方向移动。我们通过在执行动作时计算的两个信号来解决这个问题。规划器的路径存在多大差异，就能告诉控制器应密切遵循路径的哪些部分。世界模型告知动作在其限制范围内可以弥合与路径的哪一部分差距，从而确定目标的前瞻距离以及系统所处的路径。在四个模拟任务（目标距离完整演示仅一步之遥）和一个Isaac Lab中的DROID 3D机器人操作基准测试中，该方法取得了最高的平均成功率，能够从 эпизод中期的扰动中恢复，从更好的世界模型中获得进一步的提升，并且运行速度比搜索动作更快。
+
+</details>
+
+---
+
+## 16. When World Models Stall: Execution-Conditioned Planning in Latent Space / 当世界模型停滞不前时：潜在空间中的执行条件规划
+
+**Date**: 2026-12-22 | **arXiv**: [2612.37206v1](http://arxiv.org/abs/2612.37206v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.37206v1)
+
+**Categories**: cs.RO, cs.AI, cs.LG
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Latent world models can plan directly from image goals, yet their objective remains Markovian and memoryless: it measures only the predicted distance to the goal and keeps no record of what the controller has already tried. When model mismatch, non-convex latent geometry, or multi-branch scale asymmetries prevent a plan from making progress, replanning from nearly the same state minimizes the same cost and reproduces the failed actions, trapping the active controller in a closed-loop limit cycle we call a stall. We propose Execution-Conditioned Planning (ECP), a framework that turns an episode's own execution history into a corrective planning signal. ECP detects stalls by comparing recent latent movement with remaining goal distance. It remembers stalled states to discourage revisits without penalizing the goal, and temporarily increases the weight of unfinished proprioceptive goal components. Inspired by DART and ACT, we pair noisy, interaction-biased training data with sustained planning corrections at inference. ECP adds no learned parameters, acts entirely through the existing action optimizer, and applies to both frozen and online-adapted world models. On PushObj, success rises from 43.7% to 72.3% (+28.6 points) with a frozen ResNet world model, surpassing online-adapting AdaJEPA (69.4%). With AdaJEPA, success reaches 77.7%. On PushT, we achieve 63.7% mean success across six visual shifts, 7.4 points above the strongest baseline. ECP improves Maze navigation without regressions and reduces Rope Chamfer distance by 30.2% with DINO-WM.
+
+潜在世界模型可以直接从图像目标进行规划，但其目标仍然是马尔可夫式的且无记忆的：它仅测量到目标的预测距离，而不记录控制器已经尝试过的操作。当模型不匹配、非凸潜在几何结构或多分支尺度不对称阻碍计划取得进展时，从几乎相同的状态重新规划会使相同的成本降至最低，并重现失败的动作，将主动控制器困在闭环极限循环中，我们称之为“停滞”。我们提出了执行条件规划（ECP），这是一个将情节本身的执行历史转化为纠正性规划信号的框架。ECP通过将最近的潜在运动与剩余的目标距离进行比较来检测停滞。它会记住停滞状态，以阻止再次进入这些状态，同时不会对目标施加惩罚，并暂时增加未完成本体感觉目标分量的权重。在DART和ACT的启发下，我们将存在噪声、存在交互偏差的训练数据与推理过程中的持续规划校正相结合。ECP不添加任何已学习的参数，完全通过现有的动作优化器发挥作用，并且适用于冻结和在线自适应的世界模型。在PushObj上，使用冻结的ResNet世界模型，成功率从43.7%提高到72.3%（+28.6个百分点），超过了在线自适应的AdaJEPA（69.4%）。使用AdaJEPA，成功率达到77.7%。在PushT上，我们在六个视觉转换中实现了63.7%的平均成功率，比最强的基线高出7.4个百分点。ECP在不使用……的情况下提高了迷宫导航的性能
+
+</details>
+
+---
+
+## 17. RGBMimic: Direct Humanoid Control from Monocular RGB Video / RGBMimic：通过单目RGB视频直接控制人形机器人
+
+**Date**: 2026-12-22 | **arXiv**: [2612.37182v1](http://arxiv.org/abs/2612.37182v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.37182v1)
+
+**Categories**: cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+A single camera could let a performer control a remote humanoid without wearing a motion capture suit. Many systems convert the video into a reference, a sequence of poses for the robot to track. Even when the reference closely matches the performer, the robot can take shorter steps, lose the rhythm, or fall. A missed step may originate in a weight shift several commands earlier. We introduce RGBMimic, a policy that maps monocular video features directly to motor commands and learns from the motion they produce. During training, a differentiable world model predicts 20 steps of closed-loop execution. Errors at foot lift or landing propagate back through the controller to refine earlier commands. In simulation on 451 AIST++ clips with cached features, RGBMimic reduces joint angle error by 10.7% and foot lift error by 47.8% relative to the strongest of nine retrained baselines for each metric. In a matched ablation, world model supervision reduces local body position error from 8.03 to 7.32 cm.
+
+只需一个摄像头，表演者就能在不穿动作捕捉服的情况下控制远程人形机器人。许多系统会将视频转换为参考，即一系列供机器人跟踪的姿势。即使参考与表演者非常匹配，机器人也可能迈出更小的步子、失去节奏或摔倒。漏掉的步子可能源于前几个指令中的重心转移。我们推出了RGBMimic，这是一种将单目视频特征直接映射到运动指令并从其产生的运动中学习的策略。在训练过程中，一个可微化的世界模型预测20步的闭环执行。抬脚或落脚时的误差会通过控制器向后传播，以修正先前的指令。在对451个具有缓存特征的AIST++片段进行的模拟中，与每个指标的九个重新训练的基准中表现最好的一个相比，RGBMimic将关节角度误差降低了10.7%，将抬脚误差降低了47.8%。在匹配的消融中，世界模型监督将局部身体位置误差从8.03厘米降至7.32厘米。
+
+</details>
+
+---
+
+## 18. Mira-Action: Canonical Visual Action Maps for Robotic World Models / Mira-Action：用于机器人世界模型的规范视觉动作映射
+
+**Date**: 2026-12-22 | **arXiv**: [2612.36781v2](http://arxiv.org/abs/2612.36781v2) | **PDF**: [Link](http://arxiv.org/pdf/2612.36781v2)
+
+**Categories**: cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Pretrained video diffusion models provide rich priors over motion and interaction, but low-dimensional, embodiment-specific robot commands lack direct alignment with their visual representations. We introduce Mira-Action, a visual action representation that expresses robot motion as sequences of pixel-aligned canonical coordinate maps (CCMs). Each valid robot pixel stores the normalized coordinates of its corresponding surface point in a fixed reference pose, providing consistent surface encoding across time and views independently of texture and illumination. Mira-Action serves as both a conditioning signal for action-conditioned world modeling and a prediction target for robot action prediction. This formulation supports action recovery from RGB videos and joint prediction of future videos and visual action maps. Predicted maps are converted into executable actions through either a learned neural decoder or an optimization-based solver, with the latter exploiting canonical surface correspondences without additional training. Mira-Action also provides a common visual format for cross-embodiment training, with robot-specific action decoding. Experiments on RoboTwin2.0 demonstrate improved video prediction, action recovery, and policy performance. Real-world manipulation experiments demonstrate robustness to visual distractors and changes in object position. Additional RGB-CCM pretraining experiments further suggest that Mira-Action is scalable. Project Page: https://vast-eden.ai/?p=mira-action
+
+预训练的视频扩散模型提供了丰富的运动和交互先验信息，但低维、特定于具体形态的机器人指令缺乏与其视觉表示的直接对齐。我们推出了Mira-Action，这是一种视觉动作表示方法，将机器人运动表示为一系列像素对齐的规范坐标映射（CCM）。每个有效的机器人像素都存储其对应表面点在固定参考姿态下的归一化坐标，从而提供不受纹理和光照影响、在时间和视角上都一致的表面编码。Mira-Action既是动作条件化世界建模的条件信号，也是机器人动作预测的预测目标。这种建模方式支持从RGB视频中恢复动作，并联合预测未来视频和视觉动作映射。预测的映射通过经过学习的神经解码器或基于优化的求解器转换为可执行的动作，后者利用规范的表面对应关系，无需额外训练。Mira-Action 还为跨实体训练提供了一种通用的视觉格式，并具备针对具体机器人的动作解码功能。在RoboTwin2.0上进行的实验表明，视频预测、动作恢复和策略性能均有所提升。真实世界的操纵实验表明，该模型对视觉干扰和物体位置变化具有鲁棒性。额外的RGB-CCM预训练实验进一步表明，Mira-Action具有可扩展性。项目页面：
+
+</details>
+
+---
+
+## 19. Scaling Reinforcement Learning in World Models for Generalist Embodied Agents / 在通用具身智能体的世界模型中扩展强化学习
+
+**Date**: 2026-12-21 | **arXiv**: [2612.35592v2](http://arxiv.org/abs/2612.35592v2) | **PDF**: [Link](http://arxiv.org/pdf/2612.35592v2)
+
+**Categories**: cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+We investigate whether scaling reinforcement learning (RL) in a world model improves robot policy generalization to unseen real-world tasks. We begin by fine-tuning Omni, a pretrained unified multimodal model, on egocentric human video, UMI recordings, and real-robot trajectories to predict multi-view observations from visual histories and robot actions for closed-loop rollouts on novel tasks. To supply diverse training tasks at scale, we build an agent-driven task construction pipeline that grounds manipulation tasks in recorded robot videos, expands initial-scene diversity through image editing, and validates candidates via world-model rollouts. Across this task pool, our model-based RL system collects parallel rollouts in the world model and optimizes a vision-language-action (VLA) policy with PPO using feedback from a VLM reward model. Scaling from 16 to 64, 256, and 1,024 tasks with 16,384 initial scenes yields consistent gains on 228 unseen real-robot tasks, raising success from 41.58% before RL to 70.70%. Beyond higher success rates, RL improves instruction following and accelerates execution, making the VLA a more reliable low-level controller for long-horizon embodied agents.
+
+我们研究了在世界模型中扩展强化学习（RL）是否能提高机器人策略对未见过的现实世界任务的泛化能力。我们首先对Omni（一种预训练的统一多模态模型）进行微调，使其基于以人为中心的视频、UMI记录和真实机器人轨迹，从视觉历史和机器人动作中预测多视角观测结果，以便在新任务上进行闭环 rollout。为了大规模提供多样化的训练任务，我们构建了一条由智能体驱动的任务构建管道，该管道将操作任务建立在记录的机器人视频之上，通过图像编辑来扩展初始场景的多样性，并通过世界模型 rollout 来验证候选任务。在这个任务池中，我们的基于模型的强化学习（RL）系统收集世界模型中的并行 rollout，并使用来自VLM奖励模型的反馈，通过PPO优化视觉-语言-动作（VLA）策略。将任务从16个扩展到64个、256个和1,024个，并使用16,384个初始场景，在228个未见过的真实机器人任务上取得了稳定的提升，成功率从强化学习之前的41.58%提高到70.70%。除了更高的成功率外，强化学习还提高了对指令的遵循能力，并加快了执行速度，使VLA成为更可靠的低级控制器，适用于长视野具身智能体。
+
+</details>
+
+---
+
+
+
+</details>
+
 <details><summary><b>2026-12-23 (26 papers)</b></summary>
 
 # arXiv World Model Papers - 2026-12-23
