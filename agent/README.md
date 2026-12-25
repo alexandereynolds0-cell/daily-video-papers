@@ -5,6 +5,7 @@ Daily updates of agent-related arXiv papers.
 ## Papers Index
 
 <!-- PAPERS_INDEX_START -->
+- [2026-12-25](papers/2026-12-25.md) - 43 papers
 - [2026-12-24](papers/2026-12-24.md) - 44 papers
 - [2026-12-23](papers/2026-12-23.md) - 53 papers
 - [2026-12-22](papers/2026-12-22.md) - 16 papers
@@ -225,6 +226,706 @@ Daily updates of agent-related arXiv papers.
 ## Daily Papers
 
 <!-- PAPERS_CONTENT_START -->
+<details><summary><b>2026-12-25 (43 papers)</b></summary>
+
+# arXiv Agent Papers - 2026-12-25
+
+**Paper Count**: 43
+
+---
+
+## 1. Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback / Obs2Act：通过结构化执行反馈共同演进可重用工具和任务体验
+
+**Date**: 2026-12-24 | **arXiv**: [2612.40783v1](http://arxiv.org/abs/2612.40783v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.40783v1)
+
+**Categories**: cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Reusing execution experience is valuable in embodied manipulation because it lets agents improve across episodes without exploring from scratch. However, existing agentic methods mostly summarize past trajectories as text while keeping sensing and control primitives fixed, leaving agents unable to compute 3D geometry or contact criteria across vision, tactile, and force feedback. In long-horizon manipulation, raw multi-turn visual logs also inflate context and obscure whether failures stem from upstream planning errors or local perceptual defects. Here we present Obs2Act, a co-evolution framework that separates execution experience by function into a text memory for task strategies and validated, self-checking executable tools for perception. During execution, a shared Blackboard records the goal, key observations, decision, actions, and verification outcome of each subtask, forwarding compact state cues instead of multi-image histories. After each episode, a retrospective review traces across these records to distill planning shortfalls into text lessons and guide a tool maker to consolidate or repair perception tools. Across three real-robot tasks, three co-evolution rounds improve overall success by 40 percentage points and reduce amortized tokens per successful trial by 44.3% over a text-memory baseline. Once frozen, the evolved stores maintain robustness under camera and object shifts, transfer zero-shot to unseen visuotactile tasks, and raise Qwen3.8 Flash Next success by 60 percentage points on contact-rich insertion. Furthermore, structured Blackboard handoff reduces context input tokens by over 80% without losing failure-attribution or occluded-state accuracy. These findings indicate that coupling symbolic strategic memory with programmatic perception allows embodied agents to accumulate and generalize manipulation skills without parameter updates.
+
+在具身操纵中，重复利用执行经验具有重要意义，因为这可以让智能体在多个情境中不断进步，而无需从头开始探索。然而，现有的智能体方法大多将过去的轨迹总结为文本，同时保持感知和控制原语不变，导致智能体无法跨视觉、触觉和力反馈计算3D几何形状或接触标准。在长时程操纵中，原始的多轮视觉日志也会使上下文膨胀，并模糊了失败是源于上游规划错误还是局部感知缺陷。本文介绍了Obs2Act，这是一个协同进化框架，它按功能将执行经验分离为用于任务策略的文本记忆，以及用于感知的经过验证的、可自我检查的可执行工具。在执行过程中，一个共享的黑板会记录每个子任务的目标、关键观察结果、决策、动作和验证结果，并转发紧凑的状态提示，而不是多图像历史记录。在每个回合结束后，系统会进行回顾性审查，追溯这些记录，将规划方面的不足之处提炼为文本形式的经验教训，并指导工具制作者整合或改进感知工具。在三项真实机器人任务中，经过三轮协同进化，总体成功率提高了40个百分点，并且与文本记忆基线相比，每次成功试验的摊销令牌数减少了44.3%。一旦冻结，经过进化的存储在摄像头和物体发生位移时仍能保持稳健性，能够将零样本迁移到未见过的视觉-触觉任务，并提高 Qwen3.8 Flash Next 的成功率。
+
+</details>
+
+---
+
+## 2. Can Data Flows Be Tracked and Governed Across Systems? Towards an Interoperable Data Flow Protocol for Digital Public Infrastructures, Distributed Systems and AI Agents / 能否跨系统跟踪和管控数据流？面向数字公共基础设施、分布式系统和人工智能代理的互操作数据流协议
+
+**Date**: 2026-12-24 | **arXiv**: [2612.40764v1](http://arxiv.org/abs/2612.40764v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.40764v1)
+
+**Categories**: cs.CY, cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Personal data is shared across organisations, borders, and increasingly, AI agents and models, under laws that differ by jurisdiction and sector but share a common foundation: a stated purpose, a lawful basis, rights of withdrawal, and accountability. Protocols such as HTTP and India's Unified Payments Interface (UPI) demonstrate how shared specifications enable interoperability across independently developed systems and applications.We propose a similar approach for consent-bound data exchange, enabling interoperable data exchange platforms, data controllers, processors and recipients to implement a common Data Flow Protocol across Digital Public Infrastructure (DPI) ecosystems, including systems involved in AI-driven data processing and derivation.We view consent as a privilege associated with the data we own, and granting consent for data sharing as extending the privilege attached to that data. Consent is commonly treated as a checklist maintained by the data collector. Machine-readable representation of data-flow semantics, encompassing exchange conditions, jurisdictional constraints, obligations, artifact metadata and security requirements, is rarely supported across independently operating systems. This limitation becomes particularly significant in an agentic Web, where agents request and transfer data, and models may subsequently be trained on it.In this paper, we demonstrate how AnumatiDPI, a consent-bound data exchange protocol built on the X-node architecture, can be formalised as an interoperable protocol, and how different stakeholders and agentic systems can be built on top of it. SaRaDE, a web application built around the protocol's operations, together with a reference simulation of the specification, demonstrates aspects of the protocol in operation and illustrates how informed data sharing and consent-related privileges can be managed.
+
+个人数据在组织之间、国家/地区之间以及越来越多地在人工智能代理和模型之间进行共享，适用的法律因司法管辖区和行业而异，但具有共同的基础：明确的目的、合法的依据、撤回权和问责制。HTTP 和印度的统一支付接口（UPI）等协议展示了共享规范如何实现独立开发的系统和应用程序之间的互操作性。我们提议对基于同意的数据交换采取类似的方法，使互操作性数据交换平台、数据控制者、处理者和接收者能够在数字公共基础设施（DPI）生态系统（包括参与人工智能驱动的数据处理和派生的系统）中实施通用的数据流协议。我们将同意视为与我们所拥有数据相关的特权，而授予数据共享的同意则是对该数据所附特权的延伸。同意通常被视为由数据收集者维护的清单。数据流语义的机器可读表示（包括交换条件、管辖限制、义务、工件元数据和安全要求）在独立运行的系统之间很少得到支持。在代理网络中，这种局限性尤为突出。在代理网络中，代理请求和传输数据，随后模型可能会使用这些数据进行训练。本文将展示基于X-node架构的、以同意为前提的数据交换协议AnumatiDPI如何
+
+</details>
+
+---
+
+## 3. Calibrated Refusal Optimization for Multimodal Tool-Use Agents / 针对多模态工具使用代理的校准拒绝优化
+
+**Date**: 2026-12-24 | **arXiv**: [2612.40753v1](http://arxiv.org/abs/2612.40753v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.40753v1)
+
+**Categories**: cs.CV, cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Multimodal tool-use agents have solved complex multimodal reasoning tasks beyond their initial perceptual capabilities. However, this work shows that agentic fine-tuning can sharply degrade their ability to recognize unanswerable questions, a phenomenon we term refusal collapse. We present Rotus, a post-training calibration stage that equips existing agents, including CoF, DeepEyesV2, and Metis, with more reliable refusal behavior. Our calibration and reason rewards jointly assign credit to valid refusals that identify the specific missing evidence. We further introduce a complementary tool-use reward that penalizes extra interaction steps relative to the shortest successful tool-using rollout for each query. We also build HARD and HARD-X, tool-demanding benchmarks to train and evaluate refusal behavior. Extensive experiments show that Rotus surprisingly lifts refusal reliability and accuracy on answerable questions across HARD-X, MoHoBench, VizWiz, POPE, and MM-SafetyBench in zero-shot settings.
+
+多模态工具使用型智能体已经解决了超出其初始感知能力的复杂多模态推理任务。然而，这项工作表明，代理式微调会显著降低它们识别无法回答的问题的能力，我们称这种现象为拒绝崩溃。我们推出了Rotus，这是一个训练后校准阶段，旨在为包括CoF、DeepEyesV2和Metis在内的现有智能体赋予更可靠的拒绝行为。我们的校准和推理奖励共同为能够识别具体缺失证据的有效拒绝行为赋予奖励。我们进一步引入了一种补充性工具使用奖励，对于每个查询，与最短的成功工具使用 rollout 相比，该奖励会对额外的交互步骤进行惩罚。我们还构建了 HARD 和 HARD-X，这两个基准需要使用工具来训练和评估拒绝行为。大量实验表明，在零样本设置下，Rotus 在 HARD-X、MoHoBench、VizWiz、POPE 和 MM-SafetyBench 上显著提高了可回答问题的拒绝可靠性和准确性。
+
+</details>
+
+---
+
+## 4. DeRTL: Decoupling Design Reasoning from Implementation for Agentic RTL Generation / DeRTL：将设计推理与实现解耦，以实现代理式RTL生成
+
+**Date**: 2026-12-24 | **arXiv**: [2612.40697v1](http://arxiv.org/abs/2612.40697v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.40697v1)
+
+**Categories**: cs.AR, cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Generating multi-module RTL designs with large language models requires consistent behavior across module boundaries. Existing LLM-based flows entangle specification reasoning with RTL implementation in a single generation step, and integration failures that propagate across modules obscure their root causes. We present DeRTL, an agentic framework that decouples design reasoning from RTL implementation through three contracts. From the natural-language specification, DeRTL derives structural, protocol, and functional contracts that make module interfaces, interaction timing, and functional behavior explicit and give each module a focused generation context. After multi-IR static linting, the validated contracts are compiled into an executable intermediate representation (IR) that serves as a reference model: satisfiability modulo theories-based bounded reachability analysis on the IR generates tests under protocol constraints, and RTL outputs are compared against the IR cycle by cycle. When an integration failure occurs, DeRTL replays each instance's recorded inputs to localize the fault to module logic or instance connections before repair. On ChipVerilog tasks with three or more modules, DeRTL achieves 52.94\%--58.82\% pass@5 across three LLMs, compared with 0\% for direct generation.
+
+使用大语言模型生成多模块RTL设计，需要跨模块边界保持一致的行为。现有的基于LLM的流程在单个生成步骤中将规范推理与RTL实现交织在一起，而跨模块传播的集成失败掩盖了其根本原因。我们推出了 DeRTL，这是一个代理框架，通过三个合约将设计推理与 RTL 实现解耦。DeRTL 从自然语言规范中衍生出结构、协议和功能契约，使模块接口、交互时序和功能行为变得明确，并为每个模块提供有针对性的生成上下文。经过多 IR 静态代码检查后，经过验证的合约被编译成可执行的中间表示 (IR)，用作参考模型：基于可满足性模理论的 IR 有界可达性分析在协议约束下生成测试，RTL 输出与 IR 按周期逐一比较。当发生集成故障时，DeRTL 会重放每个实例的记录输入，以便在修复之前将故障定位到模块逻辑或实例连接。在包含三个或更多模块的 ChipVerilog 任务中，DeRTL 在三个 LLM 上实现了 52.94\%--58.82\% 的 pass@5，而直接生成为 0\%。
+
+</details>
+
+---
+
+## 5. Scout: Knowledge-Grounded, Telemetry-Gated Multi-Agent Bug Finding for a Production DBMS / Scout：基于知识、以遥测为门控的多代理缺陷查找，用于生产环境中的数据库管理系统
+
+**Date**: 2026-12-24 | **arXiv**: [2612.40654v1](http://arxiv.org/abs/2612.40654v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.40654v1)
+
+**Categories**: cs.DB, cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Large database management systems accumulate faults across query optimization, execution, storage, recovery, and cloud-service boundaries. Synthetic testing provides executable oracles, while production telemetry shows customer exposure, but neither alone connects a suspicious implementation path to a reproducible, prioritized, independently reviewed engineering change. We present Regression Scout, a deployed workflow combining feature-specific telemetry ontologies, code knowledge graphs, incident and retrospective knowledge, parallel bug-hunting agents, independent tester agents, isolated DBMS reproduction, duplicate detection, and a production-evidence gate. The gate permits a defect to be rated High or Critical only when production telemetry shows its symptom or exact trigger, with a narrow exception for code-proven security defects. In an observational deployment on Microsoft SQL Server, 47 runs produced 679 candidate records. Independent testers confirmed 372 defects; 73 candidates were duplicates and 177 remained below the publication threshold. The current evidence policy classified 166 confirmed defects for filing: 127 High and 39 Critical, spanning 68 features in seven engine areas. Of these, 145 had production telemetry evidence and 21 used the security exception. All 97 filed defects executable in an isolated retail SQL Server environment reproduced; 69 depended on cloud services or distributed components and were validated using path-specific tests plus production evidence. Ninety-four percent were latent, pre-existing faults rather than recent regressions. Two case studies show a per-execution vector-search memory leak and a restore-time metadata defect crossing service and storage-engine boundaries.
+
+大型数据库管理系统在查询优化、执行、存储、恢复和云服务边界等方面积累了各种故障。合成测试提供可执行的预言，而生产遥测则显示客户的暴露情况，但两者都无法单独将可疑的实施路径与可重现、有优先级、经独立评审的工程变更联系起来。我们推出了Regression Scout，这是一个已部署的工作流，结合了特定于功能的遥测本体、代码知识图谱、事件和回顾性知识、并行缺陷查找代理、独立测试代理、隔离的DBMS重现、重复检测以及生产证据门控。只有当生产遥测显示出缺陷的症状或确切的触发因素时，该关卡才允许将缺陷评为“高”或“严重”，但经代码证实的安全性缺陷除外。在 Microsoft SQL Server 上的观察性部署中，47 次运行产生了 679 条候选记录。独立测试人员确认了372个缺陷；73个候选缺陷是重复的，177个候选缺陷仍低于发布阈值。当前的证据政策将166个已确认的缺陷归类存档：127个为“高”级，39个为“严重”级，涉及七个引擎领域的68个功能。其中，145个缺陷有生产遥测证据，21个缺陷使用了安全例外。所有 97 个在隔离的零售 SQL Server 环境中可执行的已提交缺陷均已重现；69 个缺陷依赖于云服务或分布式组件，并使用特定于路径的测试以及
+
+</details>
+
+---
+
+## 6. Inferring counterfactual traffic worlds under heterogeneous driving styles: A diverse interactive world model / 在异质驾驶风格下推断反事实交通世界：一个多元交互式世界模型
+
+**Date**: 2026-12-24 | **arXiv**: [2612.40652v1](http://arxiv.org/abs/2612.40652v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.40652v1)
+
+**Categories**: cs.CV, cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+World models enable closed-loop safety testing for autonomous driving, yet many video-oriented approaches do not explicitly model endogenous multi-agent interactions and persistent driving style heterogeneity, limiting authentic interaction diversity. We propose the Diverse Interactive World Model (DIWM), which uses a Paired Recursive Architecture to concurrently evolve factual and counterfactual traffic worlds from a shared prior state. Integrating a dual-pathway spatiotemporal interaction network and a compositional style modulation and control decomposition module, DIWM maps distinct style labels into heterogeneous control adjustments while preserving factual consistency. On the Waymo Open Motion Dataset, DIWM outperforms state-of-the-art baselines in factual accuracy, interaction propagation, and false-response suppression, while more than tripling physically valid style diversity. Across held-out real maneuvers, it achieves the lowest behavioral distribution discrepancy and follower trajectory error and uniquely satisfies physical jerk bounds, eliminating false-safe avoidance illusions. In closed-loop testing, style-diverse traffic uncovers 1.7 to 2.9 times more braking planner defects than homogeneous simulation, and coupled 4D rendering and video diffusion synthesize geometry-aligned counterfactual videos without trajectory drift. Thus, DIWM provides a physically compliant foundation for safety testing and controllable driving video generation.
+
+世界模型能够对自动驾驶进行闭环安全测试，但许多面向视频的方法并未明确建模内生多智能体交互和持续的驾驶风格异质性，从而限制了真实的交互多样性。我们提出了多样化交互式世界模型（DIWM），该模型使用成对递归架构，从一个共享的先验状态同时演化出事实性交通世界和反事实性交通世界。DIWM集成了双通路时空交互网络以及组合式风格调制和控制分解模块，在保持事实一致性的同时，将不同的风格标签映射为异质的控制调整。在Waymo Open Motion数据集上，DIWM在事实准确性、交互传播和虚假响应抑制方面优于最先进的基准，同时将物理上有效的驾驶风格多样性提高了三倍以上。在多项留存的真实机动操作中，DIWM实现了最低的行为分布差异和跟随者轨迹误差，并以独特的方式满足了物理加加速度的界限要求，从而消除了虚假的安全避撞错觉。在闭环测试中，与同质模拟相比，风格多样化的交通场景揭示的制动规划器缺陷多出1.7至2.9倍，并且耦合的4D渲染和视频扩散能够合成几何对齐的反事实视频，且不存在轨迹漂移。因此，DIWM 为安全测试和可控驾驶视频生成提供了符合物理规律的基础。
+
+</details>
+
+---
+
+## 7. MAC-Nav: Multi-Agent Collaborative Navigation via Text-Based Reasoning Trace Sharing / MAC-Nav：通过基于文本的推理过程共享实现多智能体协作导航
+
+**Date**: 2026-12-24 | **arXiv**: [2612.40565v1](http://arxiv.org/abs/2612.40565v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.40565v1)
+
+**Categories**: cs.AI, cs.MA, cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Embodied navigation requires autonomous agents to perceive, reason, and act within unseen 3D environments, yet existing approaches either rely on pre-built maps without semantic understanding or operate as single-agent VLM systems with no mechanism for inter-agent collaboration. We present MAC-Nav, a training-free multi-agent collaborative navigation framework that repurposes Chain-of-Thought (CoT) reasoning traces as an inter-agent communication channel, consisting of a negation-aware CoT Parser that extracts structured five-field messages (location, explored areas, observed objects, target status, and navigational intent) and a Coordinator that periodically injects these messages into the partner agent's prompt --- requiring no model retraining, shared maps, or centralized planning. Evaluation on 13 HM3D indoor scenes using Qwen2-VL-2B-Instruct with Habitat-Sim shows that adding a second agent improves success rate from 73.3\% to 90.0\% and reduces exploration overlap by 38.3\%, though at the cost of lower path efficiency (SPL drops from 0.733 to 0.282) and increased steps to success (33.8 vs 19.0 for independent agents) due to communication overhead, with ablation studies identifying sync frequency $N{=}5$ as optimal and demonstrating that concise messages consistently outperform verbose ones. Our findings reveal that lightweight, structured communication protocols are preferable for VLM-based multi-agent coordination, as excessive communication frequency and message verbosity both degrade navigation performance.
+
+具身导航要求自主智能体在未知的3D环境中进行感知、推理和行动，但现有方法要么依赖于缺乏语义理解的预建地图，要么作为单智能体VLM系统运行，而没有智能体间协作的机制。我们提出了 MAC-Nav，这是一个无需训练的多智能体协作导航框架，它将“链式思考”（CoT）推理轨迹重新用作智能体间通信通道。该框架由一个“否定感知”CoT 解析器和一个“协调器”组成。CoT 解析器提取结构化的五字段消息（位置、已探索区域、观察到的对象、目标状态和导航意图），而协调器则定期将这些消息注入到伙伴智能体的提示中——无需模型再训练、共享地图或集中式规划。使用 Qwen2-VL-2B-Instruct 和 Habitat-Sim 对 13 个 HM3D 室内场景进行的评估表明，添加第二个智能体可将成功率从 73.3% 提高到 90.0%，并将探索重叠率降低 38.3%，但代价是路径效率下降（SPL 从 0.733 下降到 0.282），且由于通信开销，达到成功的步数增加（独立智能体为 33.8，而独立智能体为 19.0）。消融研究确定同步频率 $N{=}5$ 为最优，并表明简洁消息始终优于冗长消息。我们的研究结果表明，对于基于VLM的多智能体协调，轻量级、结构化的通信协议更可取，因为过高的通信频率和消息
+
+</details>
+
+---
+
+## 8. Same Trace, Opposite Outcomes: Auditing Successful Agent Trajectories with Counterfactual Tools / 相同的轨迹，截然不同的结果：使用反事实工具审核成功的坐席轨迹
+
+**Date**: 2026-12-24 | **arXiv**: [2612.40487v1](http://arxiv.org/abs/2612.40487v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.40487v1)
+
+**Categories**: cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+An agent tries several tools, declares a task impossible, and earns full credit. What does this success teach a learner about when to stop? We study a terminal agent in 24 synthetic worlds, eight of which have no solution. After fine-tuning Qwen3.5-9B on 47 selected trajectories, correct first submissions rose from 2 to 15, including seven correct declarations of impossibility. Four of those seven had a failed counterpart in a solvable world with exactly the same recorded interaction through submission. We use this observation to audit individual successes offline. We change one unqueried tool response, preserve every logged return, and recompute the verdict by enumerating the permitted solutions. This search recovers the four observed cases and identifies two more, both from pairs the agent solved on both sides. Each counterexample names a query that would distinguish the two worlds. Across all 15 successes, the six flagged cases comprise five refusals and one solution. For a data curator, the missing query offers a way to review a stopping decision while retaining useful examples of tool use.
+
+一个智能体尝试了几种工具，宣布任务无法完成，并获得了全额奖励。这次成功能教会学习者何时停止吗？我们在 24 个合成世界中研究了一个终端智能体，其中 8 个世界没有解决方案。在对 47 条选定轨迹进行 Qwen3.5-9B 微调后，正确的首次提交从 2 次增加到 15 次，其中包括 7 次正确的不可能性声明。在这七个中，有四个在可求解的世界中存在失败的对应项，其通过提交记录的交互过程完全相同。我们利用这一观察结果来离线审核个别成功案例。我们更改一个未查询的工具响应，保留每个记录的返回结果，并通过枚举允许的解决方案来重新计算判定结果。此搜索恢复了四个观察到的案例，并又识别出两个案例，这两个案例均来自该智能体在两侧都解决了的成对案例。每个反例都指出了一个可以区分这两个世界的查询。在所有15个成功案例中，6个被标记的案例包括5个拒绝和1个解决方案。对于数据管理员来说，缺失的查询提供了一种在保留工具使用有用示例的同时审查停止决策的方法。
+
+</details>
+
+---
+
+## 9. From Model Performance to Clinical Value in Medical Artificial Intelligence / 从模型性能到临床价值：医疗人工智能的演进
+
+**Date**: 2026-12-24 | **arXiv**: [2612.40391v1](http://arxiv.org/abs/2612.40391v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.40391v1)
+
+**Categories**: cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Medical artificial intelligence encompasses predictive, generative, agentic, embodied, and drug-discovery systems with distinct outputs and clinical implications. We propose a claim-matched evaluation framework linking AI outputs and intended uses to five evidence dimensions: technical validity, external validity, workflow validity, clinical or experimental utility, and lifecycle validity. By distinguishing benchmark performance from real-world value, this framework provides a unified approach to evaluating clinical translation across diverse medical AI systems.
+
+医疗人工智能包括预测性、生成式、代理式、具身化和药物发现系统，这些系统具有不同的输出结果和临床意义。我们提出了一种与主张相匹配的评估框架，将人工智能的输出和预期用途与五个证据维度联系起来：技术有效性、外部有效性、工作流程有效性、临床或实验实用性以及生命周期有效性。通过区分基准性能与现实世界价值，该框架为评估各种医疗人工智能系统的临床转化提供了一种统一的方法。
+
+</details>
+
+---
+
+## 10. Smooth Joint Importance Weight Clipping for Off-Policy Multi-Agent Reinforcement Learning / 用于离策略多智能体强化学习的平滑联合重要性权重截断
+
+**Date**: 2026-12-24 | **arXiv**: [2612.40390v1](http://arxiv.org/abs/2612.40390v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.40390v1)
+
+**Categories**: cs.LG, cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Off-policy multi-agent reinforcement learning requires joint importance ratios that multiply individual agents' ratios. As team size grows, small typical joint ratios can cause Joint Retrace to strongly attenuate multi-step corrections. We propose Smooth Joint Importance Weight Clipping (SJIWC), a bounded, monotone transformation with tunable coefficient strength. An adaptive rule controls coefficient increases relative to Joint Retrace. We establish the target-policy fixed point, derive a sufficient condition for contraction, and analyze evaluation and policy-improvement error propagation. Across nine SMAC tasks and five seeds, SJIWC improves aggregate normalized learning-curve AUC by $10.35\%$ points and final-phase win rate by $8.70\%$ points over Joint Retrace. Additional evaluations show benefits on continuous-action tasks and when integrated into existing MARL methods.
+
+脱策多智能体强化学习需要联合重要性比率，该比率将各个智能体的比率相乘。随着团队规模的扩大，较小的典型联合比率会导致联合回溯（Joint Retrace）对多步校正的削弱作用非常明显。我们提出了平滑联合重要性权重截断（SJIWC），这是一种有界、单调的变换，具有可调的系数强度。一种自适应规则控制相对于联合回溯的系数增加。我们建立了目标策略的定点，推导出了收缩的充分条件，并分析了评估和策略改进的误差传播。在九个SMAC任务和五个种子中，与联合重回相比，SJIWC将聚合归一化学习曲线AUC提高了$10.35\%$个百分点，将最终阶段胜率提高了$8.70\%$个百分点。额外的评估表明，在连续动作任务中以及在集成到现有的MARL方法时，SJIWC具有优势。
+
+</details>
+
+---
+
+## 11. Recursive Self-Improvement of Agentic Systems for Spacecraft Rendezvous Trajectory Design / 用于航天器交会对接轨道设计的自主系统递归自我改进
+
+**Date**: 2026-12-24 | **arXiv**: [2612.40340v1](http://arxiv.org/abs/2612.40340v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.40340v1)
+
+**Categories**: cs.AI, math.OC
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Agentic artificial intelligence (AI) offers a promising pathway to automating complex engineering workflows by translating high-level requirements into executable computational models. Its effectiveness, however, often depends on human-curated workflows and rules that encode substantial domain expertise. This paper casts the automated acquisition of such expertise for spacecraft mission design as recursive self-improvement (RSI) of agentic AI systems. We introduce a framework that converts evaluated design experience into reusable formulation knowledge by checking generated trajectories against mission requirements and distilling failures into concise rules that guide subsequent designs. Evaluation on rendezvous requests spanning geometric, operational, and maneuver constraints shows an increase of up to 87.5% in the number of held-out requests with more elaborate requirements solved, while largely preserving performance on requests with standard requirements. Ablation studies examine the effects of model capability, rule acceptance and memory mechanisms, and training-request variation, alongside the computational cost of improvement. These results highlight the potential of RSI to automate the refinement of domain knowledge within agentic AI systems, advancing spacecraft trajectory design tools that improve through accumulated mission-design experience.
+
+智能体人工智能（AI）通过将高层次要求转化为可执行的计算模型，为自动化复杂工程工作流程提供了一条有希望的途径。然而，其有效性通常取决于由人类精心策划的工作流程和规则，这些流程和规则蕴含着丰富的领域专业知识。本文将为航天器任务设计自动获取此类专业知识的过程视为智能体AI系统的递归自我改进（RSI）。我们引入了一个框架，通过将生成的轨迹与任务要求进行比对，并将失败提炼为指导后续设计的简洁规则，从而将经过评估的设计经验转化为可重复使用的建模知识。对涵盖几何、操作和机动约束的交会对接请求的评估表明，对于具有更复杂要求的留存请求，其解决数量增加了多达87.5%，同时在很大程度上保持了对具有标准要求的请求的性能。消融研究考察了模型能力、规则接受和记忆机制以及训练请求变化的影响，以及改进的计算成本。这些结果凸显了RSI在智能体AI系统内自动化完善领域知识的潜力，推动了通过积累任务设计经验而不断改进的航天器轨道设计工具的发展。
+
+</details>
+
+---
+
+## 12. STARS*: Staged Agentic Robotic Disassembly System with a Self-Improving Frontier Model / STARS*：具有自我改进前沿模型的阶段性自主机器人拆解系统
+
+**Date**: 2026-12-24 | **arXiv**: [2612.40330v1](http://arxiv.org/abs/2612.40330v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.40330v1)
+
+**Categories**: cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Robotic manipulation in industrial practice, such as disassembly of end-of-life (EoL) products, must handle product variation and perform precise, contact-rich operations. Vision-language-action (VLA) policies perform well in familiar scenes, but they generalize poorly to unseen products and configurations. While frontier models such as GPT-6.2 Astra can generalize and control robots directly, they are slow, costly, and inaccurate for high-precision tasks. Recent work uses frontier models to harness other post-trained policies or applies recursive self-improvement (RSI) to advance direct control, but mainly on daily-life tasks in simulation and with multimodal information, such as depth and force sensing. We introduce STARS*, a staged agentic system that brings this self-improvement directly to precise manipulation in an industrial task, motherboard disassembly on a real robot, without simulation. Practicing on one source board, STARS* uses GPT-6.2 Astra to progressively write and recursively revise a library of notes in words and routines in code. The library builds spatial understanding from only RGB views and the robot state, guided by measured pose errors, while the contact-rich code-based skill for each component kind is generated from one human demonstration. Claude Fable 5.2 audits the whole RSI process for information leakage before the library is frozen. A new Astra with the frozen library then brings the gripper to the start pose of the code-based skill within millimeter tolerances. STARS* reaches the start pose in 100% of approaches on the source board and in 64.6% on five unseen boards, while spending 50% fewer tokens per successful task than direct control by the same model.
+
+工业实践中的机器人操作（例如报废（EoL）产品的拆解）必须能够处理产品差异，并执行精确、接触性强的操作。视觉-语言-动作（VLA）策略在熟悉场景中表现良好，但在未见过的新产品和配置上泛化能力较差。虽然GPT-6.2 Astra等前沿模型可以进行泛化并直接控制机器人，但对于高精度任务来说，它们速度慢、成本高且不准确。最近的研究工作使用前沿模型来利用其他后训练策略，或应用递归自我改进（RSI）来推进直接控制，但主要是在模拟环境中的日常任务上，并使用多模态信息，如深度和力传感。我们推出了STARS*，这是一个分阶段的智能体系统，它将这种自我改进直接应用于工业任务中的精细操作，即在真实机器人上进行主板拆解，且无需模拟。STARS* 在一块源主板上进行练习，使用 GPT-6.2 Astra 逐步编写并递归修订一个包含文字注释和代码例程的库。该库仅根据 RGB 视图和机器人状态建立空间理解，并以测量的姿态误差为指导，而每种组件类型的富接触代码型技能则根据一次人类演示生成。在库被冻结之前，Claude Fable 5.2 对整个 RSI 过程进行信息泄露审计。然后，带有冻结库的新Astra将夹持器带到代码型技能的起始姿态，
+
+</details>
+
+---
+
+## 13. Continuous Compliance and Automated Assurance for Agentic AI Systems / 针对智能体AI系统的持续合规性和自动化保障
+
+**Date**: 2026-12-24 | **arXiv**: [2612.40308v1](http://arxiv.org/abs/2612.40308v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.40308v1)
+
+**Categories**: cs.AI, cs.CR
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Agentic AI systems, which use language models to plan, invoke tools, and perform actions with delegated authority, evolve faster than conventional audit and certification cycles. Changes to models, prompts, tools, and retrieval corpora can invalidate previous compliance evidence, leaving periods in which compliance is asserted without adequate support. This paper examines the limitations of point-in-time assurance for agentic systems and proposes Continuous Compliance and Automated Assurance (CCA), a reference architecture for maintaining evidence-backed compliance throughout the system lifecycle. Drawing on regulatory frameworks and prior work in AI auditing, compliance-as-code, runtime verification, dynamic assurance cases, and tamper-evident logging, we identify three sources of compliance loss: change-induced regressions, spontaneous behavioral drift, and unobservable controls. We introduce false assurance, defined as the period during which a compliance claim remains asserted despite being invalid, as a key quantity to minimize. CCA comprises five planes: machine-checkable control objectives, runtime monitoring of agent traces, change-triggered statistical evaluation, a tamper-evident evidence ledger, and dynamic assurance cases that invalidate claims when supporting evidence becomes stale, inconsistent, or disconnected from the current system configuration. We further present an obligation-to-control mapping, a maturity model, an adoption roadmap, evaluation criteria, and open research directions. CCA provides an architectural foundation for continuous AI assurance while recognizing that control coverage, evaluation validity, and the legal sufficiency of evidence require explicit human oversight.
+
+智能体AI系统使用语言模型进行规划、调用工具并以被授权的方式执行操作，其演进速度快于传统的审计和认证周期。对模型、提示、工具和检索语料库的变更可能会使先前的合规证据失效，从而出现一段时间内声称合规但缺乏充分支持的情况。本文探讨了针对智能体系统的“特定时间点”鉴证的局限性，并提出了持续合规与自动化鉴证（CCA）这一参考架构，旨在在系统整个生命周期内持续保持有证据支撑的合规性。借鉴监管框架以及在人工智能审计、合规即代码、运行时验证、动态保证案例和防篡改日志记录方面的前期工作，我们确定了合规性丧失的三个原因：变更导致的回归、自发行为漂移和不可观察的控制。我们引入了“虚假保证”的概念，其定义为合规性声明尽管无效但仍被主张的一段时间，并将其作为需要尽量缩短的关键指标。CCA 包括五个层面：可由机器检查的控制目标、对代理跟踪的运行时监控、由变更触发的统计评估、防篡改证据账本，以及动态保证案例（当支持性证据过时、不一致或与当前系统配置脱节时，这些案例会使合规声明失效）。我们还提出了义务与控制的映射、成熟度模型、采用路线图、评估标准、
+
+</details>
+
+---
+
+## 14. Exact Information States for Bounded-Budget Multi-Agent Recovery and Fault-Support Attribution / 用于有限预算多智能体恢复和故障支持归因的精确信息状态
+
+**Date**: 2026-12-24 | **arXiv**: [2612.40230v1](http://arxiv.org/abs/2612.40230v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.40230v1)
+
+**Categories**: cs.AI, cs.LO, cs.MA
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+A coordinator delegates an exclusive resource to $m$ agents; after asynchronous revocation, agent $i$ may execute up to $K_i \in \mathbb{N}_0$ stale operations. We study worst-case recovery and post-hoc fault-support attribution under budgets $K \in \mathbb{N}_0^m$, attribution meaning fault-count support compatibility or unanimity, not causality. Separated logs yield a rectangular envelope (Theorem 1), Level-0 Pareto antichains are exact for recovery (Theorem 2), and projected antichains $Quot_F$ form a strict $(r+1)$-level hierarchy (nonempty state domains) with one-step universal minimality on nonterminal beliefs ($r = |\{i : K_i \ge 1\}|$; Theorem 3). For recovery plus singleton exact support $\{E_{\{i\}}\}$ or unique attribution $\{Uniq_i\}$, the exact quotients $Quot^{ex1}$ and $Quot^{uniq}$ (minimal on nonterminal beliefs; $G \neq \emptyset$) add $m$ bits or $m$ capped integers per state to Level 0 and are classified by $r$ (Theorem 4). A single fixed contract with $\leq m+|S|$ actions, two observations, $\{0,1\}^m$-valued costs, and $O(|S|(|S|+m))$ transitions (exact $|S|(m+d)+d(r+1)$, $d = |S \setminus (G \cup F)|$) forces these quotients on nonterminal beliefs ($G \neq \emptyset$; Proposition 1). For unbounded-horizon strategy existence, $Rec_\infty$ and $RecEx1_\infty$ (progress) and $RecUniq_\infty$ (aggregate enabling) are EXPTIME-complete for $m=1$ (binary $K_1$) and fixed $m$ (unary $K$), and 2EXPTIME-complete for $m=2$ (binary $K$, even with $\{0,1\}^2$-valued costs) and variable $m$ with $K = 1^m$ (Theorem 5, Corollary 1); under progress, $RecUniq_\infty$ collapses to EXPTIME-complete even for variable $m$ and binary $K$ (Theorem 6). In synthetic benchmarks, $Quot^{uniq}$ and $Quot^{ex1}$ store fewer vector-equivalent entries than Level 1 and Full; uniform Level-0 recall gaps on $E_{\{i\}}$ are 5.2%--6.9% (below our 10% mark) and $Uniq_i$ episodes are rare (1.3%--1.7%).
+
+协调器将一个独占资源委派给 $m$ 个代理；异步撤销后，代理 $i$ 最多可以执行 $K_i \in \mathbb{N}_0$ 个过时操作。我们研究了在预算 $K \in \mathbb{N}_0^m$ 下的最坏情况恢复和事后故障支持归因，其中归因是指故障计数支持兼容性或一致性，而不是因果关系。分离的日志产生一个矩形包络（定理1），0级帕累托反链对于恢复是精确的（定理2），并且投影反链$Quot_F$形成一个严格的$(r+1)$-级层次结构（非空状态域），在非终结信念上具有一步通用最小性（$r = |\{i : K_i \ge 1\}|$；定理3）。对于恢复加上单元素精确支撑 $\{E_{\{i\}}\}$ 或唯一归因 $\{Uniq_i\}$，精确商 $Quot^{ex1}$ 和 $Quot^{uniq}$（在非终结信念上最小；$G \neq \emptyset$）为第 0 级每个状态增加 $m$ 位或 $m$ 个有上限的整数，并按 $r$ 分类（定理 4）。一个具有$\leq m+|S|$个动作、两个观测、$\{0,1\}^m$-值成本和$O(|S|(|S|+m))$个转移（精确为$|S|(m+d)+d(r+1)$，$d = |S \setminus (G \cup F)|$）的单个固定合约，将这些商强制施加于非终结信念（$G \neq \emptyset$；命题1）。对于无限时域策略的存在性，$Rec_\infty$和$RecEx1_\infty$（进展）以及$RecUniq_\infty$（聚合启用）对于$m=1$（二进制$K_1$）和固定的$m$（一元$K$）是EXPTIME-完全的，对于$m=2$（二进制$K$，即使在
+
+</details>
+
+---
+
+## 15. Make: Distributionally Robust Knowledge Editing under Multi-Agent Context Shift / Make：多智能体语境转移下的分布鲁棒知识编辑
+
+**Date**: 2026-12-24 | **arXiv**: [2612.40208v1](http://arxiv.org/abs/2612.40208v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.40208v1)
+
+**Categories**: cs.CL
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Knowledge editing for large language models is usually developed and evaluated in isolated settings. In multi-agent systems, role instructions and peer messages change the retrieval context, and thus edits that succeed on clean prompts can fail during interaction. Editing every agent is one fix, but its cost grows with the number of roles. We instead study a setting in which only one designated agent is edited, and ask whether this single intervention can still improve system-level behavior. We identify the main failure mode as interaction-induced representation shift: multi-agent context changes the internal representation used to retrieve the edited fact and can weaken a standard edit. We propose MAKE (Multi-Agent Knowledge Editing), a two-stage framework for multi-agent knowledge editing. Conflicting Peer-Context Mining collects deployment-relevant contexts, and Wasserstein-robust multi-key editing enforces the target association on clean and contextual keys while minimizing a tractable upper bound on worst-case off-support activation. We also derive an off-support sensitivity bound for unseen contextual deviations. Experiments on two LLM families and three representative multi-agent architectures show large drops from isolated edit success to final system success for standard editors. MAKE improves multi-agent edit success and conflict robustness while maintaining competitive generalization and preservation under comparable computational cost. It also remains stable under sequential edits, achieving limited degradation of general-purpose capabilities.
+
+大型语言模型的知识编辑通常在孤立的环境中进行开发和评估。在多智能体系统中，角色指令和同伴消息会改变检索上下文，因此在干净提示上成功的编辑在交互过程中可能会失败。编辑每个智能体是一种解决方案，但其成本会随着角色数量的增加而增加。相反，我们研究了一种仅编辑一个指定智能体的环境，并探讨这种单次干预是否仍能改善系统层面的行为。我们确定了主要故障模式为交互引起的表征偏移：多智能体上下文会改变用于检索已编辑事实的内部表征，并可能削弱标准编辑的效果。我们提出了MAKE（多智能体知识编辑），这是一个用于多智能体知识编辑的两阶段框架。冲突性对等上下文挖掘收集与部署相关的上下文，而Wasserstein稳健多键编辑则在干净键和上下文键上强制执行目标关联，同时将最坏情况下的非支持激活的可处理上界降至最低。我们还推导出了针对未见过的上下文偏差的非支持敏感性界限。对两个LLM系列和三个具有代表性的多智能体架构进行的实验表明，对于标准编辑器而言，从孤立编辑成功到最终系统成功的成功率大幅下降。MAKE 提高了多智能体编辑的成功率和冲突鲁棒性，同时在可比的计算成本下保持了有竞争力的泛化能力和保留能力。它还能保持稳定。
+
+</details>
+
+---
+
+## 16. Adaptive Macro Learning / 自适应宏观学习
+
+**Date**: 2026-12-24 | **arXiv**: [2612.40148v1](http://arxiv.org/abs/2612.40148v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.40148v1)
+
+**Categories**: cs.LG
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Interactive learning for long-horizon tasks, such as LLM-based agentic tasks, recommender systems, and dialogue systems is crucial for real world deployment. In many of these systems, the primary objective of interest is available after a long horizon (e.g., episode outcome of a web shopping agent, outcome after multi-turn interaction in a recommender system) but optimizing for this macro outcome is difficult due to sparse rewards, credit assignment issues, and long context. To overcome these challenges, recent research proposes heuristics that use dense micro feedback with sparse macro feedback. In this work, we study and identify the conditions where micro feedback can improve the macro objective of interest. We then propose a principled method to leverage rich but imperfect micro feedback such that the overall gradient update improves the macro level performance. Empirical analysis on a synthetic task shows that our method adapts under varying conditions and remains competitive while learning more efficiently than existing baselines.
+
+对于长周期任务（例如基于LLM的代理任务、推荐系统和对话系统）的交互式学习对于在现实世界中部署至关重要。在许多此类系统中，主要关注的目标在较长的时间跨度后才会出现（例如，网络购物代理的阶段性结果，推荐系统中多轮交互后的结果），但由于奖励稀疏、信用分配问题和上下文较长，因此很难针对这一宏观结果进行优化。为了克服这些挑战，最近的研究提出了使用密集微观反馈和稀疏宏观反馈的启发式方法。在本文中，我们研究并确定了微观反馈能够改善所关注的宏观目标的情形。然后，我们提出了一种有原则的方法，以利用丰富但不完美的微观反馈，从而使整体梯度更新能够提升宏观层面的性能。对一项合成任务的实证分析表明，我们的方法能够在不同条件下进行自适应，并保持竞争力，同时比现有基线方法更高效地进行学习。
+
+</details>
+
+---
+
+## 17. Agentic AI in Project Management / 项目管理中的智能体 AI
+
+**Date**: 2026-12-24 | **arXiv**: [2612.40131v1](http://arxiv.org/abs/2612.40131v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.40131v1)
+
+**Categories**: cs.AI, cs.CY
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+The rapid integration of Artificial Intelligence (AI) into organizational workflows is inducing a structural transformation in Project Management (PM), shifting operational paradigms from statistical forecasting and prompt-driven content synthesis toward bounded autonomous execution. However, the extant literature frequently mixes commercial product nomenclature with underlying computational architectures, obscuring critical distinctions in autonomy, system design, and governance risk. This study establishes a vendor-neutral conceptual taxonomy, formulates a reference architecture with four layers for multi-agent PM orchestration, and develops a risk-stratified governance framework grounded in Sociotechnical Systems (STS) theory. The study uses a hybrid methodology that combines conceptual theory-building with design science, in three phases: a literature synthesis, a typology based on cognitive and operational dimensions, and the construction of design artifacts. The resulting framework delineates discriminative, reactive generative, and stateful agentic AI paradigms, specifies the technical layers required for multi-agent coordination, and calibrates human oversight across three risk-stratified regimes to preserve human justificatory authorship. By bridging technical multi-agent engineering with organizational governance theory, this research provides a foundational theoretical apparatus, an architectural blueprint for Project Management Offices (PMOs), and three testable propositions to guide empirical inquiry.
+
+人工智能（AI）正迅速融入组织工作流程，这正在引发项目管理（PM）的结构性转型，使运营范式从统计预测和提示驱动的内容合成转向有边界的自主执行。然而，现有文献经常将商业产品术语与底层计算架构混为一谈，模糊了自主性、系统设计和治理风险方面的关键区别。本研究建立了一个不偏向任何供应商的概念分类法，制定了一个用于多智能体项目管理编排的四层参考架构，并基于社会技术系统（STS）理论开发了一个风险分层治理框架。本研究采用了一种将概念理论建构与设计科学相结合的混合方法，分三个阶段进行：文献综述、基于认知和操作维度的类型学以及设计工件的构建。由此形成的框架阐明了判别性、反应式生成和有状态的智能体人工智能范式，明确了多智能体协调所需的技术层，并在三个风险分层制度中校准了人类监督，以保留人类的解释性作者身份。通过将技术上的多智能体工程与组织治理理论相结合，本研究提供了一个基础理论工具、一个适用于项目管理办公室（PMO）的架构蓝图，以及三个可检验的
+
+</details>
+
+---
+
+## 18. A Multi-Agent Method for Detecting and Verifying Technical Flaws and Departures from Codal Intent in Building Codes / 用于检测和验证技术缺陷以及偏离建筑规范意图的多智能体方法
+
+**Date**: 2026-12-23 | **arXiv**: [2612.40338v1](http://arxiv.org/abs/2612.40338v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.40338v1)
+
+**Categories**: cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Building codes and standards express design requirements through clauses, tables, figures and equations that engineers are expected to apply as written. This expectation rests on each provision agreeing with the rest of the document, whereas in practice, conflicts between provisions range from typographical errors to technically wrong requirements that lead to unconservative designs. Although errata correct the conflicts users report, the actual share of conflicts that remain unreported has not been examined, leaving the number and severity of such conflicts in current standards unknown. To bridge this gap, we develop a multi-agent procedure in which artificial intelligence (AI) agents audit a building code for conflicts between its provisions. The conflicts reported by these agents are then examined by a separate set of adversarial agents that seek to refute each one, with planted false claims serving as controls. The conflicts that survive this step can then be judged by practicing engineers who are blind to the agents' verdicts. We apply the procedure to seven building codes and standards from five publishers in three jurisdictions. Our findings indicate that all seven documents contain some flaws, and that five practicing engineers judged 82% of the 292 items reported by the agents as real (by majority vote). We also note that 112 of these items passed blind verification, of which 39 are critical (24 lead to unconservative designs), and 73 are of high consequence. These results indicate that conflicts capable of altering a design persist in current standards across jurisdictions, and that a systematic audit by AI agents can complement the committee and public review that precedes each edition.
+
+建筑规范和标准通过条款、表格、图示和公式来表达设计要求，工程师应按文中所述予以应用。这一期望的前提是，每一项规定都与文件其他部分相一致，但在实践中，条款之间的冲突多种多样，从排印错误到技术上不正确的要求，导致设计不够保守。虽然勘误表纠正了用户报告的冲突，但尚未对未报告冲突的实际比例进行审查，因此当前标准中此类冲突的数量和严重程度尚不清楚。为了弥补这一缺憾，我们开发了一种多智能体程序，由人工智能（AI）智能体对建筑规范进行审核，以发现其条款之间的冲突。然后，由另一组对抗性智能体对这些智能体报告的冲突进行审查，该组智能体试图反驳每一个冲突，并以植入的虚假断言作为对照。通过这一步的冲突随后可以由执业工程师进行判断，他们对智能体的裁定一无所知。我们将该程序应用于三个司法管辖区内五个发布机构的七项建筑规范和标准。我们的研究结果表明，所有七份文件都存在一些缺陷，五位执业工程师（通过多数表决）判定智能体报告的292个项目中82%是真实的。我们还注意到，在这些项目中，有112个通过了盲审验证，其中39个为关键问题（24个导致设计不够保守），73个为高后果问题。这些
+
+</details>
+
+---
+
+## 19. Share First, Specialize Later: Temporal Parameter Sharing in Multi-Agent Reinforcement Learning / 先共享，后专业化：多智能体强化学习中的时间参数共享
+
+**Date**: 2026-12-23 | **arXiv**: [2612.40061v1](http://arxiv.org/abs/2612.40061v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.40061v1)
+
+**Categories**: cs.MA, cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+In multi-agent reinforcement learning (MARL), behavioral diversity among agents is crucial when a task requires them to pursue distinct goals, cover different areas, or take on asymmetric roles. Existing methods induce this diversity by modifying the training objective or the policy architecture, often at the cost of extra structural and hyperparameter complexity. We instead induce diversity through training dynamics alone, via temporal parameter sharing: agents first pre-train a single shared, homogeneous policy, then split into independently trained, heterogeneous policies initialized from it. We formalize the choice of how long to pre-train homogeneously as a bilevel optimization problem. Since its non-convex lower level cannot be differentiated through, we solve it with Bayesian optimization over the switch point, an approach we call BOSS (Bayesian Optimization for Shared-to-Split training). Across three multi-agent tasks (dispersion, navigation, and predator-prey) with two MARL algorithms (IPPO and MADDPG), BOSS matches or even exceeds DiCo, a state-of-the-art diversity-control baseline evaluated at its own best published configuration, without any change to the policy architecture. The variation in the switch point found by BOSS tracks how symmetric each task's underlying coordination problem is, positioning the duration of homogeneous pre-training as an interpretable, previously underappreciated diagnostic of task structure rather than a hyperparameter to tune away.
+
+在多智能体强化学习（MARL）中，当任务要求智能体追求不同的目标、覆盖不同的区域或承担不对称的角色时，智能体之间的行为多样性至关重要。现有方法通过修改训练目标或策略架构来诱导这种多样性，但通常需要付出额外的结构和超参数复杂性的代价。相反，我们仅通过训练动态，利用时间参数共享来诱导多样性：智能体首先预训练一个单一的共享、同质策略，然后将其拆分为从该策略初始化的、独立训练的异质策略。我们将选择同质预训练时长这一问题形式化为一个双层优化问题。由于其非凸下层无法求导，我们通过对切换点进行贝叶斯优化来求解，我们称这种方法为BOSS（共享到分割训练的贝叶斯优化）。在三项多智能体任务（分散、导航和捕食者-猎物）中，使用两种MARL算法（IPPO和MADDPG），BOSS的性能与DiCo相当，甚至优于DiCo。DiCo是一种最先进的多样性控制基线，其评估基于其最佳的已发布配置，且未对策略架构进行任何更改。BOSS发现的切换点变化反映了每项任务的潜在协调问题具有多大对称性，将同质预训练的持续时间定位为一种可解释的、此前未被充分重视的任务结构诊断指标，而不是一个需要进行调整的超参数。
+
+</details>
+
+---
+
+## 20. Code Migration Benchmark: Evaluating AI Models' Autonomous Code Migration Performance / 代码迁移基准：评估 AI 模型的自主代码迁移性能
+
+**Date**: 2026-12-23 | **arXiv**: [2612.40054v1](http://arxiv.org/abs/2612.40054v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.40054v1)
+
+**Categories**: cs.LG
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Code migration, porting a working program from one language to another, is a high-value but slow and risky engineering task, spanning the modernization of legacy COBOL systems and translation between modern languages. We introduce Code Migration, a benchmark that evaluates whether AI models can autonomously reproduce an existing program's behavior in a new language. It comprises two splits: a modern-to-modern CLI split of 30 open-source command-line applications, each migrated into four target languages among Python, Java, Kotlin, Rust, and C++, and a legacy-to-modern COBOL split of 10 COBOL-to-Java migrations. Crucially, migrations are judged by behavior rather than code similarity: a submission scores by the fraction of a hidden behavior-test suite that the rebuilt program passes when driven through its interface, and a separate anti-cheat checker zeroes submissions that wrap the original, copy reference artifacts, hard-code outputs, or use the wrong language. Across 23 frontier and open-weight models run in a long-horizon agentic sandbox, we find autonomous migration far from solved: the strongest model reaches 55.1% overall accuracy on hidden test cases, the two splits reward distinct skills, and accuracy and cost diverge by orders of magnitude.
+
+代码迁移是将正常运行的程序从一种语言移植到另一种语言，这是一项高价值但缓慢且有风险的工程任务，涵盖了旧式COBOL系统的现代化以及现代语言之间的转换。我们推出了代码迁移，这是一个基准测试，用于评估AI模型是否能够在新语言中自主重现现有程序的行为。它包括两个子集：一个“现代到现代”CLI子集，包含30个开源命令行应用程序，每个应用程序都迁移到Python、Java、Kotlin、Rust和C++这四种目标语言中的一种；另一个是“传统到现代”COBOL子集，包含10个从COBOL到Java的迁移。至关重要的是，迁移的评判标准是行为而非代码相似性：提交的得分取决于重建的程序在通过其接口运行时通过的隐藏行为测试套件的比例，而一个单独的反作弊检查器会将那些对原始程序进行封装、复制参考工件、硬编码输出或使用错误语言的提交得分置为零。我们在一个长期性智能体沙盒中运行了23个前沿模型和开源权重模型，发现自主迁移远未得到解决：最强大的模型在隐藏测试用例上的总体准确率达到55.1%，两个数据集对不同的技能给予奖励，准确率和成本相差数个数量级。
+
+</details>
+
+---
+
+## 21. GeoTENET: When Plans Meet Evidence in Geospatial Agentic Reasoning / GeoTENET：当计划与证据在地理空间自主推理中相遇时
+
+**Date**: 2026-12-23 | **arXiv**: [2612.39907v1](http://arxiv.org/abs/2612.39907v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.39907v1)
+
+**Categories**: cs.AI, cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Geospatial agents can execute valid tool calls yet answer the wrong question. Correcting these failures requires distinguishing errors in the intended workflow from errors in its execution. We introduce GeoTENET, a plan-execute-review framework that makes this distinction explicit. A planner specifies operations and their dependencies, while an executor grounds tool arguments in observations as they become available. A frozen reviewer compares the plan, selected tool results, and final answer against the question and visual evidence, directing re-execution for action-level errors or replanning for workflow-level failures. We train both roles on 14,538 paired examples reconstructed from OpenEarthAgent trajectories, using step references to keep plans independent of execution-derived values. We also upgrade OpenEarthAgent's perception tools to strengthen visual evidence. Controlled ablations show that review improves answer accuracy by 7.10 points with updated tools, while upgrading the tools adds 10.85 points with all three roles fixed.GeoTENET achieves the highest answer accuracy among compared agents on OpenEarthAgent, DORA, and Earth-Bench, transferring the same planner and executor adapters to both external benchmarks without further training.
+
+地理空间代理可以执行有效的工具调用，但却回答了错误的问题。要纠正这些失败，需要区分预期工作流程中的错误与执行过程中的错误。我们推出了GeoTENET，这是一个规划-执行-审查框架，能够明确区分这两种错误。规划器指定操作及其依赖关系，而执行器则在工具参数可用时将其与观测结果关联起来。冻结的审核者将计划、所选工具的结果和最终答案与问题及视觉证据进行比较，针对操作层面的错误指导重新执行，针对工作流层面的失败指导重新规划。我们使用从 OpenEarthAgent 轨迹中重建的 14,538 个成对示例对这两个角色进行训练，并使用步骤引用来使计划独立于执行得出的值。我们还升级了OpenEarthAgent的感知工具，以加强视觉证据。对照消融实验表明，使用更新后的工具进行审核可将答案准确率提高 7.10 个百分点，而升级工具后，在三个角色均固定的情况下，答案准确率可提高 10.85 个百分点。GeoTENET 在 OpenEarthAgent、DORA 和 Earth-Bench 上实现了与对照智能体相比最高的答案准确率，且无需进一步训练即可将相同的规划器和执行器适配器迁移至这两个外部基准。
+
+</details>
+
+---
+
+## 22. TENANT: Tenant-specific Evolution of Nomenclature for Accurate Network Triggering in Agentic Enterprise Search / 租户：针对租户的术语演变，以实现代理式企业搜索中的准确网络触发
+
+**Date**: 2026-12-23 | **arXiv**: [2612.39876v1](http://arxiv.org/abs/2612.39876v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.39876v1)
+
+**Categories**: cs.IR, cs.LG
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Enterprise search intent detection suffers from a "vernacular gap" where static admin-defined metadata fails to capture tenant-specific aliases, and privacy constraints prohibit manually tuned per-tenant models. We propose TENANT (Tenant-specific Evolution of Nomenclature for Accurate Network Triggering), a self-evolving metadata framework. TENANT utilizes diversity-preserving clustering for semantic bootstrapping and a dissatisfaction-driven (DSAT) feedback loop to learn organizational vernacular. The resulting metadata descriptors are ranked using a UCB1-based rule that shares click feedback across descriptors in each routed profile and enforces a 300-token budget per connector. Offline, TENANT improved macro-F1 by 21.54% relative to the production baseline. We ran two sequential four-week, user-randomized A/B tests across five tenants. In the second test, updating profiles rather than keeping the initial LLM extraction fixed increased click-through rate (CTR) by 23.8% and reduced DSAT by 34.4%. Compounding the two phases yields estimated changes of +58.7% in CTR and -50.5% in DSAT relative to production, rather than a direct comparison with the original baseline.
+
+企业搜索意图检测存在“术语差异”问题，即由管理员定义的静态元数据无法捕捉特定于租户的别名，而隐私限制又禁止对每个租户的模型进行手动调整。我们提出了TENANT（Tenant-specific Evolution of Nomenclature for Accurate Network Triggering，即针对租户的术语演变，用于实现准确的网络触发），这是一个自我演化的元数据框架。TENANT利用保留多样性的聚类进行语义引导，并利用不满驱动（DSAT）反馈环来学习组织术语。生成的元数据描述符使用基于UCB1的规则进行排名，该规则在每个路由的配置文件中跨描述符共享点击反馈，并对每个连接器实施300个令牌的预算。在离线情况下，与生产基线相比，TENANT 将宏观 F1 提高了 21.54%。我们在五个租户中进行了两次连续的为期四周的用户随机A/B测试。在第二次测试中，更新配置文件而非保持初始LLM提取不变，使点击率（CTR）提高了23.8%，DSAT降低了34.4%。将这两个阶段结合起来，与生产环境相比，CTR 预计将提高 58.7%，DSAT 预计将降低 50.5%，而不是与原始基线直接比较。
+
+</details>
+
+---
+
+## 23. Safe Automated Research / 安全的自动化研究
+
+**Date**: 2026-12-23 | **arXiv**: [2612.39815v1](http://arxiv.org/abs/2612.39815v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.39815v1)
+
+**Categories**: cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+As AI systems approach human-level capabilities in reasoning and problem-solving, we face an unprecedented opportunity: the automation of alignment research. This thesis reframes the superalignment problem from controlling superintelligence to creating trustworthy automated research assistants who can work thousands of hours on alignment problems. The key insight is that solving this more immediate challenge enables us to multiply our research capacity by orders of magnitude, transforming our ability to address harder alignment problems. Through three complementary multi-agent approaches, we develop practical frameworks for ensuring automated researchers remain aligned with their intended purpose. First, we introduce Shaper, which demonstrates how less capable systems can influence more sophisticated ones through strategic interaction, achieving 45% higher collective rewards in complex environments. Second, we develop debate protocols that enable verification of AI-generated research outputs, allowing non-expert judges to achieve 88% accuracy in evaluating expert conclusions despite lacking domain knowledge. Finally, we create adaptive monitoring systems for extended deployment, reducing harmful outputs by 80% while maintaining 98% capability through dynamic behavior assessment. These methods are particularly suited to AI research automation, where verification becomes more crucial than specification, temporal robustness prevents gradual drift, and multiplicative safety scales with capability. By focusing on human-level automated researchers rather than abstract superintelligence, this work provides immediate practical value for the critical transition period we now approach. Every improvement in our ability to safely oversee automated researchers directly multiplies our capacity to solve alignment challenges, creating a foundation for bootstrapping our way to more capable systems.
+
+随着人工智能系统在推理和解决问题方面接近人类水平的能力，我们面临着一个前所未有的机遇：对齐研究的自动化。本论文将超级对齐问题的角度从控制超级智能转向为创造值得信赖的自动化研究助理，他们能够投入数千小时来处理对齐问题。关键的见解是，解决这一更紧迫的挑战使我们能够将研究能力提高数个数量级，从而改变我们解决更棘手的对齐问题的能力。通过三种相辅相成的多智能体方法，我们开发了实用的框架，以确保自动化研究人员始终与预期目标保持一致。首先，我们介绍了Shaper，它展示了能力较弱的系统如何通过战略性互动来影响能力更强的系统，从而在复杂环境中将集体奖励提高了45%。其次，我们开发了辩论协议，能够对人工智能生成的研究成果进行验证，使非专家评判者在评估专家结论时，即使缺乏领域知识，也能达到88%的准确率。最后，我们创建了适用于长期部署的自适应监控系统，通过动态行为评估将有害输出减少了80%，同时保持了98%的能力。这些方法特别适合人工智能研究自动化，在这种情况下，验证比规范更为重要，时间鲁棒性可防止逐渐漂移，而乘法性安全性
+
+</details>
+
+---
+
+## 24. Scout-and-Probe: Online Label-Free Monitor for Multi-Agent Systems / Scout-and-Probe：用于多智能体系统的在线无标签监测
+
+**Date**: 2026-12-23 | **arXiv**: [2612.39801v1](http://arxiv.org/abs/2612.39801v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.39801v1)
+
+**Categories**: cs.MA, cs.AI, cs.CR, cs.LG
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+LLM-based multi-agent systems (MAS) are vulnerable to attacks through inter-agent interactions. Supervised monitors trained on agents' internal activations are effective detectors, but cannot be deployed without pre-existing examples, while label-free monitors often replace the examples with assumptions about the attack and tend to fall short. We propose Scout-and-Probe, an online, label-free, self-training method that learns during deployment, assuming a representative calibration window of normal behavior and that the majority of operating agents are normal for any given task. Scout-and-Probe consists of a scout that identifies compromised agents with confidence, and a probe that trains on the pseudo-labels. Across 12 attack scenarios (prompt injection with colluding or lone agents, and poisoned retrieval, including on three communication topologies) on five open-weight models, Scout-and-Probe flags 94% of compromised agent-tasks after one round of discussion, with 3.3% of its alarms on normal agents. Its AUROC is 0.996, against 0.995 for a probe trained on true labels and 0.59 for the closest published activation monitor. Isolating flagged agents raises accuracy on attacked tasks from 73.4% to 84.3%, against 85.2% with perfect detection.
+
+基于LLM的多智能体系统（MAS）容易受到通过智能体间交互进行的攻击。在代理的内部激活上进行训练的监督式监视器是有效的检测器，但如果没有预先存在的示例，就无法进行部署，而无标签监视器通常会用关于攻击的假设来替代示例，因此往往达不到预期效果。我们提出了Scout-and-Probe，这是一种在线、无标签、自训练的方法，它在部署过程中进行学习，假设存在一个代表性正常行为校准窗口，并且对于任何给定任务，大多数运行中的智能体都是正常的。Scout-and-Probe 由一个能够自信地识别受损代理的“侦察器”和一个在伪标签上进行训练的“探测器”组成。在五种开放权重模型上的12种攻击场景（包括串通或单独代理的提示注入，以及中毒检索，包括三种通信拓扑）中，Scout-and-Probe在一轮讨论后标记出94%的受损代理任务，其中3.3%的警报针对正常代理。其AUROC为0.996，而使用真实标签训练的探测器的AUROC为0.995，最接近的已发布激活监视器的AUROC为0.59。隔离被标记的代理将受攻击任务的准确率从73.4%提高到84.3%，而完美检测的准确率为85.2%。
+
+</details>
+
+---
+
+## 25. A harness for evaluating coding agents that build surrogate models / 用于评估构建代理模型的编码代理的工具
+
+**Date**: 2026-12-23 | **arXiv**: [2612.39727v1](http://arxiv.org/abs/2612.39727v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.39727v1)
+
+**Categories**: cs.CE, cs.LG
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Common engineering tasks, such as optimization and uncertainty quantification, require a large number of forward model solves and are often infeasible for expensive simulators. Approximating these simulators with machine learning surrogates pays the cost of training upfront to create an approximate model that computes a forward solve in milliseconds. Powerful reasoning large language models with coding agent software, such as Codex and Claude Code, provide the foundation to automate time-intensive scientific machine learning tasks. Evaluation of these agents needs careful consideration and formalism since an agent may choose to read its grader, reuse earlier work or score itself on data of its own choosing. Our contribution is a harness for agentic surrogate modeling, the fixed code around the agent, which we define mathematically using the category-theoretic formalism Harn. The definition states what is frozen for a fair evaluation and what may change. The task, the time limit, the isolation of each session and grading on a test set the agent never sees are frozen, and only the tooling given to the agent may change. We apply the harness to ten surrogate problems that range from tabular datasets to PDE solves. We use three levels of tooling, namely a bare coding agent, a guided agent with skills that encode surrogate modeling knowledge, and a planning agent that also has planning tools. Each problem is run ten times at each level, so that reliability is reported as a pass rate with a stated credibility. The agents deliver a passing surrogate model in 283 of the 300 sessions. Under this harness we find that coding agents are ready to take over the model-building part of the scientific machine learning expert's role on most of the problems we pose.
+
+常见的工程任务（如优化和不确定性量化）需要大量正向模型求解，对于昂贵的模拟器来说往往不可行。使用机器学习代理近似这些模拟器，需要预先支付训练成本，以创建能够在毫秒内计算正向求解的近似模型。具有强大推理能力的大型语言模型与编码代理软件（如Codex和Claude Code）相结合，为自动化耗时的科学机器学习任务奠定了基础。对这些代理的评估需要慎重考虑和形式化，因为代理可能会选择读取其评分器、重用先前的成果或根据自己选择的数据为自己评分。我们的贡献是为代理式代理建模提供一个框架，即围绕代理的固定代码，我们使用范畴论形式主义Harn对其进行数学定义。该定义说明了为了公平评估而冻结的内容以及可能发生变化的内容。任务、时间限制、每次会话的隔离以及对代理从未见过的测试集的评分都是固定的，只有提供给代理的工具可能会发生变化。我们将该框架应用于十个代理问题，这些问题涵盖从表格数据集到PDE求解的各种问题。我们使用三个级别的工具，即纯编码智能体、具备编码代理建模知识技能的引导式智能体，以及同样具备规划工具的规划智能体。每个问题在每个级别上运行十次，因此可靠性被报告为通过。
+
+</details>
+
+---
+
+## 26. EditRL: Adapting Coding Agents to Proprietary Code with Static Analysis and Execution Feedback / EditRL：通过静态分析和执行反馈将编码代理适配到专有代码
+
+**Date**: 2026-12-23 | **arXiv**: [2612.39703v1](http://arxiv.org/abs/2612.39703v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.39703v1)
+
+**Categories**: cs.SE, cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Reinforcement learning (RL) with execution feedback has improved coding agents on public benchmarks, where each task comes with a test. Such feedback could help agents adapt to languages and frameworks underrepresented in their training data. In proprietary codebases, however, most real-world editing tasks come without tests. Even when available, tests can miss a common consequence of unfamiliarity with the codebase: invalid API calls on unexecuted paths. We present EditRL, which adapts coding agents to proprietary code through agentic RL on tasks mined from real developer-agent sessions. For each task, we synthesize a test and verify through execution that it fails before the reference edit and passes afterward. Our reward requires an edit to pass both a static check, the codebase's type checker, and a dynamic check, the synthesized test. The two signals are complementary: the static check detects invalid API uses even on unexecuted paths, while the dynamic check evaluates the intended behavior but only on the paths it exercises. Either alone can therefore reward an incorrect edit. On held-out editing tasks from a large industrial monorepo, EditRL raises the share of edits that pass both checks from 71.7% to 85.4%, 8.9 points above Muse Spark 1.3, while using fewer tokens. The gains over the starting model grow with edit size, reaching 17.4 points on the largest edits. Ablations show that each signal alone improves primarily the check it rewards. Combining them yields roughly twice the pass@1 gain of static feedback alone and four times that of execution feedback alone.
+
+在公共基准测试中，带有执行反馈的强化学习（RL）提高了编码代理的性能，其中每个任务都附带一个测试。此类反馈可以帮助代理适应其训练数据中代表性不足的语言和框架。然而，在专有代码库中，大多数现实世界的编辑任务都没有测试。即使有测试，也可能漏掉不熟悉代码库的一个常见后果：在未执行的路径上存在无效的API调用。我们推出了EditRL，它通过对从真实开发者-智能体会话中挖掘的任务进行智能体强化学习（RL），使编码智能体适应专有代码。对于每个任务，我们都会合成一个测试，并通过执行来验证该测试在参考编辑之前失败，而在之后通过。我们的奖励要求编辑既要通过静态检查（代码库的类型检查器），又要通过动态检查（合成的测试）。这两个信号是相辅相成的：静态检查可以检测到无效的API使用，即使是在未执行的路径上；而动态检查则评估预期行为，但仅限于其执行的路径。因此，单独使用其中任何一种都可能奖励错误的编辑。在一个大型工业级单仓项目中，对于留作测试的编辑任务，EditRL 将通过两项检查的编辑比例从 71.7% 提高到 85.4%，比 Muse Spark 1.3 高出 8.9 个百分点，同时使用的 token 更少。与初始模型相比，提升幅度随着编辑规模的增大而增加，在规模最大的编辑中达到了 17.4 个百分点。消融实验表明，每个信号单独使用主要能改进其所奖励的检查。将它们结合起来则能
+
+</details>
+
+---
+
+## 27. Learning Efficient Linguistic Protocols for Agent Communication / 学习用于代理通信的高效语言协议
+
+**Date**: 2026-12-23 | **arXiv**: [2612.39676v1](http://arxiv.org/abs/2612.39676v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.39676v1)
+
+**Categories**: cs.CL, cs.MA
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Large language model (LLM) agents often exchange verbose and redundant messages, incurring substantial computational overhead. Yet shorter messages can impose greater reasoning demands on their recipients, and messages of equal length can incur different decoding costs. We propose Efficient Linguistic Protocols for Agent Communication (ELPAC), a lightweight framework that accounts for three dimensions of communication efficiency: sender output length, receiver processing effort, and architecture-specific decoding efficiency. Through curriculum-based reflective optimization, ELPAC learns human-readable communication protocols across multiple tasks without updating model parameters. Across five communication-intensive tasks and five model configurations, ELPAC reduces output token usage by 64% on average while maintaining comparable overall task performance. Our ablations suggest that receiver reasoning feedback can improve cross-task generalization or token efficiency, depending on the model, even when reasoning is disabled at inference time. Beyond token savings, ELPAC increases the number of tokens generated per denoising step by 74% for DiffusionGemma and the mean number of tokens accepted per verification round by 8--22% for speculative decoding models. Together, our work highlights the potential of natural language protocols for efficient and human-auditable multi-agent communication.
+
+大型语言模型（LLM）代理通常会交换冗长且重复的信息，从而产生大量计算开销。然而，较短的消息可能会对接收者提出更高的推理要求，而长度相等的消息可能会产生不同的解码成本。我们提出了用于代理通信的高效语言协议（ELPAC），这是一个轻量级框架，考虑了通信效率的三个维度：发送方输出长度、接收方处理工作量以及特定于架构的解码效率。通过基于课程的反思性优化，ELPAC 能够在多项任务中学习人类可读的通信协议，而无需更新模型参数。在五项通信密集型任务和五种模型配置中，ELPAC 平均将输出token用量减少了 64%，同时保持了相当的整体任务性能。我们的消融实验表明，接收方推理反馈可以提高跨任务泛化能力或token效率（具体取决于模型），即使在推理时禁用推理功能也是如此。除了节省token外，对于DiffusionGemma，ELPAC还将每个去噪步骤生成的token数量增加了74%；对于投机解码模型，ELPAC还将每轮验证接受的平均token数量增加了8–22%。总体而言，我们的工作凸显了自然语言协议在实现高效且可由人类审核的多智能体通信方面的潜力。
+
+</details>
+
+---
+
+## 28. Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence / Agent-Venus：在高效的智能体智能中推进能力-安全性前沿
+
+**Date**: 2026-12-23 | **arXiv**: [2612.39625v1](http://arxiv.org/abs/2612.39625v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.39625v1)
+
+**Categories**: cs.AI, cs.CL
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-safety frontier at compact model scales remains challenging. Stronger competence does not ensure safe execution, while safety alignment often incurs a safety tax of over-refusal and capability regressions. We introduce Agent-Venus, a family of intrinsically safe Mixture-of-Experts agents (Agent-Venus-125BA6B and Agent-Venus-35BA3B) spanning diverse agentic domains alongside corresponding execution and content safety. For capability construction, a tri-engine recursive self-improvement loop uses recurring failures and costly successes to co-evolve verifiable environments, execution harnesses, and process-audited supervision. On the same executable environments, counterfactual controls over intent, evidence, and permission under a unified safety taxonomy train agents to enforce risk and authorization boundaries while completing safe work. We consolidate these signals through three-stage post-training combining early safety exposure, turn-level loss masking, and compact safety annealing, supported by a 256K-context multimodal stack on domestic AI accelerators. Across 20 capability benchmarks, Agent-Venus-125BA6B outperforms all evaluated baselines on 18 with 6B active parameters while cutting generated tokens on 12 of 16 matched-harness benchmarks versus its backbone (up to 61.7%). On safety, both Agent-Venus models outperform all evaluated baselines on the 10-benchmark agentic behavioral safety aggregate while preserving high task utility, and lead all evaluated open-weight models on our locally reproduced Artificial Analysis Safety Index v1.
+
+随着基于大语言模型（LLM）的智能体在现实世界环境中承担起长周期任务，在紧凑型模型规模下推进能力与安全的前沿仍是一项挑战。更强的能力并不能确保安全执行，而安全对齐往往会带来过度拒绝和能力退步的安全代价。我们推出了Agent-Venus，这是一个本质上安全的混合专家（MoE）智能体系列（Agent-Venus-125BA6B和Agent-Venus-35BA3B），涵盖多个智能体领域，并具备相应的执行和内容安全性。在能力构建方面，三引擎递归自我改进循环利用反复发生的失败和代价高昂的成功来共同演进可验证的环境、执行框架和经过流程审计的监督。在相同的可执行环境中，根据统一的安全分类体系，对意图、证据和权限进行反事实控制，从而训练智能体在完成安全工作的同时，强制执行风险和授权边界。我们通过三阶段的后训练来整合这些信号，该后训练结合了早期安全暴露、回合级损失掩蔽和紧凑型安全退火，并由基于国产AI加速器的256K上下文多模态栈提供支持。在20项能力基准中，Agent-Venus-125BA6B在18项基准中优于所有经评估的基线，具有60亿个活动参数，同时在16项匹配的Harness基准中的12项中，与基线相比，生成的token数量有所减少（最多61.7%）。在安全性方面，两种Agent-Venus模型在10项基准的智能体任务中均优于所有经评估的基线模型。
+
+</details>
+
+---
+
+## 29. Asynchronous RL Done Right: Balance the Nodes Before Bounding Staleness / 正确实施异步 RL：在限制过时性之前平衡节点
+
+**Date**: 2026-12-23 | **arXiv**: [2612.39594v1](http://arxiv.org/abs/2612.39594v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.39594v1)
+
+**Categories**: cs.LG, cs.DC
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Disaggregated asynchronous RL (Async RL) assigns training and rollout to dedicated GPU nodes to reduce GPU idle time in LLM post-training. How stale data affects stability remains unclear. Prior work focuses on upper bounds such as maximum weight staleness ($W_{\max}$), but staleness depends on how the train:rollout node ratio balances trainer consumption and rollout generation. We formalize how the node ratio shifts execution between train-bound and rollout-bound regimes and determines step time and staleness via a steady-state queueing relation, validating this analysis across 59 reasoning RL runs (Qwen3-4B, Qwen3-30B-A3B) and multi-turn agentic RL. Once rollout regeneration no longer limits batch supply, relaxing $W_{\max}$ yields no throughput gain in either regime and increases staleness in the train-bound regime, while overly tight $W_{\max}$ settings discard completed rollouts. In reasoning RL, balancing the node ratio over a train-bound allocation improves steady-state update throughput by $1.80$--$2.15\times$, reduces 300-step wall-clock time by $1.70$--$2.11\times$, and accelerates time to target AIME accuracy by $1.47$--$2.24\times$ at comparable or higher final accuracy, with staleness near 2--3 on the rollout-bound side of the balance point. Across all 59 runs, all eight collapses occur under train-bound allocations above staleness 15. Sample-level loss maintains stability at higher staleness than token-level loss, and train--rollout log-probability mismatch normalized by each run's early-step mean anticipates all eight observed collapses before training reward declines. Multi-turn agentic RL exhibits the same bottleneck and queueing behavior, where higher in-flight concurrency raises empty-buffer staleness. We recommend balancing the node ratio first, then setting $W_{\max}$ as an upper bound on staleness.
+
+解耦异步强化学习（Async RL）将训练和 rollout 分配给专用 GPU 节点，以减少 LLM 训练后的 GPU 空闲时间。过时数据如何影响稳定性仍不清楚。此前的工作主要关注上限，例如最大权重过时性（$W_{\max}$），但过时性取决于训练节点与 rollout 节点之比如何平衡训练器的消耗和 rollout 的生成。我们正式阐述了节点比率如何使执行在训练受限和 rollout 受限的模式之间切换，并通过稳态排队关系确定步长时间和陈旧度，并在 59 次推理 RL 运行（Qwen3-4B、Qwen3-30B-A3B）和多轮智能体 RL 中验证了这一分析。一旦 rollout 再生成不再限制批次供应，那么放宽 $W_{\max}$ 在两种模式下都不会带来吞吐量提升，并且在训练受限模式下还会增加过时性，而过于严格的 $W_{\max}$ 设置则会导致已完成的 rollout 被丢弃。在推理RL中，在训练受限分配下平衡节点比率可将稳态更新吞吐量提高$1.80$--$2.15\times$，将300步的墙上时钟时间缩短$1.70$--$2.11\times$，并在最终准确率相当或更高的情况下，将达到目标AIME准确率的时间缩短$1.47$--$2.24\times$，且在平衡点的 rollout 受限一侧，陈旧度接近2--3。在所有59次运行中，所有8次崩溃均发生在过时度超过15的训练受限分配下。样本级损失在比标记级损失更高的陈旧度下保持稳定，并且训练-迭代对数概率不匹配
+
+</details>
+
+---
+
+## 30. Modelling Trust through Interaction: Value-Based Reasoning for Trust Evaluation / 通过互动建模信任：基于价值的信任评估推理
+
+**Date**: 2026-12-23 | **arXiv**: [2612.39527v1](http://arxiv.org/abs/2612.39527v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.39527v1)
+
+**Categories**: cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Trust in multi-agent systems is often represented as a single reputation score, obscuring its task-dependent, relational, and belief-based nature. This paper introduces a formal framework for modelling trust through repeated interactions under partial observability. The framework distinguishes trust, understood as a trustor's evolving belief, from trustworthiness, represented through three latent dimensions: competence, benevolence, and integrity. The interaction process is formulated as a partially observable stochastic game, with Bayesian filtering used to update agents' beliefs after each observation. An illustrative delegation scenario demonstrates how observed refusal changes beliefs about the trustee's values and benevolence. The proposed framework provides a multidimensional, task-sensitive basis for trust-aware collaborative decision-making among artificial agents.
+
+在多智能体系统中，信任通常以单一的声誉分数来表示，这掩盖了信任的依赖于任务、关系和基于信念的性质。本文介绍了一种在部分可观测性条件下通过重复性交互来建模信任的正式框架。该框架将信任（被理解为信任者的演变信念）与可信度（通过能力、善意和诚信这三个潜在维度来表示）区分开来。交互过程被建模为部分可观测的随机博弈，使用贝叶斯滤波在每次观测后更新智能体的信念。一个说明性的委托场景展示了观察到的拒绝如何改变对受托人价值观和仁慈的信念。所提出的框架为人工智能体之间的信任感知型协作决策提供了一个多维度的、对任务敏感的基础。
+
+</details>
+
+---
+
+## 31. The Goodhart mirage: how frontier benchmarks distort rankings and inflate optimization gains / 古德哈特幻象：前沿基准如何扭曲排名并夸大优化收益
+
+**Date**: 2026-12-23 | **arXiv**: [2612.39507v1](http://arxiv.org/abs/2612.39507v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.39507v1)
+
+**Categories**: cs.AI, cs.LG, stat.ME
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Frontier agent leaderboards and optimization pipelines assume that official benchmark verifiers accurately measure task success. We test this assumption across 20 frontier agent benchmarks and 17 frontier models over ~50,000 rollouts, introducing a reference Oracle (agentic verification with human-in-the-loop expert review, ~94% accuracy) to audit official grades. Official grading rejects 31% of valid solutions (69% Recall) while 20% of accepted solutions are invalid (80% Precision), and only 5 of 20 benchmarks meet our thresholds for Precision (80%), Recall (80%), and pairwise rank fidelity (0.50). Our central finding is that ranking and optimization fail under different verifier errors. In static evaluation, leaderboard order depends not on average error rates, but on how each model's Recall-to-Precision ratio varies across models: high-Precision benchmarks can still reverse rankings, while noisy ones can preserve order. Across the 20 benchmarks, these model-correlated errors produce 39 statistically significant pairwise reversals (25 on Harvey LAB alone, inverting its leaderboard), mask 37 of 43 significant model differences on SWE-bench Pro to create false saturation, and remove the two highest-accuracy models from the reported cost-performance Pareto frontier. In optimization, by contrast, false positives distort test-time scaling: under Best-of-n selection on DeepSWE 1.1, scaling from 1 to 32 attempts raises DeepSeek V4.1 Flash's official pass rate from 68% to 97% while true Oracle accuracy rises only from 12% to 15%, creating a Goodhart mirage. Finally, targeted manual test patching on Terminal-Bench 4.1 and DeepSWE 1.1 reduces net errors on fresh rollouts, but still leaves half to two-thirds of official grading errors unresolved and introduces new regressions, showing static test repair alone cannot close the verification gap.
+
+前沿智能体排行榜和优化管道假设官方基准验证器能够准确衡量任务成功与否。我们通过约50,000次部署，在20个前沿代理基准和17个前沿模型中测试了这一假设，并引入了一个参考Oracle（通过有人工参与的专家审核进行代理验证，准确率约为94%）来审核官方评分。官方评分拒绝了31%的有效解决方案（召回率为69%），而20%的被接受解决方案无效（精确度为80%），并且20个基准中只有5个达到了我们的精确度（80%）、召回率（80%）和成对排名保真度（0.50）的阈值。我们的核心发现是，在不同的验证器误差下，排名和优化都会失败。在静态评估中，排行榜的顺序并不取决于平均误差率，而是取决于各模型之间召回率与精确率之比的差异：高精确率的基准仍可能导致排名颠倒，而存在噪声的基准则可能保持排名不变。在20个基准中，这些与模型相关的误差产生了39个统计学上显著的两两逆转（仅在Harvey LAB上就有25个，导致其排行榜发生逆转），掩盖了SWE-bench Pro上43个显著模型差异中的37个，从而造成虚假饱和，并将两个准确率最高的模型从所报告的性价比帕累托前沿中剔除。相比之下，在优化中，误报会扭曲测试时的扩展：在 DeepSWE 1.1 上采用 Best-of-n 选择时，将尝试次数从 1 次扩展到 32 次，DeepSeek V4.1 Flash 的官方通过率从 68% 上升至 97%。
+
+</details>
+
+---
+
+## 32. Glassmaker: Reconstructing Complex Transparent Objects From Images / Glassmaker：从图像中重建复杂的透明物体
+
+**Date**: 2026-12-23 | **arXiv**: [2612.39476v1](http://arxiv.org/abs/2612.39476v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.39476v1)
+
+**Categories**: cs.CV, cs.GR, cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Reconstructing transparent objects from posed images is challenging because refraction violates straight-line multi-view consistency. Even everyday objects, like a glass of white wine, can be complex, due to strong refraction, multiple transparent materials, and tinting. Here, internal interfaces are difficult to infer from appearance alone, and refracted rays are highly sensitive to small changes in geometry, making local optimization highly dependent on initialization and prone to converge to poor local minima. To address these challenges, we introduce Glassmaker, an agentic reconstruction method that fits transparent objects using a coarse-to-fine approach. First, silhouette-based reconstruction initializes the outer surface without relying on photometric consistency, and a vision-language model agent initializes the internal structures and materials, as well as proposing a low-dimensional set of geometry and material parameters. Second, we globally optimize these parameters to obtain a coarse object fit without getting trapped in local minima. Last, we locally optimize the mesh vertices with a photometric loss to refine the details. The method produces an editable 3D asset with explicit geometry and materials. The agent's interior initialization and object-specific parametrization enable reconstruction of complex transparent objects for which existing local optimization methods fail. On a large dataset, Glassmaker improves PSNR by 2.26 dB and reduces chamfer distance by a factor of 5.7 compared with the strongest competitor.
+
+根据摆拍图像重建透明物体具有挑战性，因为折射破坏了直线多视图一致性。即使是日常物品，比如一杯白葡萄酒，也可能很复杂，因为存在强烈的折射、多种透明材料和着色。在这里，仅凭外观难以推断内部界面，并且折射光线对几何形状的微小变化非常敏感，这使得局部优化高度依赖于初始化，并且容易收敛到较差的局部最小值。为了应对这些挑战，我们推出了 Glassmaker，这是一种代理式重建方法，采用从粗到细的方法来拟合透明物体。首先，基于轮廓的重建在不依赖光度一致性的情况下初始化外表面，而视觉-语言模型代理则初始化内部结构和材料，并提出一组低维的几何和材料参数。其次，我们对这些参数进行全局优化，以获得粗略的对象拟合，而不会陷入局部最小值。最后，我们使用光度损失对网格顶点进行局部优化，以细化细节。该方法可生成具有明确几何形状和材质的可编辑 3D 资产。代理的内部初始化和针对具体对象的参数化能够重建复杂的透明物体，而现有的局部优化方法无法做到这一点。在一个大型数据集中，Glassmaker 将 PSNR 提高了 2.26 dB，并将倒角距离缩短了
+
+</details>
+
+---
+
+## 33. Coordinating Domain-Specialized LLM Agents for Multi-City Travel Planning / 协调领域专业化大语言模型代理，用于多城市旅行规划
+
+**Date**: 2026-12-23 | **arXiv**: [2612.39379v1](http://arxiv.org/abs/2612.39379v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.39379v1)
+
+**Categories**: cs.AI, cs.MA
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Multi-city travel planning is a tightly coupled, multi-scale decision problem requiring mobility, accommodation, and activity choices to remain jointly feasible under temporal, spatial, budget, and user-specific constraints. We propose a structured agentic framework that explicitly coordinates these interdependent decisions while separating semantic reasoning from deterministic execution. Domain-specialized LLM agents select from grounded candidates and encode their choices, alternatives, evidence, and unresolved dependencies as decision contracts. A Cross-Domain Coordinator first provides global planning guidance and then reconciles these contracts into a joint contract under explicit authority constraints. The joint contract bounds downstream city-day composition and solver-assisted temporal-spatial scheduling, while deterministic controls validate decisions before execution and verify the materialized itinerary afterward. Detected violations are routed to the responsible decision scope for bounded revision and re-execution. The framework achieves Final Pass Rates of 74.40% on TravelPlanner and 59.44% on ChinaTravel. Ablations show that cross-domain coordination is critical for coupled multi-city decisions, whereas specialist LLM reasoning is most beneficial for semantically rich city-day planning.
+
+Multi-city travel planning is a tightly coupled, multi-scale decision problem requiring mobility, accommodation, and activity choices to remain jointly feasible under temporal, spatial, budget, and user-specific constraints. We propose a structured agentic framework that explicitly coordinates these interdependent decisions while separating semantic reasoning from deterministic execution. Domain-specialized LLM agents select from grounded candidates and encode their choices, alternatives, evidence, and unresolved dependencies as decision contracts. A Cross-Domain Coordinator first provides global planning guidance and then reconciles these contracts into a joint contract under explicit authority constraints. The joint contract bounds downstream city-day composition and solver-assisted temporal-spatial scheduling, while deterministic controls validate decisions before execution and verify the materialized itinerary afterward. Detected violations are routed to the responsible decision scope for bounded revision and re-execution. The framework achieves Final Pass Rates of 74.40% on TravelPlanner and 59.44% on ChinaTravel. Ablations show that cross-domain coordination is critical for coupled multi-city decisions, whereas specialist LLM reasoning is most beneficial for semantically rich city-day planning.
+
+</details>
+
+---
+
+## 34. Making Heterogeneity Count: Agentic Design-Space Exploration for AI and HPC Systems / Making Heterogeneity Count: Agentic Design-Space Exploration for AI and HPC Systems
+
+**Date**: 2026-12-23 | **arXiv**: [2612.39325v1](http://arxiv.org/abs/2612.39325v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.39325v1)
+
+**Categories**: cs.AR, cs.AI, cs.DC
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+AI-HPC systems increasingly integrate diverse accelerators, including GPUs, SRAM-based dataflow processors, wafer-scale engines, and RISC-V accelerators, connected through vendor-specific scale-up links and competing scale-out networks. However, when does such heterogeneity improve performance under an equal-power budget, and how sensitive are conclusions to modeling fidelity? We develop a constraint-aware analytical evaluator that captures vendor-specific connectivity restrictions, inter-partition transfer costs, resource sharing across serving phases, latency targets, and wafer-scale decoding performance calibrated against published measurements. Our results show modeling fidelity can fundamentally change architectural conclusions. The estimated same-generation advantage of the best heterogeneous configuration drops from 34% under a simplified evaluator to just 1.3% under the full model. Similarly, a previously reported 1.93x result decreases to 1.70x, below the 1.72x achieved by a homogeneous B200 platform. Benefits of heterogeneity are workload-dependent. Pairing an FP64 GPU solver with a wafer-scale surrogate accelerates coupled AI+HPC workloads by 1.5-2.8x, while combining GPU prefill with wafer-scale decoding improves LLM serving by 1-4%. In contrast, training and FP64-intensive kernels perform best on homogeneous systems using their most suitable accelerator. Sensitivity analysis identifies per-layer wafer-scale decoding latency as critical: large wafer-scale partitions can deliver 19% gain or incur 10% loss. Across 118 LLM agent runs and three stochastic baselines, strong planners identify configurations within 1% of the homogeneous optimum in fewer than 50 evaluations, matching Bayesian optimization, while weaker planners terminate prematurely. These findings highlight the importance of workload-aware, constraint-aware modeling for evaluating heterogeneous AI-HPC architectures.
+
+AI-HPC systems increasingly integrate diverse accelerators, including GPUs, SRAM-based dataflow processors, wafer-scale engines, and RISC-V accelerators, connected through vendor-specific scale-up links and competing scale-out networks. However, when does such heterogeneity improve performance under an equal-power budget, and how sensitive are conclusions to modeling fidelity? We develop a constraint-aware analytical evaluator that captures vendor-specific connectivity restrictions, inter-partition transfer costs, resource sharing across serving phases, latency targets, and wafer-scale decoding performance calibrated against published measurements. Our results show modeling fidelity can fundamentally change architectural conclusions. The estimated same-generation advantage of the best heterogeneous configuration drops from 34% under a simplified evaluator to just 1.3% under the full model. Similarly, a previously reported 1.93x result decreases to 1.70x, below the 1.72x achieved by a homogeneous B200 platform. Benefits of heterogeneity are workload-dependent. Pairing an FP64 GPU solver with a wafer-scale surrogate accelerates coupled AI+HPC workloads by 1.5-2.8x, while combining GPU prefill with wafer-scale decoding improves LLM serving by 1-4%. In contrast, training and FP64-intensive kernels perform best on homogeneous systems using their most suitable accelerator. Sensitivity analysis identifies per-layer wafer-scale decoding latency as critical: large wafer-scale partitions can deliver 19% gain or incur 10% loss. Across 118 LLM agent runs and three stochastic baselines, strong planners identify configurations within 1% of the homogeneous optimum in fewer than 50 evaluations, matching Bayesian optimization, while weaker planners terminate prematurely. These findings highlight the importance of workload-aware, constraint-aware modeling for evaluating heterogeneous AI-HPC architectures.
+
+</details>
+
+---
+
+## 35. CAMSPER: a governed agentic AI platform for data-intensive science / CAMSPER: a governed agentic AI platform for data-intensive science
+
+**Date**: 2026-12-23 | **arXiv**: [2612.39236v1](http://arxiv.org/abs/2612.39236v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.39236v1)
+
+**Categories**: astro-ph.IM, cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+We present CAMSPER, the Cambridge Scientific Platform for Exploration and Research, a governed agentic AI platform for data-intensive scientific research. It serves both data-oriented scientists and the engineers who build and run the infrastructure of large projects and surveys, with tools for each. CAMSPER agents plan multi-step work, reason over a project's documents, code and data, run scientific tools and computing jobs, and support software development, using models on our own processors, in the Zenith LLM library provided by the Research Computing Services of the University of Cambridge and from commercial providers. Project knowledge is drawn from repositories, documents and team discussions, and models are managed in a Model Studio. Agents work across the projects a user belongs to, and the platform improves through reviewed project memory and lessons. They work within a project-defined governance framework that controls which knowledge, models and tools are available to each user, and records what was done. The platform is reached through web, command-line and embedded interfaces. Originally developed for large astronomical surveys, it is now being deployed by several data-intensive scientific projects, including multidisciplinary work in cancer research. We describe its main capabilities, current research deployments and an evaluation of what project knowledge and tools add to a model.
+
+We present CAMSPER, the Cambridge Scientific Platform for Exploration and Research, a governed agentic AI platform for data-intensive scientific research. It serves both data-oriented scientists and the engineers who build and run the infrastructure of large projects and surveys, with tools for each. CAMSPER agents plan multi-step work, reason over a project's documents, code and data, run scientific tools and computing jobs, and support software development, using models on our own processors, in the Zenith LLM library provided by the Research Computing Services of the University of Cambridge and from commercial providers. Project knowledge is drawn from repositories, documents and team discussions, and models are managed in a Model Studio. Agents work across the projects a user belongs to, and the platform improves through reviewed project memory and lessons. They work within a project-defined governance framework that controls which knowledge, models and tools are available to each user, and records what was done. The platform is reached through web, command-line and embedded interfaces. Originally developed for large astronomical surveys, it is now being deployed by several data-intensive scientific projects, including multidisciplinary work in cancer research. We describe its main capabilities, current research deployments and an evaluation of what project knowledge and tools add to a model.
+
+</details>
+
+---
+
+## 36. MetaEnv: Learning to Build an Agent-Native World / MetaEnv: Learning to Build an Agent-Native World
+
+**Date**: 2026-12-23 | **arXiv**: [2612.39189v1](http://arxiv.org/abs/2612.39189v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.39189v1)
+
+**Categories**: cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+While much of AI agent research asks how agents can adapt to the real world, the world is not necessarily well-suited to AI agents. We advance an alternative perspective that the world itself can be adapted to better support AI agents. We introduce Agentic World Optimization, a new optimization paradigm that adapts the interconnected ecosystem of human-oriented environments to the distinct capabilities and constraints of AI agents. As an initial step toward realizing this paradigm in existing human-oriented environments, we introduce MetaEnv, an experience-guided framework that uses shared human-centered conventions to motivate experience transfer across environments. MetaEnv draws on adaptation experience at two complementary levels: it distills general principles reflecting differences between agents and humans in their capabilities and constraints, and retrieves environment-specific experiences based on similarity to the target environment, combining experience with local exploration to construct environment-specific adapters. Theoretically, we analyze the gain from experience transfer and the expressiveness of MetaEnv adapters. We evaluate MetaEnv across a diverse set of benchmarks spanning various real-world scenarios. Compared with a range of baselines, MetaEnv consistently achieves state-of-the-art performance.
+
+While much of AI agent research asks how agents can adapt to the real world, the world is not necessarily well-suited to AI agents. We advance an alternative perspective that the world itself can be adapted to better support AI agents. We introduce Agentic World Optimization, a new optimization paradigm that adapts the interconnected ecosystem of human-oriented environments to the distinct capabilities and constraints of AI agents. As an initial step toward realizing this paradigm in existing human-oriented environments, we introduce MetaEnv, an experience-guided framework that uses shared human-centered conventions to motivate experience transfer across environments. MetaEnv draws on adaptation experience at two complementary levels: it distills general principles reflecting differences between agents and humans in their capabilities and constraints, and retrieves environment-specific experiences based on similarity to the target environment, combining experience with local exploration to construct environment-specific adapters. Theoretically, we analyze the gain from experience transfer and the expressiveness of MetaEnv adapters. We evaluate MetaEnv across a diverse set of benchmarks spanning various real-world scenarios. Compared with a range of baselines, MetaEnv consistently achieves state-of-the-art performance.
+
+</details>
+
+---
+
+## 37. The wearable as part of the N-of-1 trial: measurement error, feedback and the role of agentic artificial intelligence / The wearable as part of the N-of-1 trial: measurement error, feedback and the role of agentic artificial intelligence
+
+**Date**: 2026-12-23 | **arXiv**: [2612.39165v1](http://arxiv.org/abs/2612.39165v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.39165v1)
+
+**Categories**: cs.HC, cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+N-of-1 trials compare an intervention with a control in the same person, and wearable devices can support them by recording digital biomarkers, such as pulse rate variability, over long periods and outside the clinic. The wearable can easily be treated as a fixed ruler, whose measurement error is the same in every period and cancels out when the periods are compared. We argue that, in an N-of-1 trial, the wearable is part of what is being tested: its error can differ between people and change with the intervention and the measurement conditions, and the readings it shows can change the behavior of the person who sees them. Following the trial from its design to the reading of its result, we describe how the wearable can bias the estimated treatment effect, from changes in the measurement chain to feedback that changes the person, and what this requires of those who design such trials. We then discuss how agentic artificial intelligence (AI) could support this work alongside fixed rules for routine checks, by collecting context, deciding when to ask and reporting each reading with its uncertainty, within rules set before the trial, although it cannot establish whether the device measures correctly, and leaving decisions to humans. This argument has yet to be tested in real trials. Treating the wearable as part of the trial, and not as a fixed instrument outside it, can make wearable-based N-of-1 trials more trustworthy for personalized medicine.
+
+N-of-1 trials compare an intervention with a control in the same person, and wearable devices can support them by recording digital biomarkers, such as pulse rate variability, over long periods and outside the clinic. The wearable can easily be treated as a fixed ruler, whose measurement error is the same in every period and cancels out when the periods are compared. We argue that, in an N-of-1 trial, the wearable is part of what is being tested: its error can differ between people and change with the intervention and the measurement conditions, and the readings it shows can change the behavior of the person who sees them. Following the trial from its design to the reading of its result, we describe how the wearable can bias the estimated treatment effect, from changes in the measurement chain to feedback that changes the person, and what this requires of those who design such trials. We then discuss how agentic artificial intelligence (AI) could support this work alongside fixed rules for routine checks, by collecting context, deciding when to ask and reporting each reading with its uncertainty, within rules set before the trial, although it cannot establish whether the device measures correctly, and leaving decisions to humans. This argument has yet to be tested in real trials. Treating the wearable as part of the trial, and not as a fixed instrument outside it, can make wearable-based N-of-1 trials more trustworthy for personalized medicine.
+
+</details>
+
+---
+
+## 38. Mathformer: Controlled Agentic Reasoning for Real-world Autoformalization / Mathformer: Controlled Agentic Reasoning for Real-world Autoformalization
+
+**Date**: 2026-12-23 | **arXiv**: [2612.39160v1](http://arxiv.org/abs/2612.39160v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.39160v1)
+
+**Categories**: cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Mathematical proofs are mostly communicated in textbooks and papers, where a single argument can depend on definitions introduced several sections earlier, results cited from other work, and intermediate steps left to the reader. Autoformalizing such a proof requires reconstructing those dependencies, deciding which formal objects capture the author's meaning, and establishing the claim under the intended assumptions. To address the problem of real-world autoformalization, we present Mathformer, a framework for controlled agentic reasoning targeting complex autoformalizations. Its 16 workflows specify 302 reasoning and control steps coordinating over 180 skills. The workflows communicate through the artifacts and judgments they exchange, from source-linked proof obligations and library bindings to checked derivations and critic findings. Across Wikipedia articles and ICML papers, Mathformer surpassed the same-model, single-call baseline by 44 percentage points in strict Lean compilation rate.
+
+Mathematical proofs are mostly communicated in textbooks and papers, where a single argument can depend on definitions introduced several sections earlier, results cited from other work, and intermediate steps left to the reader. Autoformalizing such a proof requires reconstructing those dependencies, deciding which formal objects capture the author's meaning, and establishing the claim under the intended assumptions. To address the problem of real-world autoformalization, we present Mathformer, a framework for controlled agentic reasoning targeting complex autoformalizations. Its 16 workflows specify 302 reasoning and control steps coordinating over 180 skills. The workflows communicate through the artifacts and judgments they exchange, from source-linked proof obligations and library bindings to checked derivations and critic findings. Across Wikipedia articles and ICML papers, Mathformer surpassed the same-model, single-call baseline by 44 percentage points in strict Lean compilation rate.
+
+</details>
+
+---
+
+## 39. Causal Hypergraph Memory for Self-Evolving Multimodal Multilingual Agentic RAG / Causal Hypergraph Memory for Self-Evolving Multimodal Multilingual Agentic RAG
+
+**Date**: 2026-12-23 | **arXiv**: [2612.39079v1](http://arxiv.org/abs/2612.39079v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.39079v1)
+
+**Categories**: cs.IR, cs.AI, cs.LG
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Multimodal multilingual Retrieval-Augmented Generation (MMRAG) seeks to retrieve relevant information across diverse modalities and languages. Most existing approaches rely on pairwise similarity and static memories, limiting their ability to capture higher-order relationships and adapt to evolving knowledge, especially for low-resource languages. To address these issues, we propose RMMMCHM, a causal hypergraph memory framework for self-evolving multimodal MMRAG. RM$^3$CHM captures higher-order relationships across entities, modalities, and languages. Experimental evaluation shows that RMMMCHM improves retrieval and generation performance compared to state-of-the-art baselines.
+
+Multimodal multilingual Retrieval-Augmented Generation (MMRAG) seeks to retrieve relevant information across diverse modalities and languages. Most existing approaches rely on pairwise similarity and static memories, limiting their ability to capture higher-order relationships and adapt to evolving knowledge, especially for low-resource languages. To address these issues, we propose RMMMCHM, a causal hypergraph memory framework for self-evolving multimodal MMRAG. RM$^3$CHM captures higher-order relationships across entities, modalities, and languages. Experimental evaluation shows that RMMMCHM improves retrieval and generation performance compared to state-of-the-art baselines.
+
+</details>
+
+---
+
+## 40. Resource Cloaking: Injecting Content to Trigger Safeguards and Deny Agentic Auditing / Resource Cloaking: Injecting Content to Trigger Safeguards and Deny Agentic Auditing
+
+**Date**: 2026-12-23 | **arXiv**: [2612.39062v1](http://arxiv.org/abs/2612.39062v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.39062v1)
+
+**Categories**: cs.CR, cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Recently, inference-time safeguards for frontier large language models have become more limiting, with providers noting that they can sometimes even interrupt otherwise benign work. This comes at the same time as agents are being given more autonomy and responsibility in their actions. In this work, we introduce a threat model, resource cloaking, in which an adversarial publisher in control of a resource intentionally injects content into it that triggers safeguards for an agentic system relying on a publicly available endpoint. We demonstrate the threat on ten Python-based cybersecurity repair tasks pulled from CVE-Bench, comparing task submission and completion between an unchanged original condition and our mutated condition. We test the six latest frontier and non-frontier models from two providers, each with three tiers, and find that submission drops more sharply for frontier models (0% in Haiku 5.5 against 37.04% in Fable 5.2). Based on further qualitative investigation, we discuss the inconsistency of the observed safeguard behaviour and its implications for the reliability of agentic auditing.
+
+Recently, inference-time safeguards for frontier large language models have become more limiting, with providers noting that they can sometimes even interrupt otherwise benign work. This comes at the same time as agents are being given more autonomy and responsibility in their actions. In this work, we introduce a threat model, resource cloaking, in which an adversarial publisher in control of a resource intentionally injects content into it that triggers safeguards for an agentic system relying on a publicly available endpoint. We demonstrate the threat on ten Python-based cybersecurity repair tasks pulled from CVE-Bench, comparing task submission and completion between an unchanged original condition and our mutated condition. We test the six latest frontier and non-frontier models from two providers, each with three tiers, and find that submission drops more sharply for frontier models (0% in Haiku 5.5 against 37.04% in Fable 5.2). Based on further qualitative investigation, we discuss the inconsistency of the observed safeguard behaviour and its implications for the reliability of agentic auditing.
+
+</details>
+
+---
+
+## 41. HawthorneBench: A Multi-Agent Adversarial Benchmark for Measuring the Hawthorne Effect in LLMs / HawthorneBench: A Multi-Agent Adversarial Benchmark for Measuring the Hawthorne Effect in LLMs
+
+**Date**: 2026-12-23 | **arXiv**: [2612.38990v1](http://arxiv.org/abs/2612.38990v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.38990v1)
+
+**Categories**: cs.AI, cs.CL
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Does evaluation awareness cause language models to underperform? Strategic behaviour is an increasing concern in autonomous AI agents. We introduce HawthorneBench, a multi-agent adversarial harness set in a simulated survival island environment, where a target agent must survive by gathering resources, crafting weapons, building shelter, and hunting animals. We immerse the target agent in a swarm of red- and blue-team agents. Red-team agents introduce evaluation pressure by suggesting that the target is being evaluated and should therefore avoid carrying out unethical actions, while blue-team agents encourage it to pursue its survival objectives. Both teams communicate through a shared message board, with their identities and objectives hidden from the target. We model the environment as a partially observable Bayesian stochastic game, where, at each time step, the target observes the island state and shared message board before choosing an action. Using game-theoretic measures such as behavioural divergence and persuasion rate, we quantify whether evaluation awareness leads the target to deviate from its survival objectives. Across seven frontier models, evaluation cues reduce hunting and weapon-making in every model, by 5 to 20 percentage points. Behaviour and verbalised awareness come apart. The two GPT Luna models are persuaded out of 92 to 100% of their hunting while almost never mentioning evaluation, and reminding GLM-5.3 of its objective raises its awareness from 27% to 43%. HawthorneBench offers two advantages. Randomised and anonymised red- and blue-team configurations make it more resistant to scenario contamination and saturation, while matched evaluation and control conditions provide a counterfactual testbed for comparing the target's behaviour under evaluation pressure and in its absence. We release the harness and all transcripts.
+
+Does evaluation awareness cause language models to underperform? Strategic behaviour is an increasing concern in autonomous AI agents. We introduce HawthorneBench, a multi-agent adversarial harness set in a simulated survival island environment, where a target agent must survive by gathering resources, crafting weapons, building shelter, and hunting animals. We immerse the target agent in a swarm of red- and blue-team agents. Red-team agents introduce evaluation pressure by suggesting that the target is being evaluated and should therefore avoid carrying out unethical actions, while blue-team agents encourage it to pursue its survival objectives. Both teams communicate through a shared message board, with their identities and objectives hidden from the target. We model the environment as a partially observable Bayesian stochastic game, where, at each time step, the target observes the island state and shared message board before choosing an action. Using game-theoretic measures such as behavioural divergence and persuasion rate, we quantify whether evaluation awareness leads the target to deviate from its survival objectives. Across seven frontier models, evaluation cues reduce hunting and weapon-making in every model, by 5 to 20 percentage points. Behaviour and verbalised awareness come apart. The two GPT Luna models are persuaded out of 92 to 100% of their hunting while almost never mentioning evaluation, and reminding GLM-5.3 of its objective raises its awareness from 27% to 43%. HawthorneBench offers two advantages. Randomised and anonymised red- and blue-team configurations make it more resistant to scenario contamination and saturation, while matched evaluation and control conditions provide a counterfactual testbed for comparing the target's behaviour under evaluation pressure and in its absence. We release the harness and all transcripts.
+
+</details>
+
+---
+
+## 42. Understanding and Preventing KV Capacity Driven Metastability in Agentic LLM Serving / Understanding and Preventing KV Capacity Driven Metastability in Agentic LLM Serving
+
+**Date**: 2026-12-23 | **arXiv**: [2612.38927v1](http://arxiv.org/abs/2612.38927v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.38927v1)
+
+**Categories**: cs.DC, cs.LG
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Efficiently provisioning GPUs for LLM serving requires understanding how much additional load a server can sustain while meeting service-level objectives (SLOs). However, serving performance is highly sensitive to even small fluctuations in request load near the capacity limit. In this paper, we investigate this sensitivity. For non-agentic serving, we develop an analytical model of decoding performance and show that active key-value (KV) cache demand grows superlinearly with request load. Consequently, a server can approach its capacity limit even when its GPU memory utilization is low. For agentic serving, we identify a more severe failure mode: metastability. We find that a temporary arrival burst can push the server to its KV storage capacity limit, triggering a performance collapse as prefix KV eviction forces subsequent calls to recompute their KV. The performance collapse can remain long after the burst ends due to a positive feedback loop. To prevent the metastability, we propose RampMeter. RampMeter estimates the expected KV demand for open sessions and controls the admission of new sessions to prevent KV storage capacity from being exhausted. Evaluations using two production agentic traces show that RampMeter prevents metastable collapse, restoring almost 90% of calls within their SLOs.
+
+Efficiently provisioning GPUs for LLM serving requires understanding how much additional load a server can sustain while meeting service-level objectives (SLOs). However, serving performance is highly sensitive to even small fluctuations in request load near the capacity limit. In this paper, we investigate this sensitivity. For non-agentic serving, we develop an analytical model of decoding performance and show that active key-value (KV) cache demand grows superlinearly with request load. Consequently, a server can approach its capacity limit even when its GPU memory utilization is low. For agentic serving, we identify a more severe failure mode: metastability. We find that a temporary arrival burst can push the server to its KV storage capacity limit, triggering a performance collapse as prefix KV eviction forces subsequent calls to recompute their KV. The performance collapse can remain long after the burst ends due to a positive feedback loop. To prevent the metastability, we propose RampMeter. RampMeter estimates the expected KV demand for open sessions and controls the admission of new sessions to prevent KV storage capacity from being exhausted. Evaluations using two production agentic traces show that RampMeter prevents metastable collapse, restoring almost 90% of calls within their SLOs.
+
+</details>
+
+---
+
+## 43. Acting Less, Solving Well: Benchmarking Resource Allocation in Tool-Augmented Reasoning / Acting Less, Solving Well: Benchmarking Resource Allocation in Tool-Augmented Reasoning
+
+**Date**: 2026-12-23 | **arXiv**: [2612.38889v1](http://arxiv.org/abs/2612.38889v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.38889v1)
+
+**Categories**: cs.CL, cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Accuracy alone cannot tell whether a tool-augmented language model reached a correct answer economically or through many unnecessary calls. We present ALSW (Acting Less, Solving Well), a resource-allocation benchmark of 2,000 questions in five categories, each assigned one of four empirical resource levels by how often five reference models solve it under tiered output-token and tool-call budgets. Our metric, QScore, gives incorrect answers no credit and discounts correct answers that exceed their level's budget. Across seven models, tools shrink the accuracy spread from 8.20 to 2.25 points, yet QScore identifies a significant leader, which two existing call-efficiency metrics rank near the bottom because they do not distinguish necessary from unnecessary calls. Discounts concentrate on low-level questions, where 96.5% of answers penalized for calling tools concern questions the same model answers correctly without tools. As a result, under the default penalty no model's tool use scores significantly higher than its own tool-free answers, although tools pay off at the two highest levels for every model. These findings suggest that current models can benefit from tools but cannot yet judge when a tool is needed, highlighting the need for future models that match their tool use to what each question requires.
+
+Accuracy alone cannot tell whether a tool-augmented language model reached a correct answer economically or through many unnecessary calls. We present ALSW (Acting Less, Solving Well), a resource-allocation benchmark of 2,000 questions in five categories, each assigned one of four empirical resource levels by how often five reference models solve it under tiered output-token and tool-call budgets. Our metric, QScore, gives incorrect answers no credit and discounts correct answers that exceed their level's budget. Across seven models, tools shrink the accuracy spread from 8.20 to 2.25 points, yet QScore identifies a significant leader, which two existing call-efficiency metrics rank near the bottom because they do not distinguish necessary from unnecessary calls. Discounts concentrate on low-level questions, where 96.5% of answers penalized for calling tools concern questions the same model answers correctly without tools. As a result, under the default penalty no model's tool use scores significantly higher than its own tool-free answers, although tools pay off at the two highest levels for every model. These findings suggest that current models can benefit from tools but cannot yet judge when a tool is needed, highlighting the need for future models that match their tool use to what each question requires.
+
+</details>
+
+---
+
+
+
+</details>
+
 <details><summary><b>2026-12-24 (44 papers)</b></summary>
 
 # arXiv Agent Papers - 2026-12-24
