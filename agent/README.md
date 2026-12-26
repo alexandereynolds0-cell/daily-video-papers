@@ -5,6 +5,7 @@ Daily updates of agent-related arXiv papers.
 ## Papers Index
 
 <!-- PAPERS_INDEX_START -->
+- [2026-12-26](papers/2026-12-26.md) - 14 papers
 - [2026-12-25](papers/2026-12-25.md) - 43 papers
 - [2026-12-24](papers/2026-12-24.md) - 44 papers
 - [2026-12-23](papers/2026-12-23.md) - 53 papers
@@ -226,6 +227,246 @@ Daily updates of agent-related arXiv papers.
 ## Daily Papers
 
 <!-- PAPERS_CONTENT_START -->
+<details><summary><b>2026-12-26 (14 papers)</b></summary>
+
+# arXiv Agent Papers - 2026-12-26
+
+**Paper Count**: 14
+
+---
+
+## 1. Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure / Ramulus：一个用于持续研究的多智能体系统，从最初的构想到最终的收尾
+
+**Date**: 2026-12-24 | **arXiv**: [2612.41435v1](http://arxiv.org/abs/2612.41435v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.41435v1)
+
+**Categories**: cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Hard research problems are solved over the long term. A question is posed, partial results accumulate over years, and the line of research ends only when the question is closed. Agents built on large language models can now prove research-level theorems, but one agent covers only a short part of such a line: its judgment degrades over a long session, and its work ends with the session. Here we present Ramulus, a multi-agent system for sustained research. Ramulus keeps each line of research in a tree of claims that an ordinary program maintains, so the research continues from one agent to the next and from one campaign to the next. Ramulus determined the worst-case stretch factor of planar Delaunay triangulations, a problem that had been open for nearly four decades. The best known bounds were 1.5932 from below and 1.5949 from above. Ramulus proved in two different ways that the value is exactly 1.5934986... The first proof took two campaigns: one found a candidate for the exact value, together with constructions that approach it from below, and the next started from its claims and proved the value. The second proof works directly on the triangulations, without the chains of disks through which the best bounds had been proved since 2011. We have checked both proofs, and their numerical steps are verified with interval arithmetic. Ramulus also starts lines of research. From one paragraph that describes a topic, it poses research questions and assesses the impact, novelty and feasibility of each question after a first attempt to answer it. A campaign on one of these questions produced a complete study that certifies, query by query, what a dense retrieval index cannot retrieve. Together, these results span every stage of a line of research, from the first idea to closure.
+
+棘手的研究问题需要长期才能解决。提出一个问题，部分结果经过多年积累，只有在问题得到解决时，研究才会结束。基于大型语言模型的智能体现在能够证明研究级别的定理，但一个智能体仅能覆盖此类研究路线的很小一部分：其判断能力在长时间会话中会下降，其工作也会随着会话的结束而结束。在此，我们隆重推出Ramulus，这是一个用于持续研究的多智能体系统。Ramulus将每条研究线保存在一个由普通程序维护的命题树中，因此研究可以从一个智能体延续到下一个智能体，从一个任务延续到下一个任务。Ramulus确定了平面Delaunay三角剖分的“最坏情况拉伸因子”，这是一个悬而未决了近40年的问题。最著名的下界为 1.5932，上界为 1.5949。Ramulus 以两种不同的方式证明该值正好是 1.5934986……第一个证明需要两次任务：一次任务找到了精确值的候选值，以及从下方向该值逼近的构造；下一次任务则从其断言出发，证明了该值。第二个证明直接作用于三角剖分，而无需使用自2011年以来用于证明最佳界限的圆盘链。我们已经检查了这两个证明，并使用区间算术验证了它们的数值步骤。Ramulus 还开启了多条研究方向。它从描述一个主题的一段文字出发，提出研究问题，并评估其影响、新颖性和
+
+</details>
+
+---
+
+## 2. ProDigi: Towards Generalized Dexterous Manipulation with Agentic Policies / ProDigi：迈向具有自主性策略的通用灵巧操作
+
+**Date**: 2026-12-24 | **arXiv**: [2612.41434v1](http://arxiv.org/abs/2612.41434v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.41434v1)
+
+**Categories**: cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Recent work shows that agents based on large language models can act as robot policies that plan movements and adapt them through visual feedback. These results use robots with parallel grippers, and it remains unclear whether the approach extends to dexterous manipulation, where an agent must coordinate multiple joints across the arms, hands and torso. We present ProDigi, an agentic policy for bimanual dexterous manipulation. In a one-time preparation phase, before it sees any task, ProDigi uses a robot model, camera calibration and basic motion-checking tools to write and test its own code for perception, motion planning and grasping. During a task, it plans each second of motion for all 57 joints of the Proception 1 robot from camera images and joint measurements, and then observes the result. To study such agents under controlled conditions, we introduce RoboLab-Dex, which places a simulated Proception 1 in the 120 tasks of the RoboLab-120 benchmark. ProDigi solves 110 of these tasks (91.7%), and 113 (94.2%) with scoring corrections, compared with 89.2% for the best published result on RoboLab-120, which uses the original single-arm robot with a parallel-jaw gripper. Ablation studies show that preparation and a movable waist contribute most to this result, and that a newer model helps more than additional reasoning. On the physical robot, ProDigi succeeds zero-shot in 12 of 15 trials across five tasks, including sorting waste and stacking bowls.
+
+最近的研究表明，基于大型语言模型的智能体可以充当机器人策略，规划动作并通过视觉反馈对其进行调整。这些结果使用了带有平行夹爪的机器人，目前尚不清楚该方法是否适用于灵巧操作，在这种操作中，智能体必须协调手臂、手和躯干的多个关节。我们推出了ProDigi，这是一种用于双臂灵巧操作的智能体策略。在一次性准备阶段，在看到任何任务之前，ProDigi使用机器人模型、摄像头校准和基本运动检查工具来编写和测试其用于感知、运动规划和抓取的代码。在执行任务期间，它根据摄像头图像和关节测量数据，为 Proception 1 机器人的所有 57 个关节规划每一秒的运动，然后观察结果。为了在受控条件下研究此类智能体，我们推出了RoboLab-Dex，它将模拟的Proception 1置于RoboLab-120基准的120项任务中。ProDigi解决了其中110项任务（91.7%），在计分修正后解决了113项任务（94.2%），而RoboLab-120上最佳已发布结果的解决率为89.2%，该结果使用的是带有平行夹爪的原型单臂机器人。消融研究表明，准备阶段和可移动腰部对这一结果的贡献最大，并且更新的型号比额外的推理更有帮助。在物理机器人上，ProDigi 在五项任务（包括垃圾分拣和碗叠放）的 15 次试验中，有 12 次实现了零样本成功。
+
+</details>
+
+---
+
+## 3. CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows / CADFlow：通过专业 CAD 工作流程评估多模态代理在生产力任务中的表现
+
+**Date**: 2026-12-24 | **arXiv**: [2612.41332v1](http://arxiv.org/abs/2612.41332v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.41332v1)
+
+**Categories**: cs.CL, cs.AI, cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Multimodal large language models are increasingly deployed as agents for professional work, making it essential to evaluate whether advances in their capabilities translate into reliable completion of workflows traditionally carried out by human experts. We study this question through computer-aided design (CAD), a representative productivity domain that demands visual-spatial reasoning and long-horizon tool use while providing explicit constraints for reliable evaluation. However, existing CAD benchmarks largely focus on simple parts and isolated operations, leaving complete professional workflows underexplored. We therefore introduce CADFlow, a benchmark of 130 professional CAD assignments spanning five domains, from mechanical design and architecture to circuit and PCB design. Each assignment pairs a detailed engineering brief with heterogeneous materials, such as drawings, specifications, and existing native CAD projects, requiring agents to coordinate interdependent operations in native CAD environments to deliver a coherent design. To evaluate these open-ended deliverables, we combine programmatic checks of explicit constraints with independent agent inspection, scoring functional correctness, engineering quality, and visual quality separately. Experiments across twelve frontier (M)LLMs show that even the strongest agent reaches only 71.93 out of 100, and most score below 50. While current models can often construct plausible basic geometry, they struggle to maintain coherence across long-horizon workflows and satisfy professional assembly and manufacturing requirements.
+
+多模态大语言模型正越来越多地被用作专业工作的代理，因此有必要评估其能力提升是否能够转化为可靠地完成传统上由人类专家执行的工作流程。我们通过计算机辅助设计（CAD）来研究这个问题。CAD是一个具有代表性的生产力领域，需要视觉-空间推理和长期工具使用，同时为可靠的评估提供明确的约束条件。然而，现有的CAD基准主要侧重于简单的零件和孤立的操作，对完整的专业工作流程的探索尚显不足。因此，我们推出了CADFlow，这是一个包含130个专业CAD任务的基准，涵盖五个领域，从机械设计和建筑设计到电路和PCB设计。每个任务都将详细的工程任务书与异构材料（例如图纸、规范和现有的原生CAD项目）配对，要求智能体在原生CAD环境中协调相互依赖的操作，以交付连贯一致的设计。为了评估这些开放式交付成果，我们将对显式约束的程序性检查与独立代理检查相结合，分别对功能正确性、工程质量和视觉质量进行评分。对十二个前沿（M）LLM进行的实验表明，即使是最强大的智能体也只能达到100分中的71.93分，大多数得分低于50分。虽然当前的模型通常能够构建出合理的基本几何形状，但它们在以下方面却很吃力：
+
+</details>
+
+---
+
+## 4. Scalable Deterministic and Agentic Investigation of FAERS Pharmacovigilance Safety Signals in Hematologic Cancers / 对血液系统恶性肿瘤中 FAERS 药物警戒安全信号的可扩展确定性与代理性研究
+
+**Date**: 2026-12-24 | **arXiv**: [2612.41316v1](http://arxiv.org/abs/2612.41316v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.41316v1)
+
+**Categories**: q-bio.QM, cs.AI
+
+**Code**: https://github.com/hosseinsholehrasa/FAERS-Agentic-Investigation
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+The FDA Adverse Event Reporting System (FAERS) supports large-scale post-marketing safety surveillance, but conventional disproportionality methods produce thousands of drug-event associations requiring further investigation. We present a scalable framework that combines deterministic signal detection, multidimensional evidence profiling, and agentic investigation with external scientific evidence. We processed approximately 20.7 million FAERS reports using a Parquet-DuckDB architecture. Stage 1 detects candidate associations using the reporting odds ratio (ROR), proportional reporting ratio (PRR), and empirical Bayes geometric mean (EBGM). Stage 2 evaluates six dimensions: temporal reporting, therapeutic-class consistency, disease context, comedications, patient severity, and FDA labeling. Stage 3 uses two coordinated large language model agents to integrate these findings and assess evidence from PubMed and ClinicalTrials.gov, with deterministic validation and targeted self-correction. Across myeloma, leukemia, and lymphoma, the framework investigated 5,223 candidate signals; 5,220 (99.9%) completed investigation and passed automated validation. External evidence supported 41.3-43.5% of core drug-event associations, and 42.4-46.2% of signals had at least one supported contextual component. External support was negligibly correlated with disproportionality strength. Cross-model comparison showed greater consistency in core association assessments than in individual evidence components. These results demonstrate the feasibility of scalable, reproducible, evidence-grounded agentic investigation that complements statistical signal detection. Code: https://github.com/hosseinsholehrasa/FAERS-Agentic-Investigation
+
+FDA不良事件报告系统（FAERS）支持大规模的上市后安全性监测，但传统的不成比例方法会产生数千个需要进一步调查的药物-事件关联。我们提出了一种可扩展的框架，将确定性信号检测、多维证据分析和代理调查与外部科学证据相结合。我们使用Parquet-DuckDB架构处理了约2070万份FAERS报告。第1阶段使用报告比值比（ROR）、比例报告比（PRR）和经验贝叶斯几何平均数（EBGM）来检测候选关联。第2阶段评估六个维度：时间性报告、治疗类别一致性、疾病背景、伴随用药、患者病情严重程度以及FDA标签。第3阶段使用两个协同的大型语言模型代理来整合这些发现，并评估来自PubMed和ClinicalTrials.gov的证据，同时进行确定性验证和有针对性的自我校正。在骨髓瘤、白血病和淋巴瘤中，该框架调查了5,223个候选信号；5,220个（99.9%）完成了调查并通过了自动化验证。外部证据支持了 41.3-43.5% 的核心药物-事件关联，42.4-46.2% 的信号至少有一个得到支持的背景因素。外部支持与不相称性强度之间几乎没有相关性。跨模型比较显示，核心关联评估的一致性高于单项证据的一致性。
+
+</details>
+
+---
+
+## 5. Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It / 审计不足：当预算受限的 LLM 代理监督忽视违规类型时，以及如何解决这一问题
+
+**Date**: 2026-12-24 | **arXiv**: [2612.41276v1](http://arxiv.org/abs/2612.41276v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.41276v1)
+
+**Categories**: cs.AI, cs.LG
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+We investigate how budget-constrained oversight of agents built on large language models (LLMs) distributes human audits across kinds of instruction violations. Such oversight rests on imperfect monitors and a small audit budget, usually spent on the actions the monitors score as most suspicious. Ranking by the true likelihood ratio of the monitor scores maximizes overall violation recall at a fixed budget under the assumed deployment distribution, but overall recall averages over violation types. Using three agentic environments, two worker models, and 10,800 labeled decisions, we observe: two cheap monitors (semantic entropy and an LLM judge) have complementary blind spots; auditing by a fitted approximation of the likelihood-ratio ranking catches the type the judge misses less often than random auditing would, at every budget we test; and aggregate metrics do not reveal this. A judge ablation shows that one blind spot comes largely from missing information: revealed the principal's true requirement, the judge ranks those violations about as well as the others. Repairing it, however, can move the starvation to the type the remaining monitor misses, and for a worker whose violations are dominated by one type, score-ranked auditing misses whole types even with the informed monitor (an observational finding). We evaluate remedies as a multi-objective problem, trading overall recall against worst-type recall. In pooled evaluation with full calibration labels, a robust linear program over monitor-score strata recovers the starved type in all environments, but its advantage over the best mixture of ranking and random audits is significant only in configurations with severe starvation; selection rules do not improve on a fixed policy. Analyses of the expanded errands dataset followed a plan frozen before three new seeds were collected, including a prospective evaluation on those seeds.
+
+我们研究了基于大型语言模型（LLM）的代理在预算受限的情况下，如何将人工审核分配到各种指令违规行为中。这种监督依赖于不完美的监视器和有限的审计预算，预算通常用于监视器评分为最可疑的操作。在假设的部署分布下，按监视器得分的真实似然比进行排名，可在固定预算下最大化总体违规召回率，但总体召回率是各违规类型的平均值。我们使用三个代理环境、两个工作者模型和10,800个带标签的决策，观察到以下情况：两种廉价的监视器（语义熵和LLM评判器）存在互补的盲点；使用似然比排名的拟合近似值进行审计，在所测试的每个预算下，发现评判器漏掉的违规类型的概率都低于随机审计；而聚合指标并不能揭示这一点。一项“裁判消融”实验表明，一个盲点主要源于信息缺失：在揭示了委托人的真实要求后，裁判对这些违规行为的排名与其他违规行为的排名大致相当。然而，对其进行修复可能会将资源匮乏转移到剩余监视器遗漏的类型上。对于违规行为以一种类型为主的工人来说，即使有知情的监视器，按得分排名的审计也会遗漏整个类型（一项观察性发现）。我们将补救措施视为一个多目标问题，在总体召回率与最差类型召回率之间进行权衡。在具有完整校准标签的汇总评估中，稳健线性
+
+</details>
+
+---
+
+## 6. Self-Evolving Agentic Verification of Driving VLAs via Action-Level Prior Corrections / 通过行动层面的先验校正对驱动VLA的自我进化性主体验证
+
+**Date**: 2026-12-24 | **arXiv**: [2612.41273v1](http://arxiv.org/abs/2612.41273v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.41273v1)
+
+**Categories**: cs.CV, cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Evaluating driving vision-language-action (VLA) policies across diverse traffic conditions requires costly closed-loop simulation. We study budgeted agentic verification, where an agent adaptively selects experiments to answer behavioral questions and accumulates experience across sessions. Although failure rates vary across conditions, discrepancies between prior estimates and observations may recur across related maneuvers. Building on this insight, we introduce TestDrive, a self-evolving verification agent that utilizes observed driving outcomes to learn action-level corrections to priors elicited by a language model. Rather than transferring failure rates directly, TestDrive applies these corrections to each condition's own prior. Within each session, the agent selects informative experiments and integrates their outcomes with prior estimates to answer behavioral questions. Across sessions, it updates and reuses learned corrections to improve predictions for previously untested conditions. We further introduce two verification QA benchmarks, B2D-VerQA-192 and CVC-VerQA-50, covering driving failures and traffic-rule-related outcomes, with policy-specific reference answers derived from independent closed-loop simulations. In single-session verification with 144 simulation requests, TestDrive outperforms the strongest baseline by 2.6 to 6.2 percentage points across both benchmarks and two driving VLA policies, SimLingo and ORION. In continual verification, learned corrections improve initial accuracy on new conditions by 9.2 percentage points for SimLingo and 16.8 for ORION compared with a variant without correction memory.
+
+在各种交通条件下评估驾驶视觉-语言-行动（VLA）策略需要进行成本高昂的闭环模拟。我们研究了有预算的智能体验证，其中智能体自适应地选择实验来回答行为问题，并在多个会话中积累经验。虽然不同条件下的失败率各不相同，但在相关操作中，先验估计与观察结果之间的差异可能会反复出现。基于这一见解，我们推出了TestDrive，这是一种自我演化的验证代理，它利用观察到的驾驶结果来学习对语言模型所引发的先验进行行动层面的修正。TestDrive不会直接转移失败率，而是将这些修正应用于每种条件自身的先验。在每个会话中，该智能体都会选择具有信息价值的实验，并将实验结果与先验估计相结合，以回答行为问题。在多个会话中，它会更新并重复使用已学习的校正，以改进对先前未测试条件的预测。我们进一步推出了两个验证问答基准，即B2D-VerQA-192和CVC-VerQA-50，涵盖驾驶失误和与交通规则相关的结果，并提供了源自独立闭环模拟的策略特定参考答案。在包含144个模拟请求的单次会话验证中，TestDrive在两个基准和两种驾驶VLA策略（SimLingo和ORION）上均优于最强的基线，领先幅度为2.6至6.2个百分点。在持续验证中，所学习的
+
+</details>
+
+---
+
+## 7. Clarification Timing under a Fixed Search Budget / 固定搜索预算下的澄清时机
+
+**Date**: 2026-12-24 | **arXiv**: [2612.41080v1](http://arxiv.org/abs/2612.41080v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.41080v1)
+
+**Categories**: cs.IR, cs.CL
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Top-leading solutions for deep search let an agent issue many searches on behalf of a user and return a grounded answer, and increasingly let it ask a clarifying question when a request admits several readings. The agent must then decide when to ask: before the first search, or after a round of exploration, on the presumption that what it finds will make the question better informed. Whether this presumption holds matters, because searches and user turns are both metered, and exploration draws on the same budget that later has to find the evidence for the reading the user holds. However, a search queries the corpus and not the user. When the agent and the user share a prior over readings, search results show which readings have retrievable evidence and say nothing about which one the user means. In end-to-end evaluations the moment of asking changes together with the model, the question and the number of searches, so its effect stays confounded. To solve this problem, we present Onset, a controlled protocol that moves one yes/no clarifying question along a fixed search budget and holds everything else constant, using real ambiguous questions, a static corpus of real web-search snippets, a preset oracle answerer and exact evaluation over the hidden intent. On 792 test questions with four searches, asking first raises success from 0.283 to 0.446, and asking after three searches gives up 0.016 of this gain, all of it through lost evidence. With a free question and a uniform prior the loss is no longer detectable at eight searches, and in an exploratory subgroup analysis it reverses for questions with four or more readings. The experiment involves no language model and no human, and characterizes the decision rather than any deployed agent. Our protocol also provides insights into budgeting user interaction in agentic search, and its code and results will be released.
+
+深度搜索的领先解决方案使代理能够代表用户发起多次搜索并返回有事实依据的答案，并且当请求有多种解读时，代理越来越能够提出澄清性问题。然后，代理必须决定何时提问：是在第一次搜索之前，还是在一轮探索之后，前提是它所找到的内容将使问题更加明晰。这一假设是否成立很重要，因为搜索和用户回合都会被计量，而探索所消耗的资源与稍后必须为用户所持的理解寻找证据所消耗的资源是相同的。然而，搜索查询的是语料库，而不是用户。当代理和用户对解读有共同的先验认识时，搜索结果会显示哪些解读有可检索的证据，但不会说明用户指的是哪一种解读。在端到端评估中，提问的时机随着模型、问题和搜索次数的变化而变化，因此其效果仍然难以确定。为了解决这个问题，我们提出了Onset，这是一种受控协议，它在固定的搜索预算范围内提出一个“是/否”澄清性问题，并保持其他所有因素不变，同时使用真实的歧义问题、真实网络搜索片段的静态语料库、预设的“神谕”回答者，以及对隐藏意图的精确评估。在792个包含四次搜索的测试问题中，先提问将成功率从0.283提高到0.446，而在三次搜索后提问则使这一增益下降了0.016，所有这些都是因为证据丢失所致。使用自由提问和均匀
+
+</details>
+
+---
+
+## 8. Nesterov Policy Optimization / Nesterov 策略优化
+
+**Date**: 2026-12-24 | **arXiv**: [2612.41057v1](http://arxiv.org/abs/2612.41057v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.41057v1)
+
+**Categories**: cs.LG, cs.CL
+
+**Code**: https://github.com/callsys/NPO.
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Reinforcement learning (RL) with verifiable rewards substantially improves the reasoning ability of large language models (LLMs), yet realistic off-policy training, characterized by asynchronous rollouts, policy staleness, and training-inference mismatch, exposes a sharp trade-off between advancing task-specific capability and preserving general capability (measured by perplexity on general pre-training text). In this regime, widely used algorithms such as GRPO and Score Centering variants suffer severe instability: task accuracy collapses while general-text perplexity drifts substantially. To maximize task-specific gains while keeping general capability intact, we propose Nesterov Policy Optimization (NPO), an off-policy RL algorithm derived from Policy Mirror Descent with a Nesterov-updated anchor policy. This anchor uses slow parameter averaging to damp short-term drift and lookahead to track the current policy. By regularizing updates toward this moving anchor, our ratio-free mirror-descent objective stabilizes learning from stale, mismatched rollouts. Across reasoning and multi-environment agentic RL benchmarks under FP4 asynchronous training, NPO prevents collapse, substantially improves task accuracy over strong off-policy baselines, and keeps general-text perplexity close to the base model, offering a simple, principled path to high-reward, low-forgetting LLM RL in realistic off-policy settings. Code is available at https://github.com/callsys/NPO.
+
+具有可验证奖励的强化学习（RL）大大提高了大型语言模型（LLM）的推理能力，但现实的脱策训练（其特点是异步 rollout、策略过时以及训练与推理不匹配）暴露了在提升任务特定能力与保持通用能力（通过通用预训练文本的困惑度来衡量）之间存在的尖锐权衡。在这种情况下，GRPO 和 Score Centering 等广泛使用的算法变体会出现严重的不稳定性：任务准确率急剧下降，而通用文本困惑度则大幅漂移。为了在保持通用能力不变的同时最大限度地提高特定任务的性能，我们提出了Nesterov策略优化（NPO），这是一种脱离策略的强化学习算法，源自策略镜像梯度下降，并采用Nesterov更新的锚定策略。该锚点使用慢速参数平均来抑制短期漂移，并使用前瞻来跟踪当前策略。通过将更新正则化至该移动锚点，我们的无比率镜像梯度下降目标能够稳定来自过时、不匹配的rollout的学习。在FP4异步训练下，NPO在推理和多环境智能体强化学习基准测试中均能防止性能崩溃，显著提升了相对于强大多策略基线的任务准确性，并使通用文本困惑度保持接近基线模型水平，从而在现实的多策略环境中提供了一条简单且有原则的路径，实现高奖励、低遗忘的LLM强化学习。代码可在 https://github.com/callsys/NPO 获取。
+
+</details>
+
+---
+
+## 9. GCL-MAD: Graph-Guided Conflict Localization for LLM Multi-Agent Debate / GCL-MAD：用于大语言模型多智能体辩论的图引导冲突定位
+
+**Date**: 2026-12-24 | **arXiv**: [2612.41017v1](http://arxiv.org/abs/2612.41017v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.41017v1)
+
+**Categories**: cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Multi-agent debate (MAD) has emerged as a promising paradigm for improving the reasoning capabilities of large language models. However, final decisions in existing MAD may be influenced by arguments presented with greater fluency or confidence rather than the actual correctness of reasoning. Moreover, intermediate reasoning errors are often embedded within plausible complete reasoning trajectories, making it difficult to identify which specific steps are responsible for an incorrect conclusion. To address these limitations, we propose \method{}, a structured multi-agent debate framework that shifts debate from exchanging complete reasoning trajectories to reasoning about verifiable epistemic components. Specifically, outputs from agents with complementary roles are organized into structured fields, such as an answer, assumptions, or skeptical points or boundary conditions, with each populated field represented as one epistemic component node. Based on these components, a graph-construction agent organizes potential relationships among these components into an Epistemic Conflict Graph, where conflict edges are associated with explicit rationales describing their underlying causes. Guided by this graph, \method{} identifies conflict-related edges and their associated components, enabling targeted verification only within these regions rather than re-verifying complete reasoning trajectories. Experiments across six reasoning benchmarks and two backbone models show that \method{} consistently improves reasoning performance and supports more reliable answer correction through localized verification.
+
+多智能体辩论（MAD）已成为一种有前景的范式，可用于提升大型语言模型的推理能力。然而，在现有的MAD中，最终决策可能受到表述更流畅或更自信的论点的影响，而非推理的实际正确性。此外，中间推理错误通常嵌入在看似合理的完整推理轨迹中，因此很难确定是哪些具体步骤导致了错误的结论。为了解决这些局限性，我们提出了\method{}，这是一个结构化的多智能体辩论框架，它将辩论的重点从交流完整的推理轨迹转向对可验证的认识论组成部分的推理。具体而言，具有互补角色的智能体的输出被组织成结构化字段，例如答案、假设或存疑点或边界条件，每个已填充的字段均表示为一个认识论成分节点。基于这些组件，图构建代理将这些组件之间的潜在关系组织成一个认识冲突图，其中冲突边与描述其根本原因的明确理由相关联。在这一图的指导下， \method{} 识别出与冲突相关的边及其关联的成分，从而仅在这些区域内进行有针对性的验证，而不是重新验证完整的推理轨迹。在六个推理基准和两个骨干模型上进行的实验表明，
+
+</details>
+
+---
+
+## 10. OneCritic: Unified Video Generation Evaluation via Self-Evolving Harnesses and Verifiable RL / OneCritic：通过自我进化框架和可验证的强化学习进行统一的视频生成评估
+
+**Date**: 2026-12-24 | **arXiv**: [2612.40984v1](http://arxiv.org/abs/2612.40984v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.40984v1)
+
+**Categories**: cs.AI, cs.CL
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Building a unified critic for omni-modal video generation (multi-shot clips synthesized from text, reference images, reference videos, and audio) faces a dual non-stationarity: evolving diffusion generators shift defect modes, while downstream applications change evaluation rules. Prompt-driven workflows stay bounded by frozen multimodal LLM (MLLM) perception and bloat into scaffolds. Per-criterion reward models incur steep labeling costs and turn obsolete as label systems change. We present OneCritic, a self-evolving evaluation system built around a bidirectional harness-RL flywheel. On the harness side, OneCritic replaces monolithic judging with agentic context extraction, partition routing, global temporal recall, tool-augmented verification, and policy-decoupled adjudication over one auditable evidence format. Separating runtime-enforced orchestration from editable knowledge enables dual-sandbox controlled recursive self-improvement (RSI) to evolve topology, tools, and boundaries via first-failing-step attribution. On the RL side, unified verifiable RL via evidence-set matching counters reward hacking and long-horizon gradient noise: joint semantic and spatio-temporal verification rejects right verdicts backed by drifted evidence, and group-relative optimization from frozen shared-anchor prefixes focuses gradients on recall and verification. Co-evolution is asymmetric: Cycle 1 RSI adds defensive clauses, tools, and few-shot scaffolds under frozen backbones, whereas once RL internalizes defect perception and decision boundaries, Cycle 2 reverses RSI to streamline prompts, prune calls, and cut token usage. Across 21 production visual and audio criteria, OneCritic narrows cross-backbone gaps without training, lifts our foundation model past closed frontier backbones on seven RL-trained visual criteria, and runs at scale in KlingAI's data and evaluation pipelines.
+
+构建用于全模态视频生成（由文本、参考图像、参考视频和音频合成的多镜头片段）的统一评判模型面临着双重非平稳性：不断演进的扩散生成器会改变缺陷模式，而下游应用则会改变评估规则。提示驱动的工作流程仍受限于固定的多模态大语言模型（MLLM）感知，并膨胀成脚手架。基于单个标准的奖励模型会产生高昂的标注成本，并且随着标注系统的变化而变得过时。我们推出了OneCritic，这是一个围绕双向Harness-RL飞轮构建的自我演化评估系统。在Harness方面，OneCritic使用代理式上下文提取、分区路由、全局时间记忆、工具增强型验证以及基于一种可审计证据格式的策略解耦型裁决，取代了整体式评判。将运行时强制执行的编排与可编辑的知识分离，使双沙盒控制的递归自我改进（RSI）能够通过首个失败步骤归因来演进拓扑结构、工具和边界。在强化学习（RL）方面，通过证据集匹配实现的统一可验证强化学习可抵消奖励操纵和长视域梯度噪声：联合语义和时空验证会拒绝由漂移证据支持的正确判决，而基于冻结共享锚点前缀的组相关优化则将梯度集中在召回和验证上。协同进化是不对称的：第1周期RSI在冻结的主干下增加了防御性条款、工具和少样本脚手架，而一旦
+
+</details>
+
+---
+
+## 11. $η_0$: On the Emergence of Robot Use Capabilities in Agentic Models / $η_0$：关于智能体模型中机器人使用能力的涌现
+
+**Date**: 2026-12-24 | **arXiv**: [2612.40976v1](http://arxiv.org/abs/2612.40976v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.40976v1)
+
+**Categories**: cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+We introduce $η_0$ (ETA0), a 27B agentic model for robot use. In the ETA System, $η_0$ controls simulated and physical robots through a shared interface called OpenETA. Given a goal, the model decides what to measure and how to move the robot, then uses the result of each motion to revise its plan. To study which capabilities emerge from simulated experience alone, we fine-tune the base model directly on 2,083 successful trajectories from 38 LIBERO tasks. This raises success on 24 RoboCasa kitchen tasks from 25.0% to 50.4%. On a physical Franka arm, the simulation-only variant finds a block moved mid-reach and places it in the tray in all five trials. After two passes over the recorded trajectories, this variant reaches 85.5% on LIBERO, close to the full model's 88.5%. Trained on both real and simulated data, $η_0$ completes 29 of 30 Franka trials and coordinates two arms on a Piper platform unseen during training. On LIBERO-Pro, $η_0$ succeeds in 81.0% of trials where the task changes, compared with published rates of 0.0-0.8% for three vision-language-action (VLA) models. We also observe one-shot skill transfer. After seeing the arm write the digit 2 once, $η_0$ writes ETA on a whiteboard without further training.
+
+我们推出了 $η_0$ （ETA0），这是一款用于机器人的 270 亿参数自主模型。在ETA系统中，$η_0$通过名为OpenETA的共享接口控制模拟机器人和实体机器人。给定一个目标后，模型会决定要测量什么以及如何移动机器人，然后利用每次运动的结果来修订其计划。为了研究仅通过模拟经验就能产生哪些能力，我们直接在38项LIBERO任务的2,083条成功轨迹上对基础模型进行微调。这使24项RoboCasa厨房任务的成功率从25.0%提高到50.4%。在物理Franka机械臂上，仅使用模拟的变体在所有五次试验中均能找到在移动过程中被移位的积木，并将其放入托盘中。在对记录的轨迹进行两次迭代后，该变体在LIBERO上的成功率达到85.5%，接近完整模型的88.5%。$η_0$在真实数据和模拟数据上都进行了训练，在30次Franka试验中完成了29次，并在训练期间未见过的Piper平台上协调了两只机械臂。在LIBERO-Pro上， $η_0$在任务发生变化的试验中取得了81.0%的成功率，而三种视觉-语言-动作（VLA）模型的已发布成功率仅为0.0-0.8%。我们还观察到了一次性技能迁移。在看到机械臂写下数字2一次后，$η_0$无需进一步训练即可在白板上写下ETA。
+
+</details>
+
+---
+
+## 12. Aircraft Conceptual Design Chat (ACDC): An Agentic GraphRAG Framework Bridging Requirements and Design / 飞机概念设计聊天（ACDC）：将需求与设计相衔接的代理式 GraphRAG 框架
+
+**Date**: 2026-12-24 | **arXiv**: [2612.40937v1](http://arxiv.org/abs/2612.40937v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.40937v1)
+
+**Categories**: cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Aircraft conceptual design requires deriving a consistent set of design variables from partly qualitative stakeholder requirements. Existing sizing and multidisciplinary design frameworks generally assume that this derivation is complete, leaving the process insufficiently structured and difficult to trace. This study presents a large language model (LLM) multi-agent framework employing the house of quality (HoQ) to explicitly assess requirement-to-design relationships and prioritize design decisions. The framework integrates an aircraft reference library and engineering knowledge retrieved from a knowledge graph (KG) to sequentially determine quantitative design variables. An anonymized leave-one-out cross-validation protocol with aircraft-family exclusion is adopted to mitigate information leakage without requiring control over LLM pretraining. Evaluations cover in-distribution (ID) business jets, commercial and military transports, and out-of-distribution (OOD) unmanned aircraft. Under ID conditions, the framework achieves a median prediction error of 9.6%, outperforming Raymer based methods and remaining competitive with the data driven method. Under OOD conditions, the framework achieves a median prediction error of 43%, compared with 102% for the data driven method. Its relative advantages become more apparent when suitable reference aircraft are scarce or underlying design relationships differ. Ablation studies highlight the complementary roles of individual components, with the HoQ supporting prediction completeness and KG retrieval enhancing engineering design reasoning. Evaluations using commercial LLMs demonstrate applicability across different models. The framework establishes a systematic, traceable, and repeatable design procedure for translating stakeholder requirements into aircraft design specifications with reduced reliance on manual engineering effort.
+
+飞机概念设计需要从部分定性的利益相关方要求中推导出一套一致的设计变量。现有的尺寸确定和多学科设计框架通常假定这种推导是完整的，导致该过程结构不完善且难以追溯。本研究提出了一种采用质量屋（HoQ）的大型语言模型（LLM）多智能体框架，用于明确评估需求与设计之间的关系，并确定设计决策的优先级。该框架集成了飞机参考库和从知识图谱 (KG) 中检索的工程知识，以按顺序确定定量设计变量。采用了一种带有飞机系列排除的匿名留一交叉验证协议，以减轻信息泄露，而无需控制LLM预训练。评估涵盖分布内（ID）的公务机、商用和军用运输机以及分布外（OOD）的无人机。在ID条件下，该框架的中位数预测误差为9.6%，优于基于Raymer的方法，并且与数据驱动的方法相比仍具有竞争力。在OOD条件下，该框架的预测误差中位数为43%，而数据驱动方法的预测误差中位数为102%。当合适的参考飞机稀缺或潜在的设计关系存在差异时，其相对优势就更加明显。消融研究凸显了各个组件的互补作用。
+
+</details>
+
+---
+
+## 13. Coordinated Denoising Stabilizes Cooperation in Diffusion Multi-Agent Reinforcement Learning / 协调去噪稳定扩散多智能体强化学习中的合作
+
+**Date**: 2026-12-24 | **arXiv**: [2612.40912v1](http://arxiv.org/abs/2612.40912v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.40912v1)
+
+**Categories**: cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Diffusion policies are promising for cooperative multi-agent reinforcement learning (MARL) because they can represent multimodal joint action distributions. However, existing methods supervise only the final executed action, leaving intermediate denoising steps unguided. This causes poor coordination when agents execute their denoising processes independently. We propose DiMAC, a novel diffusion-based offline MARL framework that injects centralized coordination supervision directly into the denoising process. The core component is a Denoising Process Critic (DPC) that evaluates intermediate denoising states according to their expected contribution to the eventual coordinated joint action. DiMAC further employs coalition value decomposition to translate centralized process values into decentralized agent-wise and pairwise guidance signals, along with reliability weighting to emphasize more stable denoising steps. This design preserves the Centralized Training with Decentralized Execution (CTDE) paradigm while optimizing coordination throughout the entire action generation process. Experiments on MPE and SMAC benchmarks show that DiMAC substantially outperforms prior offline MARL and diffusion-based methods.
+
+扩散策略对于合作多智能体强化学习（MARL）来说前景广阔，因为它们可以表示多模态联合行动分布。然而，现有方法仅对最终执行的动作进行监督，而对中间的去噪步骤则不予指导。这会导致当智能体独立执行去噪过程时出现协调不佳的情况。我们提出了DiMAC，这是一个基于扩散的全新离线MARL框架，它将集中式协调监督直接注入到去噪过程中。核心组件是去噪过程评判器（DPC），它根据中间去噪状态对最终协调联合行动的预期贡献来评估这些状态。DiMAC进一步采用联盟值分解，将集中式过程值转换为分散式的基于智能体和成对的指导信号，并结合可靠性加权，以强调更稳定的去噪步骤。该设计保留了集中式训练与分散式执行（CTDE）范式，同时优化了整个动作生成过程中的协调。在MPE和SMAC基准上的实验表明，DiMAC的性能显著优于先前的离线MARL和基于扩散的方法。
+
+</details>
+
+---
+
+## 14. DuplexOne: Real-Time Tool and Computer Use with a Single Full-Duplex Policy / DuplexOne：通过单一全双工策略实现实时工具和计算机使用
+
+**Date**: 2026-12-24 | **arXiv**: [2612.40869v1](http://arxiv.org/abs/2612.40869v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.40869v1)
+
+**Categories**: cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Full-duplex speech models enable natural voice interaction by listening, speaking, and handling interruptions simultaneously, yet they cannot call external tools or control a live desktop GUI. Conversely, tool and GUI agents expect turn-based prompts, while cascade and foreground--background pipelines struggle with pause timing and cannot reliably halt or redirect actions mid-execution. We introduce DuplexOne, a 9.5B full-duplex multimodal model that unifies continuous speech, live screen observations, tool invocation, and GUI control on a shared real-time timeline... We train the model in three phases: reasoning-augmented agentic SFT for core tool-calling and computer-use capabilities, full-duplex SFT for direct real-time turn-taking and interruption handling, and closed-loop online reinforcement learning on live Ubuntu desktops to directly optimize multi-step execution and real-time decision making from environment feedback. On Full-Duplex-Bench v3 for spoken tool calling, DuplexOne RL surpasses all released open-weight baselines with 55% Pass@1 and 94.8% Tool F1 (within 1pt of DuplexOne SFT at 56% Pass@1 and 96.0% Tool F1), while ranking first among released open-weight models on Full-Duplex-Bench v1.5 overlap discrimination (82.00% overall, exceeding GPT-Live-1 and Gemini 4 Live) and preserving strong turn-taking on Full-Duplex-Bench v1. To evaluate real-time full-duplex computer use, we further construct DuplexCUA-Ubuntu, a bilingual live-Ubuntu desktop benchmark of 834 episodes assessing collaborative agency across hesitations, mid-task interruptions, and background speech. On DuplexCUA-Ubuntu, DuplexOne achieves 56.1% overall success and 55.7% across full-duplex interactions (96.7% retention), surpassing 12B--19B cascade and foreground--background baselines at 2.3--3.9x lower completion latency.
+
+全双工语音模型通过同时进行聆听、说话和处理打断来实现自然的语音交互，但它们无法调用外部工具或控制实时桌面 GUI。相反，工具和GUI代理期望的是轮流式提示，而级联和前台-后台管道则在暂停时机方面存在困难，无法在执行过程中可靠地暂停或重定向操作。我们推出了DuplexOne，这是一款95亿参数的全双工多模态模型，它在一个共享的实时时间线上统一了连续语音、实时屏幕观察、工具调用和GUI控制……我们分三个阶段训练该模型：用于核心工具调用和计算机使用能力的推理增强型代理SFT；用于直接实时轮流发言和中断处理的全双工SFT；以及在实时Ubuntu桌面上的闭环在线强化学习，以直接根据环境反馈优化多步执行和实时决策。在用于语音工具调用的Full-Duplex-Bench v3上，DuplexOne RL以55%的Pass@1和94.8%的Tool F1（与DuplexOne SFT的56% Pass@1和96.0% Tool F1相差不到1个百分点）的成绩超越了所有已发布的开源基准模型，同时在Full-Duplex-Bench v1.5重叠区分上（总体得分82.00%，超过GPT-Live-1和Gemini 4 Live）在已发布的开源模型中排名第一，并在Full-Duplex-Bench v1上保持了出色的轮流发言能力。为了评估实时全双工计算机使用情况，我们进一步构建了DuplexCUA-Ubuntu，这是一个包含834个任务的双语实时Ubuntu桌面基准。
+
+</details>
+
+---
+
+
+
+</details>
+
 <details><summary><b>2026-12-25 (43 papers)</b></summary>
 
 # arXiv Agent Papers - 2026-12-25
