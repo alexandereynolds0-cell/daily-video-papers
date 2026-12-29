@@ -5,6 +5,7 @@ Daily updates of agent-related arXiv papers.
 ## Papers Index
 
 <!-- PAPERS_INDEX_START -->
+- [2026-12-29](papers/2026-12-29.md) - 7 papers
 - [2026-12-26](papers/2026-12-26.md) - 14 papers
 - [2026-12-25](papers/2026-12-25.md) - 43 papers
 - [2026-12-24](papers/2026-12-24.md) - 44 papers
@@ -227,6 +228,130 @@ Daily updates of agent-related arXiv papers.
 ## Daily Papers
 
 <!-- PAPERS_CONTENT_START -->
+<details><summary><b>2026-12-29 (7 papers)</b></summary>
+
+# arXiv Agent Papers - 2026-12-29
+
+**Paper Count**: 7
+
+---
+
+## 1. Editable XRL: Toward Bidirectional Human-Agent Alignment of Rational Decision-Making with Markov Tree Explanations / 可编辑的 XRL：通过马尔可夫树解释实现理性决策的双向人-智能体对齐
+
+**Date**: 2026-12-27 | **arXiv**: [2612.43451v1](http://arxiv.org/abs/2612.43451v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.43451v1)
+
+**Categories**: cs.HC, cs.AI, cs.LG
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Explainable AI (XAI) aids understanding of AI, yet current methods target discriminative tasks (e.g., recognition) and are misaligned with agentic systems that perform rational decision-making. Inspired by operations research, we adopt an aligned Markov decision tree representation. Instead of splitting by features, it branches a decision over actions, examining their consequent values based on probabilities across states. A formative study validated this alignment and identified needs for user control. Thus, we developed CoChoice to enable users to Read Markov tree explanations from an agentic model, Revise probabilities and values to align the agent via supervised behavioral cloning, and Reinforce the agent's action policy toward joint performance and human alignment. Summative evaluation showed CoChoice improved user understanding and alignment over manually editable and read-only XRL baselines. Stakeholder interviews highlighted useful opportunities across transportation, medicine, and cognitive modeling domains. This work establishes Editable XRL as a paradigm for bidirectional human-aligned agentic AI.
+
+可解释人工智能（XAI）有助于人们理解人工智能，但当前的方法针对的是判别性任务（例如识别），与执行理性决策的智能体系统不匹配。在运筹学的启发下，我们采用了对齐的马尔可夫决策树表示法。它不是按特征进行划分，而是将决策分支为多个行动，并根据跨状态的概率来检验这些行动的后果值。一项形成性研究验证了这种对齐，并确定了用户控制的需求。因此，我们开发了CoChoice，使用户能够从智能体模型中读取马尔可夫树的解释，通过监督式行为克隆来修订概率和值以使智能体保持一致，并强化智能体的行动策略，以实现共同表现和与人类的一致性。总结性评估表明，与可手动编辑和只读的XRL基线相比，CoChoice提高了用户的理解和对齐度。利益相关者访谈凸显了在交通、医疗和认知建模等领域存在的有益机会。这项工作将可编辑XRL确立为双向人类对齐型智能体AI的范式。
+
+</details>
+
+---
+
+## 2. Coupled Replay for Selective Inference After Agentic Data Analysis / 用于代理数据分析后的选择性推理的耦合重放
+
+**Date**: 2026-12-27 | **arXiv**: [2612.43409v1](http://arxiv.org/abs/2612.43409v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.43409v1)
+
+**Categories**: stat.ML, cs.CL, cs.LG
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+An independent permission check can make a data agent's chosen comparison costly to reproduce without changing the null distribution of the estimated effect given that choice. We ask whether the original grant can improve test power when replays request the same table at different steps. Coupled Replay uses the exact grant probabilities in the log to draw one threshold consistent with the first grant and gives each replay access when its own cumulative access probability reaches that threshold. With exact conditional sampling and known importance weights, we prove that the randomized rank of the observed effect among runs selecting the same comparison yields an exact selective test at any fixed budget. At 65 replays per report on held-out QRData and DAEval covariates with Gaussian outcomes, Coupled Replay gained 1.79-1.94 percentage points in estimated pooled power over tuned controls that adjust grant odds. For all three models, estimated power favored coupling with 0-5 grants in 65 separate diagnostic replays and favored the controls with 17-65 grants.
+
+独立权限检查可能会使数据代理所选的比较难以重现，而又不会改变在做出该选择的情况下估计效应的零分布。我们探讨了当重放请求在不同步骤中请求同一张表时，原始授权是否能够提高检验效力。耦合重放使用日志中的确切授予概率来确定一个与第一次授予一致的阈值，并在每次重放的累积访问概率达到该阈值时授予访问权限。通过精确的条件抽样和已知的重要性权重，我们证明，在选择相同比较的运行中，观察到的效应的随机排名可在任何固定预算下产生精确的选择性检验。对于具有高斯结果的留出QRData和DAEval协变量，在每份报告65次重放的情况下，耦合重放的估计综合效力比调整授予概率的调优对照组高出1.79-1.94个百分点。对于所有三个模型，估计的检验效力在65次独立的诊断重放中倾向于0-5次授予的耦合，并倾向于17-65次授予的对照。
+
+</details>
+
+---
+
+## 3. Human-Centered Reinforcement Learning / 以人为中心的强化学习
+
+**Date**: 2026-12-27 | **arXiv**: [2612.43363v1](http://arxiv.org/abs/2612.43363v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.43363v1)
+
+**Categories**: cs.LG, cs.AI, cs.HC
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Artificially intelligent (AI) agents are increasingly entrusted with making decisions in medium- to high-stakes domains such as healthcare, education, transportation, and cybersecurity. Reinforcement learning (RL) offers a natural and powerful framework for training such agents through experience, but key barriers to deployment and adoption remain. First, a capable RL agent can behave in ways that violate human expectations, so developing agents that exhibit intuitive behavior is often a prerequisite for human-AI coordination and trust. Second, most RL agents make decisions using deep neural networks, which are challenging for people to understand, even as the ability to explain and audit AI decisions is becoming a formal requirement. Third, designers often rely on simple proxy reward functions; if these are mis- or under-specified, agents can behave in ways that are misaligned with what people actually want. This dissertation advances a human-centered approach to RL to build and investigate AI agents that are interpretable, intuitive, and aligned. Toward intuitive behavior, we design the first RL agent to pass a navigation Turing test and investigate why people perceive its behavior as human-like. Toward interpretability, we develop algorithms for two new dimensions of interpretability in RL: maintaining transparency in multi-agent decision-making and reducing the reliance on human annotations. We contribute a new alignment framing (decision-making) and introduce an algorithm that learns policies whose decision-making aligns with human preferences. Toward behavioral alignment, we contribute a benchmark and datasets for training and evaluating agents on fuzzy, underspecified tasks.
+
+人工智能（AI）代理越来越多地被委以在医疗保健、教育、交通和网络安全等中高风险领域做出决策的任务。强化学习（RL）为通过经验训练此类智能体提供了一个自然而强大的框架，但部署和采用方面仍存在关键障碍。首先，有能力的强化学习（RL）智能体可能会以违背人类期望的方式行事，因此开发出表现出直观行为的智能体通常是人机协调和信任的先决条件。其次，大多数强化学习智能体使用深度神经网络做出决策，即使解释和审核人工智能决策的能力正成为一项正式要求，人们也很难理解深度神经网络。第三，设计者通常依赖简单的代理奖励函数；如果这些函数被错误指定或指定不充分，智能体的行为方式就可能与人们的实际意愿不符。本论文提出了一种以人为中心的强化学习方法，用于构建和研究可解释、直观且目标一致的人工智能体。为了实现直观行为，我们设计了首个通过导航图灵测试的强化学习（RL）智能体，并研究了人们为何认为其行为与人类相似。在可解释性方面，我们为强化学习中的两个新的可解释性维度开发了算法：在多智能体决策中保持透明度，以及减少对人工标注的依赖。我们提出了一个新的对齐框架（决策），并引入了一个
+
+</details>
+
+---
+
+## 4. W3C: Learning Who-What-When Coordination for Heuristic Lifelong Multi-Agent Path Finding in Warehouse Automation / W3C：学习“谁-什么-何时”协调，用于仓库自动化中的启发式终身多智能体路径规划
+
+**Date**: 2026-12-27 | **arXiv**: [2612.43337v1](http://arxiv.org/abs/2612.43337v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.43337v1)
+
+**Categories**: cs.MA, cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Lifelong Multi-Agent Path Finding (LMAPF) requires a large fleet of agents to execute continuous task streams within strict runtime budgets. Priority-based heuristic solvers provide efficient collision avoidance, but their handcrafted priority schemes can limit throughput under congestion. Learning-based methods suffer from heavy training overhead, limited generalization, and scalability bottlenecks. Learning to adjust these priorities offers a way to improve coordination while retaining the underlying solver. We propose W3C, a learning-augmented priority-residual module for heuristic LMAPF solvers. W3C employs an actor-critic architecture over local interaction graphs to learn which neighboring agents influence an agent, what information should be exchanged, and when agents should coordinate. W3C outputs bounded priority corrections, leaving low-level path planning and collision handling to the heuristic backbone. Experiments on the Amazon and Symbotic warehouse maps show that W3C-EPIBT completes $14.60\%$ more tasks than EPIBT overall. Zero-shot transfer of W3C without retraining or fine-tuning yields overall gains of $5.68\%$ for PIBT and $8.18\%$ for WPPL. These results support priority-residual learning as a reusable coordination interface, with benefits that depend on the backbone and map.
+
+终身多智能体路径规划（LMAPF）需要大量智能体在严格的运行时间预算内执行连续的任务流。基于优先级的启发式求解器可提供高效的碰撞规避，但其手工设计的优先级方案可能会在拥堵情况下限制吞吐量。基于学习的方法存在训练开销大、泛化能力有限以及可扩展性瓶颈等问题。通过学习来调整这些优先级，可以在保留底层求解器的情况下改善协调。我们提出了W3C，这是一个用于启发式LMAPF求解器的学习增强型优先级残差模块。W3C 在局部交互图上采用演员-评论家架构，以学习哪些邻近智能体对某个智能体有影响、应交换哪些信息以及智能体应何时进行协调。W3C输出有界优先级修正，将低级路径规划和碰撞处理留给启发式主干。在亚马逊和Symbotic仓库地图上进行的实验表明，W3C-EPIBT完成的任务总数比EPIBT多$14.60\%$。W3C的零样本迁移（无需重新训练或微调）使PIBT的整体收益提高了$5.68\%$，WPPL的整体收益提高了$8.18\%$。这些结果支持将优先级残差学习作为一种可重用的协调接口，其益处取决于主干和地图。
+
+</details>
+
+---
+
+## 5. The Intelligence Control Plane: Optimizing Intelligence per Joule and per Dollar for Agentic Tasks / 智能控制平面：针对代理任务优化每焦耳和每美元的智能
+
+**Date**: 2026-12-26 | **arXiv**: [2612.42955v1](http://arxiv.org/abs/2612.42955v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.42955v1)
+
+**Categories**: cs.CL, cs.DC, cs.LG
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Language model inference is shifting toward agentic tasks that run for hundreds of model turns, so deployments should be evaluated per completed task rather than per model query. Completing a task spans the models that run, the middleware that serves them, and the machines they run on. We call this decision space the Intelligence Control Plane and one instantiation within it an Intelligence System, and we measure completed-task cost in dollars and joules across 18 model tiers on TerminalBench V2.1, SWE-bench Verified, GAIA, and Terminal-Bench 4.0. We find that a simple structure, local-first escalation, performs strongly: a local model attempts every task, and only its observed failures escalate, first to an open-weight model on owned accelerators and then to a provider model. On TerminalBench V2.1 this Intelligence System keeps 75.1% of tasks on a laptop and sends 7.6% to a closed-source provider, reaching 86.3% at $53\times$ lower cost than the Claude Fable 5.1 anchor on owned hardware, and on that basis no single model we measure is both more accurate and cheaper. The laptop draws more joules per solved task than a datacenter accelerator serving sixteen agents, but the deployment owns it rather than renting it, so each task is charged only for electricity. Local-first escalation repeats its result on SWE-bench Verified but not on GAIA, where local failures are hard to observe, or Terminal-Bench 4.0, where the local model rarely succeeds; there the most accurate system starts from the open-weight model. Which system is cheapest depends on the accuracy target and on whether accelerators are owned or rented, so a deployment should fix a strategy rather than a configuration and re-select models, middleware, and machines as new ones become available
+
+语言模型推理正在转向需要运行数百个模型回合的代理任务，因此应按已完成的任务而非按模型查询来评估部署。完成一项任务涉及运行的模型、为模型提供服务的中间件以及模型运行所在的机器。我们将这个决策空间称为智能控制平面，其中的一个实例化称为智能系统，我们在 TerminalBench V2.1、SWE-bench Verified、GAIA 和 Terminal-Bench 4.0 上跨 18 个模型层级以美元和焦耳为单位衡量已完成任务的成本。我们发现，一种简单的结构——“本地优先”升级——表现出色：本地模型尝试执行每项任务，只有其观察到的失败才会升级，首先升级到自有加速器上的开放权重模型，然后升级到提供商模型。在 TerminalBench V2.1 上，该智能系统将 75.1% 的任务保留在笔记本电脑上，并将 7.6% 的任务发送给闭源提供商，从而达到 86.3% 的完成率，且成本比在自有硬件上使用 Claude Fable 5.1 基准低 53 倍。在此基础上，我们所衡量的任何单个模型都无法同时实现更高的准确性和更低的成本。与为十六个代理提供服务的IDC加速器相比，笔记本电脑每完成一项任务消耗的能量（焦耳）更多，但部署方拥有该笔记本电脑而非租赁，因此每项任务仅需支付电费。“本地优先”升级在 SWE-bench Verified 上重复了其结果，但在 GAIA（其中本地失败难以观察）或 Terminal-Bench 4.0（其中本地模型很少成功）上则不然；在这些基准上，最准确的系统
+
+</details>
+
+---
+
+## 6. Agentic Iterative Training of Driving Controllers on Imperfect Behaviors / 针对不完美行为的驾驶控制器代理迭代训练
+
+**Date**: 2026-12-26 | **arXiv**: [2612.42925v1](http://arxiv.org/abs/2612.42925v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.42925v1)
+
+**Categories**: cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Imitation Learning for autonomous driving depends critically on the quality of training data, yet human driving data inevitably contains misbehaviors (e.g., unnecessary steering on a straight road). Identifying them through human annotation is labor-intensive, so the challenge is to remove incorrect actions without human filtering while retaining rare but useful behaviors. In our setting, the controller and training data evolve over rounds of training, filtering, and deployment. To address that challenge, we propose an agentic framework that autonomously executes the full loop of curating the imperfect data, training a controller, deploying it, collecting new data, and deciding hyperparameters. One contribution is a two-stage cleaning mechanism: a fully unsupervised vision-action autoencoder scores each image-action pair; the agent adaptively sets thresholds from evolving score distributions and deployment feedback; finally, only a small "gray zone" of data is sent to a Vision-Language Model (VLM) to review action appropriateness. Validated on a physical DonkeyCar platform, our proposed pipeline achieves an initial detection AUC of $0.94$ and reduces mean cross-track error (CTE) from $0.13$ to $0.09$ m over four deployment rounds. The final CTE is up to $10\%$ lower than with fixed filtering rules, and selective VLM review across four rounds uses $92.0\%$ fewer tokens than a single pass of full-dataset VLM cleaning.
+
+自动驾驶的模仿学习在很大程度上取决于训练数据的质量，但人类驾驶数据不可避免地包含不当行为（例如，在笔直的道路上不必要地转动方向盘）。通过人工标注来识别这些行为非常耗费人力，因此，面临的挑战是如何在没有人工筛选的情况下剔除不当行为，同时保留罕见但有用的行为。在我们的设置中，控制器和训练数据会随着多轮训练、筛选和部署而不断演变。为了应对这一挑战，我们提出了一种智能体框架，该框架可自主执行完整的闭环流程，包括整理不完美的数据、训练控制器、部署控制器、收集新数据以及确定超参数。其中一项贡献是两阶段清洗机制：一个完全无监督的视觉-动作自动编码器对每个图像-动作对进行评分；智能体根据不断演变的评分分布和部署反馈自适应地设置阈值；最后，仅将一小部分“灰色地带”数据发送至视觉-语言模型（VLM），以审核动作的适宜性。我们在物理 DonkeyCar 平台上对所提出的管道进行了验证，该管道实现了 $0.94$ 的初始检测 AUC，并在四个部署轮次中将平均横向误差 (CTE) 从 $0.13$ 米降至 $0.09$ 米。最终的CTE比使用固定过滤规则时低多达$10\%$，并且跨四轮的选择性VLM审核所使用的token比单次全数据集VLM清洗少$92.0\%$。
+
+</details>
+
+---
+
+## 7. Reducing Hallucination in Turkish Tax-Ruling Question Answering: Agentic versus Vanilla RAG at Two Model Scales / 在土耳其税务裁定问答中减少幻觉：两种模型规模下的智能体式RAG与原生RAG对比
+
+**Date**: 2026-12-26 | **arXiv**: [2612.42876v1](http://arxiv.org/abs/2612.42876v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.42876v1)
+
+**Categories**: cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+In legal and tax question answering a system must not invent answers: refusing beats a confident wrong answer. Retrieval-augmented generation (RAG) lowers but does not remove this risk, and sensitive legal data often forces the use of small local models. We ask whether an agentic RAG pipeline hallucinates less than a vanilla single-pass baseline while still answering answerable questions. Over a curated question answer index of Turkish tax rulings, the two systems share one index, one embedding model, and the same chat models; we test 150 answerable and 150 out-of-corpus questions at two scales (Qwen3.5 4B and 9B). The unanswerable set is built as hard negatives, and every answer is scored by two independent judges from families that did not build the data, with bootstrap confidence intervals and exact McNemar tests. Making the pipeline commit to answerability before it drafts lowers judge rated fabrication from 0.65 to 0.45 at 4B and from 0.72 to 0.37 at 9B, both statistically significant, while answerable-set accuracy is preserved (0.44 versus 0.43 and 0.47 versus 0.41) at the cost of refusing 13% of answerable questions instead of 3-4%. The gain is larger at 9B, so model scale affects the size of the reduction rather than its presence. We also show why the choice of mechanism matters. On hard negatives retrieval similarity no longer separates answerable from unanswerable questions, so a score-based abstention gate breaks while the decision-level commitment does not.
+
+在回答法律和税务问题时，系统绝不能杜撰答案：拒绝回答胜过给出自信的错误答案。检索增强生成（RAG）降低了但并未消除这一风险，而敏感的法律数据通常迫使人们使用小型本地模型。我们探讨的是，在回答可回答的问题时，代理RAG管道是否比普通的单次处理基线更少出现幻觉。在土耳其税务裁决的精选问答索引中，这两个系统共享一个索引、一个嵌入模型和相同的聊天模型；我们在两个规模（Qwen3.5 4B 和 9B）上测试了 150 个可回答问题和 150 个语料库外问题。无法回答的问题集被构建为硬性否定样本，每个答案均由来自未构建数据的群组的两名独立评分员进行评分，并采用自助法置信区间和精确的麦克尼玛检验。让管道在生成草稿之前先确定可回答性，可将评委评定的捏造率在 4B 时从 0.65 降低至 0.45，在 9B 时从 0.72 降低至 0.37，两者均具有统计显著性，同时可回答问题集的准确率得以保持（0.44 对比 0.43，0.47 对比 0.41），代价是拒绝回答 13% 的可回答问题，而非 3-4%。9B 的增益更大，因此模型规模影响的是减少的幅度，而不是是否存在减少。我们还阐明了为什么机制的选择至关重要。在硬性否定样本中，检索相似性不再能够区分可回答问题与不可回答问题，因此基于分数的弃权门控失效，而决策层面的承诺则不会失效。
+
+</details>
+
+---
+
+
+
+</details>
+
 <details><summary><b>2026-12-26 (14 papers)</b></summary>
 
 # arXiv Agent Papers - 2026-12-26
