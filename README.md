@@ -7,6 +7,7 @@
 ## 📚 论文索引
 
 <!-- PAPERS_INDEX_START -->
+- [2026-12-29](papers/2026-12-29.md) - 4 papers
 - [2026-12-26](papers/2026-12-26.md) - 14 papers
 - [2026-12-25](papers/2026-12-25.md) - 14 papers
 - [2026-12-24](papers/2026-12-24.md) - 30 papers
@@ -210,6 +211,84 @@
 ## Daily Papers
 
 <!-- PAPERS_CONTENT_START -->
+<details><summary><b>2026-12-29 (4 papers)</b></summary>
+
+# arXiv Video Papers - 2026-12-29
+
+**Paper Count**: 4
+
+---
+
+## 1. Human-Scene Graph: Agentic Body-Aware Spatial Reasoning / Human-Scene Graph: Agentic Body-Aware Spatial Reasoning
+
+**Date**: 2026-12-27 | **arXiv**: [2612.43410v1](http://arxiv.org/abs/2612.43410v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.43410v1)
+
+**Categories**: cs.CV, cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+AI-glasses assistants and robots must understand how articulated bodies relate to their surroundings over time. Existing work studies scene geometry and human motion largely in isolation. Their joint metric relationships over time remain insufficiently evaluated. We introduce Human-Scene QA 5K, the first benchmark for body-aware metric spatial reasoning from real long-term videos. It covers static geometry, dynamic body-scene relations, and specified geometric edits of people and objects. Reference answers come from ground-truth annotations, and predictions are scored deterministically with numerical tolerances rather than by an LLM judge. We propose Human-Scene Graph (HSG), a persistent metric memory of objects and articulated bodies that a frozen vision-language model (VLM) queries through geometric tools. HSG substantially improves every evaluated VLM without fine-tuning or adaptation, raising accuracy for GPT-5.6 Luna from 20.2% with frame retrieval to 30.0%. Compression keeps HSG compact as recording duration grows, while preserving most of its reasoning accuracy. Ground-truth ablations identify perception and object grounding as major performance bottlenecks. The benchmark establishes a testbed for metric human-scene reasoning, and HSG strengthens frozen VLMs' performance on it. The benchmark is available on https://mirapurkrabek.github.io/human-scene-graph/ .
+
+AI-glasses assistants and robots must understand how articulated bodies relate to their surroundings over time. Existing work studies scene geometry and human motion largely in isolation. Their joint metric relationships over time remain insufficiently evaluated. We introduce Human-Scene QA 5K, the first benchmark for body-aware metric spatial reasoning from real long-term videos. It covers static geometry, dynamic body-scene relations, and specified geometric edits of people and objects. Reference answers come from ground-truth annotations, and predictions are scored deterministically with numerical tolerances rather than by an LLM judge. We propose Human-Scene Graph (HSG), a persistent metric memory of objects and articulated bodies that a frozen vision-language model (VLM) queries through geometric tools. HSG substantially improves every evaluated VLM without fine-tuning or adaptation, raising accuracy for GPT-5.6 Luna from 20.2% with frame retrieval to 30.0%. Compression keeps HSG compact as recording duration grows, while preserving most of its reasoning accuracy. Ground-truth ablations identify perception and object grounding as major performance bottlenecks. The benchmark establishes a testbed for metric human-scene reasoning, and HSG strengthens frozen VLMs' performance on it. The benchmark is available on https://mirapurkrabek.github.io/human-scene-graph/ .
+
+</details>
+
+---
+
+## 2. ResKV-Tree: Residual KV-Caching Tree For Streaming Video Understanding / ResKV-Tree: Residual KV-Caching Tree For Streaming Video Understanding
+
+**Date**: 2026-12-27 | **arXiv**: [2612.43334v1](http://arxiv.org/abs/2612.43334v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.43334v1)
+
+**Categories**: cs.CV
+
+**Code**: https://github.com/qizhongtan/ResKV-Tree.
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Streaming video understanding requires storing historical evidence for questions that are unknown when frames arrive, making it essential to reduce memory redundancy while preserving potentially useful details. Existing methods rely on granularity-agnostic storage that compresses all evidence uniformly, making it difficult to preserve information at different granularities. To address this, we propose Residual KV-Caching Tree (ResKV-Tree), a hierarchical KV-caching structure for effective and efficient evidence retrieval. During the construction of ResKV-Tree, we select nodes to merge based on semantic similarity, temporal proximity, and evidence saliency, then apply KV non-maximum suppression (KV-NMS) to remove redundant KV pairs using key-based saliency estimation and value-based redundancy suppression. To form the hierarchical structure, we recursively promote salient KV pairs to parent nodes and keep residual ones in children. During question answering, best-first search is employed to explore hierarchical paths starting from the roots and efficiently retrieve relevant evidence at different granularities. Extensive evaluations on two streaming and three offline video understanding benchmarks demonstrate the superiority of ResKV-Tree over baselines and recent methods across three different backbones. Our code is available at https://github.com/qizhongtan/ResKV-Tree.
+
+Streaming video understanding requires storing historical evidence for questions that are unknown when frames arrive, making it essential to reduce memory redundancy while preserving potentially useful details. Existing methods rely on granularity-agnostic storage that compresses all evidence uniformly, making it difficult to preserve information at different granularities. To address this, we propose Residual KV-Caching Tree (ResKV-Tree), a hierarchical KV-caching structure for effective and efficient evidence retrieval. During the construction of ResKV-Tree, we select nodes to merge based on semantic similarity, temporal proximity, and evidence saliency, then apply KV non-maximum suppression (KV-NMS) to remove redundant KV pairs using key-based saliency estimation and value-based redundancy suppression. To form the hierarchical structure, we recursively promote salient KV pairs to parent nodes and keep residual ones in children. During question answering, best-first search is employed to explore hierarchical paths starting from the roots and efficiently retrieve relevant evidence at different granularities. Extensive evaluations on two streaming and three offline video understanding benchmarks demonstrate the superiority of ResKV-Tree over baselines and recent methods across three different backbones. Our code is available at https://github.com/qizhongtan/ResKV-Tree.
+
+</details>
+
+---
+
+## 3. TLK-Edit: Efficient Ultra-Resolution Video Editing Beyond Training Resolution / TLK-Edit: Efficient Ultra-Resolution Video Editing Beyond Training Resolution
+
+**Date**: 2026-12-26 | **arXiv**: [2612.43007v1](http://arxiv.org/abs/2612.43007v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.43007v1)
+
+**Categories**: cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Instruction-based video editing remains difficult to scale beyond training resolutions. High-resolution paired editing data are scarce, while directly applying existing editors to 4K videos incurs substantial computation and can degrade editing quality. We introduce TLK-Edit, a video editor that transfers editing capabilities learned at conventional resolutions to native 4K videos. Our design combines resolution-consistent local interactions with low-resolution editing guidance to support transfer beyond the training resolution. Built on a predominantly linear-attention diffusion transformer, TLK-Edit introduces a Transferable Locality Kernel (TLK). TLK constrains interactions within the target and with its aligned source to fixed spatiotemporal neighborhoods, keeping the per-token interaction range and attention cost constant across resolutions. To coordinate changes across the video, a shared-weight, two-pass procedure first generates a low-resolution edited preview and then uses it as global guidance for full-resolution editing. Trained only on 540p and 1080p editing pairs, TLK-Edit outperforms existing editors in editing quality on our native 4K benchmark, TLK-4K Bench. On a single NVIDIA B200 GPU, TLK-Edit edits a 49-frame 4K video in 111.87 seconds, achieving a 37.9x speedup over the full-attention Wan 2.2-5B baseline. Project page: https://ziyang1106.github.io/TLK-Edit/.
+
+Instruction-based video editing remains difficult to scale beyond training resolutions. High-resolution paired editing data are scarce, while directly applying existing editors to 4K videos incurs substantial computation and can degrade editing quality. We introduce TLK-Edit, a video editor that transfers editing capabilities learned at conventional resolutions to native 4K videos. Our design combines resolution-consistent local interactions with low-resolution editing guidance to support transfer beyond the training resolution. Built on a predominantly linear-attention diffusion transformer, TLK-Edit introduces a Transferable Locality Kernel (TLK). TLK constrains interactions within the target and with its aligned source to fixed spatiotemporal neighborhoods, keeping the per-token interaction range and attention cost constant across resolutions. To coordinate changes across the video, a shared-weight, two-pass procedure first generates a low-resolution edited preview and then uses it as global guidance for full-resolution editing. Trained only on 540p and 1080p editing pairs, TLK-Edit outperforms existing editors in editing quality on our native 4K benchmark, TLK-4K Bench. On a single NVIDIA B200 GPU, TLK-Edit edits a 49-frame 4K video in 111.87 seconds, achieving a 37.9x speedup over the full-attention Wan 2.2-5B baseline. Project page: https://ziyang1106.github.io/TLK-Edit/.
+
+</details>
+
+---
+
+## 4. HOIDirector: Unified Co-Generation of Motion and Videos for Hand-Object Interaction / HOIDirector: Unified Co-Generation of Motion and Videos for Hand-Object Interaction
+
+**Date**: 2026-12-26 | **arXiv**: [2612.42892v1](http://arxiv.org/abs/2612.42892v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.42892v1)
+
+**Categories**: cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Video diffusion models synthesize complex and visually-compelling dynamical scenes, but extending their capabilities beyond pixels requires generating explicit motion that faithfully matches the video. Such co-generation could power animation engines and provide structured demonstrations for embodied AI. In particular, generation of dexterous manipulations could resolve the data scarcity problem in Human-Object Interaction (HOI), yet the alignment between generated actions and their visual appearance remains challenging. To this end, we introduce HOIDirector, a framework that learns a joint representation of videos, 3D hand motion, and 2D trajectories of manipulated objects within a pretrained video diffusion transformer. These complementary modalities describe the visual context, hand articulation, and visible effects of an interaction. To learn their correspondences, we introduce a dedicated cross-modal attention head that associates hand and object tokens with their corresponding video regions. We further introduce conditional RoPE biasing, and augment action tokens with positional encodings of corresponding video patches. Together, these mechanisms encourage cross-modal alignment during joint and conditional generation. Experiments show that HOIDirector reliably generates all three modalities, outperforms evaluated baselines in both conditional and joint generation, and achieves the best alignment between videos and 3D hand motion. Code and models will be open-sourced.
+
+Video diffusion models synthesize complex and visually-compelling dynamical scenes, but extending their capabilities beyond pixels requires generating explicit motion that faithfully matches the video. Such co-generation could power animation engines and provide structured demonstrations for embodied AI. In particular, generation of dexterous manipulations could resolve the data scarcity problem in Human-Object Interaction (HOI), yet the alignment between generated actions and their visual appearance remains challenging. To this end, we introduce HOIDirector, a framework that learns a joint representation of videos, 3D hand motion, and 2D trajectories of manipulated objects within a pretrained video diffusion transformer. These complementary modalities describe the visual context, hand articulation, and visible effects of an interaction. To learn their correspondences, we introduce a dedicated cross-modal attention head that associates hand and object tokens with their corresponding video regions. We further introduce conditional RoPE biasing, and augment action tokens with positional encodings of corresponding video patches. Together, these mechanisms encourage cross-modal alignment during joint and conditional generation. Experiments show that HOIDirector reliably generates all three modalities, outperforms evaluated baselines in both conditional and joint generation, and achieves the best alignment between videos and 3D hand motion. Code and models will be open-sourced.
+
+</details>
+
+---
+
+
+
+</details>
+
 <details><summary><b>2026-12-26 (14 papers)</b></summary>
 
 # arXiv Video Papers - 2026-12-26
