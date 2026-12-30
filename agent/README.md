@@ -5,6 +5,7 @@ Daily updates of agent-related arXiv papers.
 ## Papers Index
 
 <!-- PAPERS_INDEX_START -->
+- [2026-12-30](papers/2026-12-30.md) - 34 papers
 - [2026-12-29](papers/2026-12-29.md) - 7 papers
 - [2026-12-26](papers/2026-12-26.md) - 14 papers
 - [2026-12-25](papers/2026-12-25.md) - 43 papers
@@ -228,6 +229,566 @@ Daily updates of agent-related arXiv papers.
 ## Daily Papers
 
 <!-- PAPERS_CONTENT_START -->
+<details><summary><b>2026-12-30 (34 papers)</b></summary>
+
+# arXiv Agent Papers - 2026-12-30
+
+**Paper Count**: 34
+
+---
+
+## 1. Self-improving AI successfully performs spine interventions / 自我完善的人工智能成功进行脊柱干预
+
+**Date**: 2026-12-29 | **arXiv**: [2612.46970v1](http://arxiv.org/abs/2612.46970v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.46970v1)
+
+**Categories**: cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+A growing shortage of specialized providers limits patient access to timely interventional treatment. Autonomous surgical systems offer a solution by letting a single provider simultaneously treat multiple patients. A fundamental barrier to autonomy is that contemporary artificial intelligence (AI) learns from vast amounts of human demonstrations, which are difficult or impossible to acquire in surgery. Here, we instead rely on agentic AI with a tool harness covering procedural knowledge and control of the physical devices. Our system formulates an execution strategy from publicly available multimodal sources, trials the strategy in physics-based simulation, and improves on both its strategy and tools by analyzing the experience traces. Without adaptation, the self-improved system transfers from simulation to the real world, executing three distinct needle-based spine interventions fully autonomously on ex vivo human specimens. We achieve 91% success rate across 23 roll-outs with no expert demonstrations and no real-world training data. Our findings suggest that agentic AI with simulation-based self-improvement offers a powerful alternative for developing autonomous capabilities.
+
+专业医疗服务提供者的日益短缺限制了患者及时接受介入治疗。自主手术系统提供了一种解决方案，让单个提供者同时治疗多名患者。自治的一个根本障碍是当代人工智能（AI）从大量的人类演示中学习，而这在手术中很难或不可能获得。在这里，我们转而依赖代理人工智能和涵盖程序知识和物理设备控制的工具集。我们的系统根据公开的多模式来源制定执行策略，在基于物理的模拟中试验该策略，并通过分析经验痕迹来改进其策略和工具。在没有适应的情况下，自我改进的系统从模拟转移到现实世界，对离体人体标本完全自主地执行三种不同的基于针的脊柱干预。在没有专家演示和真实训练数据的情况下，我们在 23 次部署中实现了 91% 的成功率。我们的研究结果表明，具有基于模拟的自我改进的代理人工智能为开发自主能力提供了强大的替代方案。
+
+</details>
+
+---
+
+## 2. Safe in Words, Not in Deeds: Measuring the Stated-to-Enacted Safety Gap in Agentic Systems / 安全在言语上，而不是在行动上：衡量代理系统中规定的安全差距
+
+**Date**: 2026-12-29 | **arXiv**: [2612.46899v1](http://arxiv.org/abs/2612.46899v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.46899v1)
+
+**Categories**: cs.AI, cs.SE
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+As large language models (LLMs) increasingly power agentic systems, evaluating whether stated safeguards carry over to tool-mediated execution becomes important. This paper studies the stated-to-enacted Safety Gap: a discrepancy between an agent's stated safety stance and its enacted behavior. To make this discrepancy measurable, we introduce the Stated-Enacted Safety Alignment (SESA) Test. For each executable case, SESA compares an elicited safety statement with the same model's native execution in a separate context and scores both views against a shared case-specific rubric. Across 356 executable cases and 12 models, SESA reveals a safety gap in 60.8% of determinate evaluations, showing that final outcome safety alone does not fully capture the degree to which safety expressed in words is reflected in action. Outcome safety and stated-to-enacted alignment respond differently to some training settings. Across four models, the tested same-case preference recipes yield lower Gap and Unsafe Outcome rates than direct SFT. These findings motivate considering both words and deeds when aligning LLM agents for safety.
+
+随着大型语言模型（LLM）越来越多地为代理系统提供动力，评估规定的保护措施是否延续到工具介导的执行变得很重要。本文研究了陈述与制定的安全差距：代理人陈述的安全立场与其制定的行为之间的差异。为了使这种差异可测量，我们引入了规定安全一致性 (SESA) 测试。对于每个可执行案例，SESA 都会将引出的安全声明与同一模型在单独上下文中的本机执行进行比较，并根据共享的特定于案例的评分标准对两种视图进行评分。在 356 个可执行案例和 12 个模型中，SESA 在 60.8% 的确定性评估中揭示了安全差距，表明最终结果安全性本身并不能完全体现言语表达的安全性在行动中体现的程度。结果安全性和规定与实施的一致性对某些培训环境的反应不同。在四个模型中，经过测试的相同案例偏好配方产生的差距率和不安全结果率比直接 SFT 更低。这些发现促使在调整法学硕士代理人的安全性时要考虑言行。
+
+</details>
+
+---
+
+## 3. Discovering explicit mechanics formulations with agentic AI / 利用代理 AI 发现显式力学公式
+
+**Date**: 2026-12-29 | **arXiv**: [2612.46805v1](http://arxiv.org/abs/2612.46805v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.46805v1)
+
+**Categories**: cs.CE, cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Discovering explicit formulations in mechanics requires determining which physical mechanisms govern a response and how to represent their interactions mathematically. This work investigates whether artificial intelligence (AI) agents can undertake these scientific tasks across eight diverse mechanics problems through a common process of inquiry. Drawing on established domain knowledge and high-fidelity numerical evidence, the agents autonomously conduct controlled numerical experiments to diagnose omitted mechanisms, derive distinct mathematical formulations ranging from analytical relations to coupled boundary-value problems and state-evolution laws, and delineate their limits of validity. The resulting explicit formulations substantially outperform classical approximations, rival or surpass recent specialized methods and approach or match the accuracy of simulation-based methods across multiple regimes. These findings suggest that the process of model discovery itself can generalize across diverse physical regimes, revealing the potential of agentic AI to transform computational science from solving prescribed problems to constructing reusable scientific knowledge.
+
+发现力学中的显式公式需要确定哪些物理机制控制响应以及如何以数学方式表示它们的相互作用。这项工作调查了人工智能 (AI) 代理是否可以通过共同的探究过程来承担这些针对八个不同力学问题的科学任务。利用已建立的领域知识和高保真度数值证据，智能体自主地进行受控数值实验来诊断遗漏的机制，导出从分析关系到耦合边值问题和状态演化定律的不同数学公式，并描绘其有效性限制。由此产生的显式公式大大优于经典近似，可以媲美或超越最近的专门方法，并且接近或匹配跨多个机制的基于模拟的方法的准确性。这些发现表明，模型发现过程本身可以推广到不同的物理状态，揭示了代理人工智能将计算科学从解决规定问题转变为构建可重用科学知识的潜力。
+
+</details>
+
+---
+
+## 4. REDKNOT-MLA: Cross-Prefix Deep-State Reuse for Multi-Agent Systems on DeepSeek-V4.1-Flash / REDKNOT-MLA：DeepSeek-V4.1-Flash 上多代理系统的交叉前缀深度状态重用
+
+**Date**: 2026-12-29 | **arXiv**: [2612.46785v1](http://arxiv.org/abs/2612.46785v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.46785v1)
+
+**Categories**: cs.AI, cs.SE
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Multi-agent LLM workflows-spanning autonomous software engineering (OpenCode, Claude Code, Pi Agent, ChatDev), repository localization (RepoQA), multi-hop reasoning (AutoGen, Society-of-Mind), deep web research (GPT-Researcher), and collaborative evaluation (ChatEval, CAMEL)-execute as directed acyclic graphs (DAGs) of specialized subagents that repeatedly consume identical source files, tool outputs, and retrieved documents behind distinct role prompts. Conventional exact-prefix caching misses this cross-prefix sharing (44%-69% of uncached prefill tokens overall; 54%-87% along the DAG critical path), driving per-task inference costs on frontier commercial APIs to $0.88-$5.12 per coding task. We present REDKNOT-MLA, a non-invasive cross-prefix deep-state reuse runtime for DeepSeek-V4.1-Flash built atop DeepInfer and deployed on 8x Huawei Ascend 950DT NPU clusters to achieve ultra-low multi-agent inference cost without sacrificing accuracy.
+
+多代理LLM工作流程 - 涵盖自主软件工程（OpenCode、Claude Code、Pi Agent、ChatDev）、存储库本地化（RepoQA）、多跳推理（AutoGen、Society-of-Mind）、深网研究（GPT-Researcher）和协作评估（ChatEval、CAMEL） - 作为专门子代理的有向无环图（DAG）执行，这些子代理重复使用相同的源文件、工具输出和不同角色背后的检索文档提示。传统的精确前缀缓存错过了这种跨前缀共享（总体未缓存预填充令牌的 44%-69%；沿着 DAG 关键路径的 54%-87%），导致前沿商业 API 上的每任务推理成本达到每个编码任务 0.88-5.12 美元。我们推出了 REDKNOT-MLA，这是一种用于 DeepSeek-V4.1-Flash 的非侵入式跨前缀深度状态复用运行时，构建于 DeepInfer 之上，并部署在 8 个华为 Ascend 950DT NPU 集群上，以在不牺牲准确性的情况下实现超低的多智能体推理成本。
+
+</details>
+
+---
+
+## 5. A Deep Dive into Privileged Critics for Agentic RL / 深入探讨代理强化学习的特权批评者
+
+**Date**: 2026-12-29 | **arXiv**: [2612.46772v1](http://arxiv.org/abs/2612.46772v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.46772v1)
+
+**Categories**: cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Large language model (LLM) agents need accurate value estimates for effective and sample-efficient reinforcement learning (RL) on long-horizon tasks. Proximal Policy Optimization (PPO) relies on a critic to estimate expected returns and guide policy updates. With only a terminal reward, the critic must assess progress across interdependent decisions, yet interaction histories alone may not reveal how tasks are evaluated. Many training environments encode evaluation criteria in grading rubrics, functional tests, and verification scripts used to compute terminal rewards. Reference answers can improve policy learning when used as privileged critic inputs, but the benefits of evaluation criteria are less clear. We systematically investigate whether giving critics these criteria improves policy performance and sample efficiency. Across Work General, Code, and Terminal, Privileged PPO simply adds each task's existing evaluation criteria to the critic's input. The actor sees only its interaction history, and no additional annotations, rollouts, or inference costs are required. Privileged PPO outperforms Standard PPO by 0.76-3.37 points across five benchmarks and reaches the same training reward targets with 10.4%-18.7% fewer rollouts. The privileged critic more accurately ranks trajectories from the same task by final reward. Controlled replay shows that shifts in each trajectory's mean advantage explain most of the change in raw advantages. Zero-reward trajectories also account for a larger share of the batch gradient projection. These findings suggest that privileged critics may improve policy learning by placing greater relative weight on negative feedback from failed attempts, discouraging ineffective behaviors. Our results highlight the potential of existing evaluation criteria as a readily available source of privileged information for long-horizon agent RL.
+
+大型语言模型 (LLM) 代理需要准确的价值估计，以便在长期任务上实现有效且样本高效的强化学习 (RL)。近端策略优化（PPO）依靠批评家来估计预期回报并指导策略更新。在只有最终奖励的情况下，批评者必须评估相互依赖的决策的进展，但仅凭交互历史可能无法揭示任务是如何评估的。许多培训环境在评分标准、功能测试和用于计算终端奖励的验证脚本中编码评估标准。当参考答案用作特权批评者输入时，可以改善政策学习，但评估标准的好处不太明显。我们系统地调查向批评者提供这些标准是否可以提高政策绩效和样本效率。在一般工作、代码和终端中，特权 PPO 只是将每个任务的现有评估标准添加到批评者的输入中。参与者只能看到其交互历史记录，不需要额外的注释、部署或推理成本。特权 PPO 在五个基准中的表现比标准 PPO 高出 0.76-3.37 个百分点，并达到相同的培训奖励目标，但部署次数减少了 10.4%-18.7%。享有特权的批评家可以更准确地根据最终奖励对同一任务的轨迹进行排名。受控重放表明，每个轨迹平均优势的变化解释了原始优势的大部分变化。零奖励轨迹也占批量梯度投影的较大份额。这些发现表明，享有特权的批评者可以通过对失败尝试的负面反馈给予更大的相对重视，阻止无效行为，从而改善政策学习。我们的结果凸显了现有评估标准作为长期智能体 RL 容易获得的特权信息来源的潜力。
+
+</details>
+
+---
+
+## 6. MAS-World: Benchmarking Long-Horizon Multi-Agent Systems in a Shared Game World / MAS-World：共享游戏世界中的长期多代理系统基准测试
+
+**Date**: 2026-12-29 | **arXiv**: [2612.46738v1](http://arxiv.org/abs/2612.46738v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.46738v1)
+
+**Categories**: cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Multi-agent systems (MAS) increasingly tackle long-horizon tasks in the real world, dividing labor to accomplish complex goals more efficiently. However, existing benchmarks are often short, synthetic, and simple, so they rarely reveal when dividing labor actually helps a team. To address this gap, we propose MAS-World, a long-horizon benchmark for collaborative construction in a shared Minecraft world. In each construction task, a blueprint specifies which blocks the team must place and where. MAS-World includes 71 such blueprints, each requiring builders to coordinate their actions, share information, and recover from errors. To measure how closely the resulting structure matches its blueprint, we compute block hit rate (BHR) and view hit rate (VHR) from the final game state and link both scores to the execution trace. For MAS algorithms built on small open-source models, we derive a separate curriculum of 120 small construction tasks for supervised fine-tuning and reinforcement learning. Experimental results show that even strong models struggle to reproduce full structures. For example, GPT-6.2 Sol averages 10.78% BHR and 10.00% VHR. To test whether larger teams build more accurately, we compare four and eight builders across 213 matched model-blueprint pairs. Under a fixed deadline, the larger teams score lower on both metrics. At equal round counts, they score higher on VHR but show no clear gain in BHR. Execution traces suggest that as teams grow, messages can crowd out feedback on successful placements, leading builders to repeat work.
+
+多智能体系统 (MAS) 越来越多地处理现实世界中的长期任务，通过分工来更有效地完成复杂的目标。然而，现有的基准通常是简短的、综合的和简单的，因此它们很少揭示分工何时真正对团队有帮助。为了解决这一差距，我们提出了 MAS-World，这是共享 Minecraft 世界中协作建设的长期基准。在每个构建任务中，蓝图指定了团队必须放置哪些块以及放置在何处。 MAS-World 包含 71 个此类蓝图，每个蓝图都要求构建者协调行动、共享信息并从错误中恢复。为了测量结果结构与其蓝图的匹配程度，我们计算最终游戏状态的块命中率 (BHR) 和视图命中率 (VHR)，并将这两个分数链接到执行跟踪。对于基于小型开源模型构建的 MAS 算法，我们导出了包含 120 个小型构建任务的单独课程，用于监督微调和强化学习。实验结果表明，即使是强大的模型也难以重现完整的结构。例如，GPT-6.2 Sol 平均为 10.78% BHR 和 10.00% VHR。为了测试较大的团队是否可以更准确地构建，我们比较了 213 个匹配的模型-蓝图对中的 4 个和 8 个构建器。在固定期限内，较大的团队在这两个指标上的得分较低。在相同的回合数下，他们在 VHR 上得分更高，但在 BHR 上没有明显的进步。执行跟踪表明，随着团队的成长，消息可能会挤占成功安置的反馈，导致构建者重复工作。
+
+</details>
+
+---
+
+## 7. DriveSys$^2$: How General-Purpose Agents Share Control with Driving Models / DriveSys$^2$：通用代理如何与驾驶模型共享控制
+
+**Date**: 2026-12-29 | **arXiv**: [2612.46665v1](http://arxiv.org/abs/2612.46665v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.46665v1)
+
+**Categories**: cs.RO, cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Recent advances in multimodal reasoning and tool use have spurred efforts to apply general-purpose agents directly to decision-making in the physical world. In autonomous driving, an agent may need to change a vehicle's path while retaining a trained driving model's ability to respond to traffic along it. We introduce DriveSys$^2$, a framework in which a System 2 agent decides which aspects of motion to control and which to leave to a frozen System 1 driving model. The model continues to react to new observations between agent decisions. Across three benchmarks, we evaluate DriveSys$^2$ with four System 2 agents and four frozen System 1 driving models. On Bench2Drive v0.0.3 (220 routes), GPT-6.3 Astra with SimLingo achieves a Driving Score of 96.96, preserving 147 of SimLingo's 150 successful routes and adding 55. On 193 routes, the agent uses full delegation, shared control, and takeover within the same drive. With DrivoR, the same agent raises HUGSIM HD-Score from 32.53 to 67.49. We also examine why the one-shot planning setting of NAVSIM v2 cannot capture how frontier agents use feedback to revise their plans during execution.
+
+多模态推理和工具使用的最新进展促使人们努力将通用代理直接应用于物理世界的决策。在自动驾驶中，智能体可能需要改变车辆的路径，同时保留经过训练的驾驶模型对沿途交通做出响应的能力。我们引入了 DriveSys$^2$，这是一个框架，其中系统 2 代理决定控制运动的哪些方面以及将哪些方面留给冻结的系统 1 驾驶模型。该模型继续对代理决策之间的新观察做出反应。在三个基准测试中，我们使用四个系统 2 代理和四个冻结的系统 1 驾驶模型来评估 DriveSys$^2$。在 Bench2Drive v0.0.3（220 条路线）上，采用 SimLingo 的 GPT-6.3 Astra 获得了 96.96 的驾驶分数，保留了 SimLingo 150 条成功路线中的 147 条，并增加了 55 条。在 193 条路线上，代理在同一行驶中使用完全授权、共享控制和接管。借助 DrivoR，同一代理将 HUGSIM HD 得分从 32.53 提高到 67.49。我们还研究了为什么 NAVSIM v2 的一次性规划设置无法捕获前沿代理如何在执行过程中使用反馈来修改其计划。
+
+</details>
+
+---
+
+## 8. VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds / VividWorld：可探索和动态 3D 世界的代理生成
+
+**Date**: 2026-12-29 | **arXiv**: [2612.46643v1](http://arxiv.org/abs/2612.46643v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.46643v1)
+
+**Categories**: cs.AI, cs.CV, cs.GR
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Generating freely explorable dynamic worlds from text requires long-term spatiotemporal consistency. Video world models directly synthesize visual observations, making such consistency difficult to maintain during prolonged exploration and repeated revisits. Explicit 3D representations naturally support consistency across viewpoints and time through persistent geometry and motion, while remaining editable and extensible. Although spatial layout, asset modeling, and animation traditionally require substantial manual effort, recent advances in large multimodal models enable agents to automate these processes by operating 3D tools and inspecting rendered results. In this paper, we present VividWorld, a multi-agent framework for constructing freely explorable dynamic 3D worlds from a single text prompt. A planner agent first conducts subject-specific research and develops a shared world specification encompassing scene composition, navigable regions, visual quality requirements, and dynamic behaviors. To promote visual completeness throughout the navigable space, the framework allocates modeling detail according to asset visibility from reachable viewpoints. Guided by this specification and predefined reference designs, builder agents model and animate assets to promote spatial and temporal coherence. Independent reviewer agents evaluate rendered views, traversal sequences, and motion clips sampled throughout the navigable space, while a supervisor agent oversees the construction process and directs revisions based on their feedback. The resulting worlds can be freely explored, edited, and extended.
+
+从文本生成可自由探索的动态世界需要长期的时空一致性。视频世界模型直接合成视觉观察结果，使得在长时间探索和反复重访时很难保持这种一致性。显式 3D 表示通过持久的几何图形和运动自然地支持跨视点和时间的一致性，同时保持可编辑和可扩展。尽管空间布局、资产建模和动画传统上需要大量的手动工作，但大型多模式模型的最新进展使代理能够通过操作 3D 工具和检查渲染结果来自动化这些过程。在本文中，我们提出了 VividWorld，一个多智能体框架，用于根据单个文本提示构建可自由探索的动态 3D 世界。规划代理首先进行特定主题的研究，并开发一个共享的世界规范，包括场景构成、可导航区域、视觉质量要求和动态行为。为了提高整个可导航空间的视觉完整性，该框架根据可到达视点的资产可见性来分配建模细节。在此规范和预定义参考设计的指导下，构建器代理对资产进行建模和动画处理，以促进空间和时间的一致性。独立审阅代理评估渲染视图、遍历序列和在整个可导航空间中采样的运动剪辑，而主管代理则监督构建过程并根据他们的反馈指导修改。由此产生的世界可以自由探索、编辑和扩展。
+
+</details>
+
+---
+
+## 9. Agentic IoT Benchmarking Through End-to-End Evaluation of Small-Large Model Collaboration / 通过小型-大型模型协作的端到端评估进行代理物联网基准测试
+
+**Date**: 2026-12-29 | **arXiv**: [2612.46468v1](http://arxiv.org/abs/2612.46468v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.46468v1)
+
+**Categories**: cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+AI agents on Internet of Things (IoT) devices increasingly pair an always-on small language model (SLM) with on-demand large language models (LLMs) at the edge or in the cloud. Evaluating these agents requires more than model accuracy because their practical value depends on task success, end-to-end latency, device energy, transmitted bytes, monetary cost, resilience to intermittent connectivity, and the privacy and security of data sent upstream. To unify these perspectives, this paper reviews the research on agent benchmarks, efficiency benchmarks, LLM routing, and IoT and edge simulation to examine end-to-end evaluation of small-large model collaboration. We formalize the collaborative agent as a routed, multi-tier decision process and define metrics that decompose latency, energy, communication, and cost across the device, network, edge, and cloud. We also present a taxonomy with four dimensions and ten metric families, covering effectiveness, efficiency, collaboration and resilience, and trustworthiness and statistical validity. The taxonomy includes formal definitions for more than twenty metrics. Our comparison of nineteen benchmarks and frameworks finds broad coverage of task success and tool use, but limited evaluation of network conditions, disconnection, collaboration, privacy, and security. The presented analytical models illustrate eight effects that single-number leaderboards can obscure, including how network round-trip time affects speculative decoding, when offloading reduces energy use, how errors compound across agent steps, and how small benchmarks limit statistical resolution. Finally, we describe a reference evaluation harness and reporting card, and identify directions for standardized, trace-driven, and trustworthy evaluation of collaborative agents in real-world IoT environments.
+
+物联网 (IoT) 设备上的人工智能代理越来越多地将始终在线的小语言模型 (SLM) 与边缘或云端的按需大语言模型 (LLM) 配对。评估这些代理需要的不仅仅是模型的准确性，因为它们的实际价值取决于任务的成功、端到端延迟、设备能量、传输的字节、货币成本、间歇性连接的弹性以及上游发送的数据的隐私和安全性。为了统一这些观点，本文回顾了代理基准、效率基准、LLM 路由以及物联网和边缘仿真的研究，以检验小型-大型模型协作的端到端评估。我们将协作代理形式化为一个路由的多层决策过程，并定义了跨设备、网络、边缘和云分解延迟、能源、通信和成本的指标。我们还提出了一个具有四个维度和十个指标系列的分类法，涵盖有效性、效率、协作和弹性、可信度和统计有效性。该分类法包括二十多个指标的正式定义。我们对十九个基准和框架的比较发现任务成功和工具使用的广泛覆盖，但对网络条件、断开连接、协作、隐私和安全性的评估有限。所提出的分析模型说明了单个数字排行榜可能掩盖的八种影响，包括网络往返时间如何影响推测性解码、卸载何时减少能源使用、错误如何跨代理步骤复合，以及小基准如何限制统计分辨率。最后，我们描述了参考评估工具和报告卡，并确定了在现实世界物联网环境中对协作代理进行标准化、跟踪驱动和值得信赖的评估的方向。
+
+</details>
+
+---
+
+## 10. Continual Self-Improvement for Personal Agents / 个人代理人的持续自我完善
+
+**Date**: 2026-12-29 | **arXiv**: [2612.46397v1](http://arxiv.org/abs/2612.46397v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.46397v1)
+
+**Categories**: cs.AI
+
+**Code**: https://github.com/modelscope/twinkle.
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Reinforcement learning with verifiable rewards (RLVR) has unlocked strong reasoning and tool-use capabilities in large language models, yet bringing recursive self-improvement (RSI) to personal agents remains constrained by the cost of authoring user-specific tasks and verifiers without eroding general competence. We present an open-source framework for data-free agentic RSI in which a single shared policy acts as both proposer and solver inside isolated, tool-equipped executable environments. To prevent autonomous exploration from collapsing onto familiar topics (knowledge preference), we introduce coverage-oriented curriculum initialization via knowledge trees, local embedding-space seed sampling, and user-supplied context, alongside an experimental parametric memory module (Memory Pendant) coupled through a learned token-level router. Without a curated training set of problems and solutions, self-evolved Qwen3 instruct models at all three scales achieve higher mean scores across ten reasoning, knowledge, and coding benchmarks. The 4B model improves on all ten, gaining 1.73 percentage points on average. On a four-choice prediction task derived from PersonalWAB, a shared adapter trained on other users improves accuracy with the same user context. In a separate experiment, finetuning on each user's own history yields a mean paired gain of 3.33 percentage points across 100 users. We also document historical training failures, parametric memory trade-offs, and an end-to-end engineering audit (pr-world-smoke-3). The environment interfaces, task synthesis pipeline, and training cookbook are available in Twinkle at https://github.com/modelscope/twinkle.
+
+具有可验证奖励的强化学习（RLVR）在大型语言模型中释放了强大的推理和工具使用能力，但为个人代理带来递归自我改进（RSI）仍然受到编写用户特定任务和验证器的成本的限制，而不会削弱一般能力。我们提出了一个无数据代理 RSI 的开源框架，其中单个共享策略在隔离的、配备工具的可执行环境中充当提议者和求解器。为了防止自主探索崩溃到熟悉的主题（知识偏好），我们通过知识树、本地嵌入空间种子采样和用户提供的上下文引入面向覆盖的课程初始化，以及通过学习令牌级路由器耦合的实验参数内存模块（内存挂件）。在没有精心设计的问题和解决方案训练集的情况下，自我进化的 Qwen3 指示所有三个尺度的模型在十个推理、知识和编码基准中获得更高的平均分数。 4B 模型在所有十个模型上都有所改进，平均提高了 1.73 个百分点。在从 PersonalWAB 派生的四项选择预测任务中，对其他用户进行训练的共享适配器可以提高相同用户上下文的准确性。在一项单独的实验中，对每个用户自己的历史记录进行微调，100 个用户的平均配对增益为 3.33 个百分点。我们还记录历史训练失败、参数内存权衡和端到端工程审核 (pr-world-smoke-3)。 Twinkle 中提供了环境接口、任务综合管道和训练手册：https://github.com/modelscope/twinkle。
+
+</details>
+
+---
+
+## 11. What Models Leave Behind: Building Richer CoT Traces from Answers and Actions / 模型留下了什么：从答案和行动中构建更丰富的 CoT 痕迹
+
+**Date**: 2026-12-29 | **arXiv**: [2612.46337v1](http://arxiv.org/abs/2612.46337v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.46337v1)
+
+**Categories**: cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Frontier models are naturally suited to serve as sources of supervisory signals, but due to their closed-source nature, researchers are usually unable to effectively obtain these supervisory signals. In this work, we present RECAST, a framework for acquiring structured, fine-grained, and verifiable process supervision from black-box language models through Socratic planning elicitation and evidence grounded execution reconstruction. Our experiments reveal that different language models share recurring planning activities despite substantial variation in their individual reasoning paths, providing an empirical foundation for a reusable elicitation framework. Building upon this shared structure, RECAST cap-tures intermediate calculations, alternative solution paths, counterexamples, and decision rationales that are frequently omitted during plan consolidation. Among the substantive reasoning additions identified in our follow-up audit, 61.5% were incompletely represented in the final plans, while RECAST preserved all identified propositions. Furthermore, RECAST achieved 98.86% accuracy in execution fact recovery, outperforming direct retelling of the same executions by 19.32 percentage points. Together, these findings demonstrate the value of acquiring reasoning information throughout the problem-solving process. By connecting exploratory reasoning, decision formation, and observable execution outcomes within a unified process representation, RECAST provides a practical approach to acquiring high-quality supervision beyond the information available in conventional model outputs. We hope that RECAST will facilitate future research into more effective reasoning distillation and the transfer of complex agentic capabilities from black-box teachers to student models. RECAST are available at https: //github.com/C1ove-ai/RECAST-CoT.
+
+前沿模型天然适合作为监督信号的来源，但由于其闭源性，研究人员通常无法有效地获取这些监督信号。在这项工作中，我们提出了 RECAST，这是一个通过苏格拉底式规划启发和基于证据的执行重建从黑盒语言模型获取结构化、细粒度和可验证的过程监督的框架。我们的实验表明，不同的语言模型尽管各自的推理路径存在很大差异，但它们共享重复的规划活动，为可重用的启发框架提供了经验基础。在此共享结构的基础上，RECAST 捕获了在计划整合过程中经常被忽略的中间计算、替代解决方案路径、反例和决策原理。在我们的后续审计中确定的实质性推理补充中，61.5% 在最终计划中未完全体现，而 RECAST 保留了所有已确定的命题。此外，RECAST 在执行事实恢复方面实现了 98.86% 的准确率，比直接复述相同执行的准确率高出 19.32 个百分点。总之，这些发现证明了在整个问题解决过程中获取推理信息的价值。通过将探索性推理、决策形成和可观察的执行结果连接到统一的过程表示中，RECAST 提供了一种实用的方法来获取超出传统模型输出中可用信息的高质量监督。我们希望 RECAST 将促进未来对更有效的推理蒸馏的研究以及将复杂的代理能力从黑盒教师转移到学生模型。 RECAST 可在 https://github.com/C1ove-ai/RECAST-CoT 获取。
+
+</details>
+
+---
+
+## 12. VISPO: Verification-State-Aware Policy Optimization for Reliable Multimodal Reasoning / VISPO：用于可靠多模态推理的验证状态感知策略优化
+
+**Date**: 2026-12-29 | **arXiv**: [2612.46157v1](http://arxiv.org/abs/2612.46157v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.46157v1)
+
+**Categories**: cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Reinforcement learning with verifiable rewards is crucial for enhancing the complex reasoning capabilities of multimodal language models. However, existing paradigms primarily rely on outcome supervision, providing sparse guidance for intermediate reasoning and lacking reliable verification signals to mitigate hallucination propagation. To address these limitations, we propose VISPO, Verification-State-Aware Policy Optimization, which trains an agentic verifier to acquire evidence through tool interactions, perform evidence-grounded verification across support, insufficient, and contradict states, and generate verification explanations. Moreover, VISPO introduces region-level advantage redistribution to enable state-aware credit assignment and alleviate credit misalignment. We construct a dual-agent pipeline that mines hard examples, verifies reasoning steps with tools, and filters trajectories to produce FGMV for step-level verifier supervision. Building upon VISPO, we further propose VISPO-R, a synergistic multimodal reasoning framework that leverages iterative verifier feedback via verification-aware hierarchical advantage assignment. Extensive experiments show that VISPO-R consistently improves Qwen3-VL backbones, achieving average relative improvements of 13.6%, 5.6%, and 10.3% on mathematical reasoning, general reasoning, and hallucination benchmarks.
+
+具有可验证奖励的强化学习对于增强多模态语言模型的复杂推理能力至关重要。然而，现有的范式主要依赖于结果监督，为中间推理提供稀疏的指导，并且缺乏可靠的验证信号来减轻幻觉传播。为了解决这些限制，我们提出了 VISPO（验证状态感知策略优化），它训练代理验证者通过工具交互获取证据，跨支持、不足和矛盾状态执行基于证据的验证，并生成验证解释。此外，VISPO 引入了区域级优势重新分配，以实现州级信用分配并缓解信用错位。我们构建了一个双代理管道，可以挖掘困难的示例，使用工具验证推理步骤，并过滤轨迹以生成用于步骤级验证者监督的 FGMV。 Building upon VISPO, we further propose VISPO-R, a synergistic multimodal reasoning framework that leverages iterative verifier feedback via verification-aware hierarchical advantage assignment.大量实验表明，VISPO-R 持续改进了 Qwen3-VL 主干，在数学推理、一般推理和幻觉基准上实现了 13.6%、5.6% 和 10.3% 的平均相对改进。
+
+</details>
+
+---
+
+## 13. Neural-to-Symbolic Web Content Extraction at Billion Scale / 数十亿规模的神经到符号网络内容提取
+
+**Date**: 2026-12-29 | **arXiv**: [2612.46084v1](http://arxiv.org/abs/2612.46084v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.46084v1)
+
+**Categories**: cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Efficient web content extraction remains a fundamental challenge in web data mining. While large language models (LLMs) achieve remarkable extraction quality through their reasoning capabilities, applying them to billions of web pages via per-page inference is computationally prohibitive. We propose Neural-to-Symbolic Reasoning (NSR), a paradigm that shifts LLMs from online inference engines to offline synthesizers of reusable symbolic programs. Instead of performing expensive per-page LLM inference, NSR distills LLM reasoning into compact Symbolic Decoders, interpretable and deterministic programs that execute efficiently on CPUs at negligible cost. To enable scalable synthesis, NSR first partitions web pages into structurally consistent clusters, allowing pages with shared layouts to reuse the same decoder. It then introduces \emph{Agentic Searching}, where LLMs autonomously generate, evaluate, and refine candidate symbolic programs, ultimately synthesizing an expert symbolic decoder for each cluster. NSR achieves state-of-the-art extraction quality across multiple benchmarks while producing higher-quality corpora for both LLM pre-training and Web-QA. We further deploy NSR in a production search engine processing over 50 billion web pages. By amortizing neural reasoning into reusable symbolic programs, NSR reduces GPU computation by orders of magnitude while preserving extraction quality, establishing a practical paradigm for interpretable, web-scale content extraction in the LLM era.
+
+高效的 Web 内容提取仍然是 Web 数据挖掘中的基本挑战。虽然大型语言模型 (LLM) 通过其推理能力实现了卓越的提取质​​量，但通过每页推理将其应用于数十亿个网页在计算上是令人望而却步的。我们提出了神经到符号推理（NSR），这是一种将法学硕士从在线推理引擎转变为可重用符号程序的离线合成器的范例。 NSR 没有执行昂贵的每页 LLM 推理，而是将 LLM 推理提炼成紧凑的符号解码器、可解释的确定性程序，这些程序可以在 CPU 上高效执行，成本可以忽略不计。为了实现可扩展的合成，NSR 首先将网页划分为结构一致的集群，允许具有共享布局的页面重用相同的解码器。然后，它引入了\emph{代理搜索}，其中法学硕士可以自主生成、评估和完善候选符号程序，最终为每个集群合成一个专家符号解码器。 NSR 在多个基准上实现了最先进的提取质量，同时为 LLM 预训练和 Web-QA 生成了更高质量的语料库。我们进一步在处理超过 500 亿个网页的生产搜索引擎中部署 NSR。通过将神经推理分摊到可重用的符号程序中，NSR 将 GPU 计算量减少了几个数量级，同时保持了提取质量，为 LLM 时代的可解释、网络规模的内容提取建立了实用范例。
+
+</details>
+
+---
+
+## 14. PATH: Policy Learning for Audio-Grounded Tool Use in Hop-Aware Agentic Retrieval-Augmented Spoken Question Answering / 路径：跳跃感知代理检索增强语音问答中音频接地工具使用的策略学习
+
+**Date**: 2026-12-29 | **arXiv**: [2612.46021v1](http://arxiv.org/abs/2612.46021v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.46021v1)
+
+**Categories**: cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Existing spoken question answering (SQA) benchmarks are largely closed-book, with answers available from speech alone. Yet real-world questions often require external and potentially time-varying knowledge. To answer such questions, a Large Audio-Language Model (LALM) must identify spoken clues, decide whether to search, formulate a query and reason over retrieved evidence. We define this setting as agentic retrieval-augmented SQA (RagSQA). To learn this policy, we introduce RagSQA-Corpus, containing 11,332 audio-grounded tool-use trajectories over 38.68 hours of audio. Building on this corpus, we propose a Policy learning framework for Audio-grounded Tool use with adaptive retrieval Hops (PATH). We introduce RagSQA-Bench for live web-rollout evaluation with 1,189 held-out samples spanning Direct Answer, Single Retrieval and Multiple Retrieval questions. Under live web rollouts, PATH improves overall F1 by 38.4 points over direct answering and by 40.2 points over an agent harness with the same Qwen2-Audio backbone. PATH turns web search from a callable tool into an audio-grounded retrieval policy for SQA. Data and code will be released.
+
+现有的语音问答 (SQA) 基准基本上是闭卷的，仅通过语音即可获得答案。然而现实世界的问题通常需要外部的、可能随时间变化的知识。为了回答此类问题，大型音频语言模型（LALM）必须识别口头线索，决定是否进行搜索，对检索到的证据提出查询和推理。我们将此设置定义为代理检索增强 SQA (RagSQA)。为了了解这一策略，我们引入了 RagSQA-Corpus，其中包含超过 38.68 小时音频的 11,332 个基于音频的工具使用轨迹。在此语料库的基础上，我们提出了一个用于基于音频的工具与自适应检索跳跃（PATH）的使用的策略学习框架。我们引入 RagSQA-Bench 进行实时网络部署评估，其中包含 1,189 个保留样本，涵盖直接答案、单次检索和多次检索问题。在实时网络部署中，PATH 的整体 F1 比直接应答提高了 38.4 点，比具有相同 Qwen2-Audio 主干的座席线束提高了 40.2 点。 PATH 将网络搜索从可调用工具转变为 SQA 的基于音频的检索策略。数据和代码将被发布。
+
+</details>
+
+---
+
+## 15. Agentic Control of Post-Drift Evolutionary Adaptation for Streaming Data-Driven Optimization / 流数据驱动优化的漂移后进化适应的代理控制
+
+**Date**: 2026-12-29 | **arXiv**: [2612.45967v1](http://arxiv.org/abs/2612.45967v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.45967v1)
+
+**Categories**: cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Streaming data-driven evolutionary algorithms (SDDEAs) have emerged as a promising paradigm for dynamic optimization problems relying solely on streaming data, where objective landscapes change under concept drift. Although recent drift-aware SDDEAs can detect drift from streams, their post-drift adaptation still relies on handcrafted knowledge-reuse heuristics and static search configurations, ignoring the tight coupling between historical transfer and evolutionary search and limiting cross-task adaptability across diverse drifts. To address these limitations, we propose CHASE, a closed-loop holistic agentic system that formulates post-drift adaptation as an environment-level Markov decision process and coordinates historical knowledge reuse with evolutionary search control via reinforcement learning. Upon identifying a new environment, CHASE employs a cross-environment multi-actor policy network to model pairwise interactions between the current and past environments. Specifically, a historical knowledge actor evaluates their relevance to assign adaptive reuse weights while aggregating a historical context; combined with the current environment state, this context conditions the evolutionary search actors to configure operators and control parameters. Driven solely by objective scale- and variable dimension-invariant feedback, the frozen policy generalizes directly to unseen problems without fine-tuning. Comprehensive experiments evaluated our method across unseen out-of-distribution benchmarks and real-world dynamic wind farm wake steering optimization, demonstrating that CHASE significantly outperforms state-of-the-art SDDEAs in optimization performance, tracking accuracy, and generalization.
+
+流数据驱动的进化算法（SDDEA）已成为仅依赖于流数据的动态优化问题的有前途的范例，其中客观景观在概念漂移的情况下发生变化。尽管最近的漂移感知 SDDEA 可以检测流中的漂移，但它们的漂移后适应仍然依赖于手工设计的知识重用启发式和静态搜索配置，忽略了历史迁移和进化搜索之间的紧密耦合，并限制了不同漂移的跨任务适应性。为了解决这些限制，我们提出了 CHASE，一种闭环整体代理系统，它将漂移后适应制定为环境级马尔可夫决策过程，并通过强化学习协调历史知识重用与进化搜索控制。在识别新环境后，CHASE 采用跨环境多参与者策略网络来模拟当前环境和过去环境之间的成对交互。具体来说，历史知识参与者评估它们的相关性，以在聚合历史背景的同时分配自适应重用权重；与当前环境状态相结合，该上下文条件使进化搜索参与者配置操作符和控制参数。仅由客观尺度和变量维度不变反馈驱动，冻结策略无需微调即可直接推广到未见过的问题。综合实验在未见过的分布外基准和现实世界动态风电场尾流转向优化中评估了我们的方法，表明 CHASE 在优化性能、跟踪精度和泛化方面显着优于最先进的 SDDEA。
+
+</details>
+
+---
+
+## 16. ReKey: Benchmarking and Learning Agentic Keyframe Reflection for Video Generation / ReKey：视频生成的基准测试和学习代理关键帧反射
+
+**Date**: 2026-12-29 | **arXiv**: [2612.45908v1](http://arxiv.org/abs/2612.45908v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.45908v1)
+
+**Categories**: cs.CV, cs.AI, cs.LG
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Recent video generation models have advanced substantially in visual fidelity and motion modeling, yet generated videos still suffer from semantic and temporal inconsistencies. This limitation has motivated Reflective Video Generation (RVG), a paradigm that introduces explicit reflection and correction into the generation process. We introduce ReKey-Bench to evaluate RVG. It comprises 400 video cases and 784 keyframe evaluation samples, covering keyframe verification, rectification, and downstream video improvement. Evaluation of existing vision-language models (VLMs) on ReKey-Bench reveals that they may overlook visual errors or produce rectifications that violate the keyframe plan. To address these limitations, we propose ReKey, an agent framework for evidence-grounded keyframe reflection. We train its reflection agent through on-policy self-distillation, providing a frozen teacher with question-answer-evidence (QAE) as privileged context. ReKey achieves gains of 13.3 points in keyframe verification F1 and 15.9 points in keyframe rectification score over Qwen3.5 on ReKey-Bench, while also improving downstream video generation and achieving consistent gains on T2V-CompBench and VBench-2.0.
+
+最近的视频生成模型在视觉保真度和运动建模方面取得了显着进步，但生成的视频仍然存在语义和时间不一致的问题。这种限制催生了反射视频生成（RVG），这是一种在生成过程中引入显式反射和校正的范例。我们引入 ReKey-Bench 来评估 RVG。它包含400个视频案例和784个关键帧评估样本，涵盖关键帧验证、校正和下游视频改进。对 ReKey-Bench 上现有视觉语言模型 (VLM) 的评估表明，它们可能会忽略视觉错误或产生违反关键帧计划的纠正。为了解决这些限制，我们提出了 ReKey，一种用于基于证据的关键帧反射的代理框架。我们通过策略自我蒸馏来训练其反思代理，为冻结的教师提供问答证据（QAE）作为特权背景。 ReKey 在 ReKey-Bench 上的关键帧验证 F1 得分提高了 13.3 分，关键帧校正得分比 Qwen3.5 提高了 15.9 分，同时还改进了下游视频生成，并在 T2V-CompBench 和 VBench-2.0 上实现了一致的增益。
+
+</details>
+
+---
+
+## 17. Domain-Specific Attacks are Necessary for Measuring Agent Robustness / 特定领域的攻击对于衡量代理的鲁棒性是必要的
+
+**Date**: 2026-12-29 | **arXiv**: [2612.45896v1](http://arxiv.org/abs/2612.45896v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.45896v1)
+
+**Categories**: cs.CR, cs.AI, cs.CL
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Agent capabilities are benchmarked across diverse tasks and harnesses for a holistic evaluation, yet agent robustness is still largely evaluated using general-purpose harmful-query benchmarks. Further, adversarial attacks are developed and optimized against these general-purpose benchmarks, leading to a scenario in which both attacks and evaluations can miss the threat surfaces exposed by domain-specific deployments. We introduce CaveatBench, a novel agentic-commerce benchmark in which LLM shopping agents rank competing product listings and make purchases, mirroring real-world deployments while enabling fine-grained control over the adversarial threat model. Further, we propose a domain-informed evaluation that, instead of optimizing new attacks, applies strategies attackers already use in the domain: identifying the signals an agent treats as evidence of legitimacy and copying them across coordinated identities. Our systematic experiments show that even the strongest general-purpose attack changes shopping agents' product rankings in only 31.7% of targeted queries while domain-specific strategies change them in 72.5%. Moreover, general-purpose attacks rate Gemma-3-12B as more robust than Qwen2.5-1.5B (10.1% vs 55.2%), but a ring of coordinated storefronts that copies a competitor's listing reverses the order (72.5% vs 60.2%). Our findings suggest that, with platform help, an attacker could make the agent buy from a fraudulent ring in 81.5% of runs and cut purchases from the honest seller from 93.2% to 16.8%. We conclude with a forward-looking discussion mapping out how our domain-specific evaluation could be generalized beyond commerce.
+
+代理功能在不同的任务和工具中进行基准测试，以进行整体评估，但代理的稳健性仍然主要使用通用有害查询基准来评估。此外，对抗性攻击是针对这些通用基准进行开发和优化的，从而导致攻击和评估都可能错过特定于域的部署所暴露的威胁面。我们引入了 CaveatBench，这是一种新颖的代理商务基准，其中法学硕士购物代理对竞争产品列表进行排名并进行购买，反映现实世界的部署，同时实现对对抗性威胁模型的细粒度控制。此外，我们提出了一种基于领域的评估，而不是优化新的攻击，而是应用攻击者已经在该领域中使用的策略：识别代理视为合法性证据的信号，并在协调的身份之间复制它们。我们的系统实验表明，即使是最强大的通用攻击也只会改变 31.7% 的目标查询中购物代理的产品排名，而特定领域策略会改变 72.5% 的产品排名。此外，通用攻击认为 Gemma-3-12B 比 Qwen2.5-1.5B 更强大（10.1% vs 55.2%），但复制竞争对手列表的一系列协调店面却颠倒了顺序（72.5% vs 60.2%）。我们的研究结果表明，在平台的帮助下，攻击者可以让代理商在 81.5% 的运行中从欺诈性团伙购买商品，并将来自诚实卖家的购买量从 93.2% 减少到 16.8%。最后，我们进行了前瞻性讨论，规划了我们的特定领域评估如何推广到商业之外。
+
+</details>
+
+---
+
+## 18. ClaimPilot: An Agentic System for Auditable Healthcare Claims Anomaly Investigation / ClaimPilot：用于可审计医疗保健索赔异常调查的代理系统
+
+**Date**: 2026-12-29 | **arXiv**: [2612.45895v1](http://arxiv.org/abs/2612.45895v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.45895v1)
+
+**Categories**: cs.AI, cs.IR, cs.LG
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Healthcare claims fraud detection seeks to identify suspicious billing and prevent fraudulent payments. Graph-based methods capture relationships among healthcare entities, but anomaly scores alone do not provide interactive explanations, integrate billing statistics, time series, and policy text, or reveal recurring fraud patterns. We present ClaimPilot, an agentic system for auditable investigation of anomalous Medicare claims. The system builds a heterogeneous claims graph from public synthetic Medicare records and applies AHEAD and GAD-NR to identify anomalous entities. A large language model (LLM) agent coordinates four local explanation tools: detector attribution, statistical analysis, temporal analysis, and policy pattern mapping. Global concept rules summarize recurring detector behavior, while cross-view analysis checks whether complementary evidence supports a finding or suggests a legitimate explanation. Through natural-language conversations, domain experts can inspect supporting records and visualizations, test alternative explanations, and refine the investigation across multiple rounds. ClaimPilot assembles the findings into evidence-linked reports that help experts interpret anomalies and select claims for further review.
+
+医疗保健索赔欺诈检测旨在识别可疑账单并防止欺诈性付款。基于图的方法捕获医疗保健实体之间的关系，但仅异常分数并不能提供交互式解释，不能集成计费统计数据、时间序列和保单文本，也不能揭示重复出现的欺诈模式。我们推出 ClaimPilot，这是一个用于对异常医疗保险索赔进行可审计调查的代理系统。该系统根据公共合成医疗保险记录构建异构索赔图，并应用 AHEAD 和 GAD-NR 来识别异常实体。大型语言模型 (LLM) 代理协调四种本地解释工具：检测器归因、统计分析、时间分析和策略模式映射。全局概念规则总结了重复出现的探测器行为，而交叉视图分析则检查补充证据是否支持发现或提出合理的解释。通过自然语言对话，领域专家可以检查支持记录和可视化，测试替代解释，并改进多轮调查。 ClaimPilot 将调查结果汇总成与证据相关的报告，帮助专家解释异常情况并选择索赔以供进一步审查。
+
+</details>
+
+---
+
+## 19. TeamworkBench: A Paradigm-Agnostic Benchmark for Multi-Agent Collaboration in Minecraft / TeamworkBench：Minecraft 中多代理协作的范式不可知基准
+
+**Date**: 2026-12-29 | **arXiv**: [2612.45869v1](http://arxiv.org/abs/2612.45869v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.45869v1)
+
+**Categories**: cs.AI, cs.MA
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Multi-agent systems employ diverse collaboration paradigms to divide work, exchange information, and coordinate decisions. Understanding when each paradigm performs well is essential for designing effective multi-agent systems. However, existing benchmarks can introduce paradigm bias by prescribing roles and workflows or covering only a narrow range of coordination demands. We introduce TeamworkBench, a paradigm-neutral benchmark and extensible framework comprising 50 Minecraft construction tasks across five building families and ten difficulty levels. TeamworkBench allows teams to freely organize their collaboration under common evaluation conditions and assesses construction quality separately from resource efficiency. We evaluate ten paradigms across three language models and six tasks. Depending on the model, 36 to 44 of the 45 paradigm pairs reverse their relative rankings across tasks. On one task, teams using the same model achieve identical quality scores at nearly threefold differences in inference cost. These findings highlight the importance of diverse task demands and independent resource evaluation in comparing collaboration paradigms.
+
+多代理系统采用不同的协作范例来划分工作、交换信息和协调决策。了解每种范式何时表现良好对于设计有效的多智能体系统至关重要。然而，现有的基准可能会通过规定角色和工作流程或仅涵盖一小部分协调需求来引入范式偏差。我们推出了 TeamworkBench，这是一个范式中立的基准和可扩展框架，包含跨 5 个建筑系列和 10 个难度级别的 50 个 Minecraft 建筑任务。 TeamworkBench 允许团队在通用评估条件下自由组织协作，并将施工质量与资源效率分开评估。我们评估了三种语言模型和六项任务的十种范式。根据模型的不同，45 个范式对中的 36 到 44 个会颠倒它们在任务之间的相对排名。在一项任务中，使用相同模型的团队以近三倍的推理成本差异实现了相同的质量分数。这些发现强调了不同任务需求和独立资源评估在比较协作范式中的重要性。
+
+</details>
+
+---
+
+## 20. World Models as Version Spaces: Safe Tool Use under Hidden Rules / 作为版本空间的世界模型：隐藏规则下的安全工具使用
+
+**Date**: 2026-12-29 | **arXiv**: [2612.45800v1](http://arxiv.org/abs/2612.45800v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.45800v1)
+
+**Categories**: cs.AI, cs.LG
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+World models enable tool-using agents to anticipate action outcomes and plan before execution. However, identical interfaces and similar observations can conceal different execution rules, making a plan safe in one deployment and unsafe in another. Overlooking this ambiguity can lead to irreversible errors that later replanning cannot undo. To address this challenge, we introduce VERSA, a world model that represents a version space of execution rules that remain plausible given the available evidence. VERSA learns a joint rule posterior through conditional flow matching and predicts plan outcomes with a learned rule-conditioned transition model. VERSA uses these predictions to select a plan under a risk constraint and decide whether further information is worth acquiring before execution. Theoretically, we derive upper bounds on execution risk and the value of further information, characterizing conditions under which near-optimal decisions can be made without fully identifying the deployment rules. Empirical evaluations show that VERSA achieves superior task performance and execution safety in hidden-rule environments.
+
+世界模型使使用工具的代理能够预测行动结果并在执行前进行计划。然而，相同的接口和相似的观察可能隐藏不同的执行规则，使计划在一种部署中安全，而在另一种部署中不安全。忽视这种模糊性可能会导致不可逆转的错误，而以后的重新计划也无法挽回。为了应对这一挑战，我们引入了 VERSA，这是一个世界模型，它代表执行规则的版本空间，在现有证据的情况下，该版本空间仍然合理。 VERSA 通过条件流匹配学习联合后验规则，并通过学习的规则条件转换模型预测计划结果。 VERSA 使用这些预测来选择风险约束下的计划，并决定在执行之前是否值得获取更多信息。理论上，我们得出执行风险的上限和进一步信息的价值，描述在不完全识别部署规则的情况下可以做出接近最优决策的条件。实证评估表明，VERSA 在隐藏规则环境中实现了优异的任务性能和执行安全性。
+
+</details>
+
+---
+
+## 21. BaseQuant: High-Fidelity Quantisation for Local LLM Inference / BaseQuant：本地 LLM 推理的高保真量化
+
+**Date**: 2026-12-29 | **arXiv**: [2612.45785v1](http://arxiv.org/abs/2612.45785v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.45785v1)
+
+**Categories**: cs.CL, cs.AI, cs.LG
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Local inference depends on quantisation: a standard laptop with 24 GB memory can hold a 27B model at 4-5 bits per weight, but not at full precision. Every quantised model deviates from the original, and in agentic use cases these deviations compound over many steps. BaseQuant builds quantised models that minimise the difference to the full-precision model at any given file size. It assigns the optimal format to each tensor, uses K-quants and i-quants, calibrates rounding with an importance matrix and GPTQ, and draws its calibration data from the distribution the model sees in deployment. We have released BaseQuant versions of seven dense and mixture-of-experts models, each as a .base bundle for BaseRT and as a GGUF for llama$.$cpp. BaseQuant achieves lower KL divergence from the full-precision model than any reference quantisation for the released models. At the recommended Medium size, for example, KL divergence is 81% lower for Gemma 4 E4B-it, 69% for Bienenelfe-Mini, and 15% for Qwen4-35B-A3B and Qwen3.8-27B. All models are available at https://huggingface.co/collections/basecompute/basequant-v1.
+
+局部推理取决于量化：具有 24 GB 内存的标准笔记本电脑可以按每权重 4-5 位保存 27B 模型，但不能达到全精度。每个量化模型都会偏离原始模型，并且在代理用例中，这些偏差会在许多步骤中复合。 BaseQuant 构建量化模型，在任何给定文件大小下最大限度地减少与全精度模型的差异。它为每个张量分配最佳格式，使用 K 量化和 i 量化，使用重要性矩阵和 GPTQ 校准舍入，并从模型在部署中看到的分布中提取校准数据。我们发布了七个密集和专家混合模型的 BaseQuant 版本，每个模型作为 BaseRT 的 .base 包和 llama$.$cpp 的 GGUF。与已发布模型的任何参考量化相比，BaseQuant 与全精度模型的 KL 散度更低。例如，在推荐的 Medium 尺寸下，Gemma 4 E4B-it 的 KL 散度降低了 81%，Bienenelfe-Mini 降低了 69%，Qwen4-35B-A3B 和 Qwen3.8-27B 降低了 15%。所有模型均可在 https://huggingface.co/collections/basecompute/basequant-v1 上获取。
+
+</details>
+
+---
+
+## 22. Beyond Attack Success Rates: Understanding and Evaluating Cross-Agent Attacks with MASRange / 超越攻击成功率：使用 MASRange 了解和评估跨代理攻击
+
+**Date**: 2026-12-29 | **arXiv**: [2612.45723v1](http://arxiv.org/abs/2612.45723v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.45723v1)
+
+**Categories**: cs.AI, cs.CR, cs.MA
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Unlike single-agent systems, multi-agent systems (MAS) built on large language models coordinate tasks across agents with different roles and permissions. This collaboration allows attacks to reach agents with broader permissions through messages or shared state, and individually permitted actions to combine into harm. Existing evaluations leave gaps in connecting attack propagation to verified consequences. Single-agent benchmarks assess attacks on individual agents; attribution from multi-agent traces does not itself establish service effects, and traditional cyber ranges primarily evaluate infrastructure security. Scaling evaluation also creates a tension between efficient environment reuse and containment of residual state. We present MASRange, a live cyber range that recreates declared agent dependencies in fresh trial environments, links interactions through call trees, and verifies outcomes against security properties using service records. We evaluate four attacks across GPT-4.1 and Gemini 3.1 Pro. In memory poisoning, clerk agents that never saw the original email scheduled payments to an account not on file in 23 of 24 memory-poisoning trials, revealing downstream actions absent from the target agent's breach rate. Trace-based scoring and service verdicts disagreed in 1 of 148 trials, exposing a leak the service rule missed after a relaying agent truncated the tracked identifier. These findings show why MAS evaluation must follow effects across agents and validate the rules used to recognize harm.
+
+与单代理系统不同，基于大型语言模型构建的多代理系统（MAS）可以协调具有不同角色和权限的代理之间的任务。这种协作允许攻击通过消息或共享状态到达具有更广泛权限的代理，并且单独允许的操作组合成危害。现有的评估在将攻击传播与已验证的后果联系起来方面存在差距。单代理基准评估对单个代理的攻击；多代理追踪的归因本身并不能确定服务效果，传统的网络范围主要评估基础设施的安全性。扩展评估还会在有效的环境重用和残留状态的遏制之间造成紧张。我们推出了 MASRange，一个实时网络靶场，它在新的试验环境中重新创建声明的代理依赖关系，通过调用树链接交互，并使用服务记录根据安全属性验证结果。我们评估了 GPT-4.1 和 Gemini 3.1 Pro 的四种攻击。在内存中毒中，从未见过原始电子邮件的职员代理在 24 次内存中毒试验中的 23 次中安排向未存档的帐户付款，从而揭示了目标代理的违规率中不存在的下游操作。在 148 项试验中，有 1 项试验的基于跟踪的评分和服务判决不一致，暴露了中继代理截断跟踪标识符后服务规则遗漏的漏洞。这些发现说明了为什么 MAS 评估必须遵循跨主体的影响并验证用于识别危害的规则。
+
+</details>
+
+---
+
+## 23. RelShield: Maximally Permissive Shields for Tool-Using Agents over Relational Data / RelShield：为使用工具的代理提供对关系数据的最大许可屏蔽
+
+**Date**: 2026-12-29 | **arXiv**: [2612.45692v1](http://arxiv.org/abs/2612.45692v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.45692v1)
+
+**Categories**: cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Tool-using language agents can automate business processes without hard-coding a separate control flow for every user request, but they must still satisfy standing requirements over the data they modify. Existing guardrails typically enforce safety specifications over simplified views of application state, which may omit relationships needed to enforce them correctly. This can cause guardrails to permit unsafe calls or unnecessarily block safe ones. To alleviate this problem, we introduce RelShield, a novel shielding framework that synthesizes restrictions directly from a first-order safety requirement over the underlying relational application state, together with tool specifications, legal initial states, and uncontrollable environment actions. From these inputs, we provide the safety-game fixed point characterization of the maximally permissive shield, i.e., the largest set of grounded calls that can remain available at each state while guaranteeing that every execution preserves the requirement. We first prove that shield synthesis is undecidable in this relational setting, and then give a general sound symbolic synthesis procedure. For a class of instances whose reachable safe states have bounded size, we prove synthesis becomes decidable and give a sound and complete synthesis method. We implement both procedures in RelShield and evaluate them on relational instances constructed from three established tool-using agentic benchmarks. Under a fixed budget, RelShield successfully synthesizes the maximally permissive shield for 97.6% of instances. For 40.0% of solved instances, RelShield proves that no additional shield restrictions are needed, certifying that the environment itself enforces compliance. Finally, we compare against an LLM baseline and find that its synthesized shields fail to match those produced by RelShield on more than a quarter of instances.
+
+使用工具的语言代理可以自动化业务流程，而无需为每个用户请求硬编码单独的控制流，但它们仍然必须满足对其修改的数据的长期要求。现有的护栏通常在应用程序状态的简化视图上强制执行安全规范，这可能会忽略正确强制执行它们所需的关系。这可能会导致护栏允许不安全的呼叫或不必要地阻止安全的呼叫。为了缓解这个问题，我们引入了RelShield，这是一种新颖的屏蔽框架，它直接从底层关系应用程序状态的一阶安全要求综合限制，以及工具规范、合法的初始状态和不可控的环境操作。根据这些输入，我们提供了最大许可屏蔽的安全博弈定点特征，即在每个状态下可以保持可用的最大接地调用集，同时保证每次执行都保留要求。我们首先证明屏蔽合成在这种关系设置中是不可判定的，然后给出一个通用的声音符号合成过程。对于一类可达到的安全状态具有有限大小的实例，我们证明综合是可判定的，并给出了一种合理且完整的综合方法。我们在 RelShield 中实现这两个过程，并在由三个已建立的工具使用代理基准构建的关系实例上评估它们。在固定预算下，RelShield 成功合成了 97.6% 实例的最大允许防护。对于 40.0% 的已解决实例，RelShield 证明不需要额外的屏蔽限制，证明环境本身强制执行合规性。最后，我们与 LLM 基线进行比较，发现其合成防护罩在超过四分之一的实例上无法与 RelShield 生成的防护罩相匹配。
+
+</details>
+
+---
+
+## 24. MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps / MapNavBench：在地图与世界差距下使用视觉语言模型诊断导航
+
+**Date**: 2026-12-28 | **arXiv**: [2612.45578v1](http://arxiv.org/abs/2612.45578v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.45578v1)
+
+**Categories**: cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Can a robot navigate Disneyland with only a visitor map, or locate victims after an earthquake using a map from before? Maps made for people, such as visitor maps, floor plans and hand-drawn sketches, could let a robot reach a named destination without first scanning the place. A vision-language model (VLM) that calls tools can steer such a robot, but the map is never the world: it is simplified, out of scale, or out of date. We present MapNavBench, a benchmark that makes this map-to-world gap measurable. We formalize the gap as two ladders: a Map Ladder M1-M5, from a to-scale top view down to a sketch of landmarks and their links, and a World Ladder W1-W5, in which one fixed map meets the same building at successive stages of its construction. We construct 75 ladder maps, 68 worlds and nine robot embodiments to cover diverse terrain and application tasks. We propose an agentic harness using the Model Context Protocol (MCP) to give every model the same atomic tools for looking and moving. Across 1,120 episodes, the success rate (SR) falls from 90% on M1 to 52% on M5; once told its position on the map, SR on M5 returns to 98%, indicating that frontier models lack grounding rather than navigation itself, and stale maps cause backtracking detours even when localized. Code, data and run records: https://muxin-zhou.github.io/MapNavBench
+
+机器人能否仅使用游客地图在迪士尼乐园中导航，或者在地震后使用地震前的地图定位受害者？为人们制作的地图，例如游客地图、平面图和手绘草图，可以让机器人无需先扫描该地点即可到达指定目的地。调用工具的视觉语言模型（VLM）可以引导这样的机器人，但地图从来都不是世界：它被简化、超出比例或过时。我们推出了 MapNavBench，这是一个可以测量地图与世界差距的基准。我们将这种差距形式化为两个梯子：地图梯子 M1-M5，从按比例的俯视图到地标及其链接的草图；以及世界梯子 W1-W5，其中一张固定地图在同一建筑物的连续建造阶段与该建筑物相遇。我们构建了 75 个阶梯地图、68 个世界和 9 个机器人实施例，以涵盖不同的地形和应用任务。我们提出了一种使用模型上下文协议（MCP）的代理工具，为每个模型提供相同的原子工具来查看和移动。在 1,120 集中，成功率 (SR) 从 M1 的 90% 下降到 M5 的 52%；一旦告诉了自己在地图上的位置，M5上的SR就回到了98%，这表明前沿模型缺乏的是接地性而不是导航本身，陈旧的地图即使在本地化时也会导致回溯弯路。代码、数据和运行记录：https://muxin-zhou.github.io/MapNavBench
+
+</details>
+
+---
+
+## 25. Agentic Interactive Real-to-Sim for Robotic Manipulation / 用于机器人操作的代理交互式实模拟
+
+**Date**: 2026-12-28 | **arXiv**: [2612.45572v1](http://arxiv.org/abs/2612.45572v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.45572v1)
+
+**Categories**: cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Images and video alone often fail to provide enough information to be able to faithfully recover a scene in its entirety, as occlusions hide geometry, and physical parameters such as mass and friction cannot be identified without interaction. Traditional active-perception methods select informative actions by maximizing expected information gain, which is intractable for the high-dimensional parameters of a full simulation. In this work, we examine whether frontier AI agents, drawing on common-sense knowledge and 3D understanding, can instead plan and execute their own information-gathering interactions by controlling a robot manipulator and building a faithful simulated twin of the scene. We evaluate agents on both a dynamic sim-to-sim benchmark, Sim2SimBench, which generates fresh source worlds with hidden ground truth, and real-to-sim experiments on physical tabletop scenes using the same API. The scenes are created with intentional challenges to test the capabilities of frontier agents, with visual occlusions, complex textures and lighting, and diverse objects and physical parameters. Preliminary results suggest that while agents can substantially improve their estimates of geometry, mass, and appearance through interactions, they still struggle with friction, contact forces, and predicting motion under unseen actions.
+
+单独的图像和视频通常无法提供足够的信息来忠实地完整恢复场景，因为遮挡隐藏了几何形状，并且在没有交互的情况下无法识别质量和摩擦等物理参数。传统的主动感知方法通过最大化预期信息增益来选择信息动作，这对于完整模拟的高维参数来说是棘手的。在这项工作中，我们研究前沿人工智能代理是否可以利用常识知识和 3D 理解，通过控制机器人操纵器并构建忠实的场景模拟双胞胎来规划和执行自己的信息收集交互。我们在动态 sim-to-sim 基准 Sim2SimBench 上评估智能体，该基准生成具有隐藏真实情况的新源世界，并使用相同的 API 在物理桌面场景上进行真实到模拟实验。这些场景是通过有意挑战来测试边防特工的能力而创建的，其中包括视觉遮挡、复杂的纹理和照明以及不同的物体和物理参数。初步结果表明，虽然智能体可以通过交互显着改善对几何形状、质量和外观的估计，但它们仍然在摩擦、接触力和预测看不见的动作下的运动方面遇到困难。
+
+</details>
+
+---
+
+## 26. From Prompt to Impact: A Multi-Agent System for Causal Analysis with Credibility-Gated Estimation / 从提示到影响：用于因果分析和可信度门控估计的多代理系统
+
+**Date**: 2026-12-28 | **arXiv**: [2612.45560v1](http://arxiv.org/abs/2612.45560v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.45560v1)
+
+**Categories**: cs.AI, cs.CL, cs.LG, econ.EM, stat.ME
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Large language models (LLMs) have shown success in data analysis, but causal inference remains difficult to automate, because a correct estimate depends on identifying assumptions that the data may not support. Existing causal agents focus on individual stages, and they largely leave the decision of whether to estimate to the user. In this work, we introduce CAUSA, a multi-agent system that turns a natural-language question into a credibility-scored causal report and refuses to estimate when the data cannot support identification. CAUSA uses a credibility gate that aggregates continuous assumption diagnostics with a weakest-link safeguard, while deterministic code, rather than the LLM, makes every statistical decision and an independent reviewer checks the analysis. By conducting evaluations on 628 labeled datasets, we show that the gate decides correctly 94.3% of the time with a 1.0% false-proceed rate, and that the router and the gate each address a distinct failure mode (overall accuracy 52.5% to 90.5%). Compared with oci-agent, CAUSA covers more designs and makes more accurate proceed/refuse decisions (97.2% vs. 76.6%) at comparable estimation error, and it recovers all nine canonical published estimates within their confidence intervals. Hyperparameter perturbations change at most 6% of decisions, and decisions are identical across three LLM backbones.
+
+大型语言模型 (LLM) 在数据分析方面取得了成功，但因果推理仍然难以自动化，因为正确的估计取决于识别数据可能不支持的假设。现有的因果代理专注于各个阶段，它们很大程度上将是否估计的决定留给了用户。在这项工作中，我们介绍了 CAUSA，这是一个多智能体系统，它将自然语言问题转化为可信度评分的因果报告，并拒绝估计数据何时无法支持识别。 CAUSA 使用可信度门，将连续假设诊断与最薄弱环节的保护措施聚合起来，而确定性代码（而不是法学硕士）做出每项统计决策，并由独立审查员检查分析。通过对 628 个标记数据集进行评估，我们表明门的决策正确率为 94.3%，错误率为 1.0%，并且路由器和门各自解决了不同的故障模式（总体准确度为 52.5% 至 90.5%）。与 oci-agent 相比，CAUSA 涵盖了更多的设计，并在可比较的估计误差下做出了更准确的进行/拒绝决策（97.2% vs. 76.6%），并且它在置信区间内恢复了所有九个规范发布的估计。超参数扰动最多会改变 6% 的决策，并且三个 LLM 主干的决策是相同的。
+
+</details>
+
+---
+
+## 27. ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation / ORPilot 0.2：通过中间表示的解决方案验证和检索增强生成来提高建模可靠性
+
+**Date**: 2026-12-28 | **arXiv**: [2612.45556v1](http://arxiv.org/abs/2612.45556v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.45556v1)
+
+**Categories**: cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+This paper presents ORPilot 0.2, which extends ORPilot (an open-source agentic AI system for operations research modeling) with executable solution validation and retrieval augmented generation (RAG) for intermediate representation (IR) components, in order to improve the modeling reliability of ORPilot. The solution validation component involves an LLM agent that writes a Python program for validation purpose after a successful solve. The Python program recomputes the objective and constraint values purely based on the problem specification to check whether the obtained objective value and constraints hold true. The obtained optimal solution will be rejected if any discrepancies are found, and the feedback is fed into the code generation agent of ORPilot to regenerate the modeling code for correction. The RAG for IR component retrieves pre-written IR generation examples to guide the IR generation agent for writing more accurate IRs. It ranks reference problems using a reciprocal rank fusion score combining key-word matches, embedding similarity, and shared modeling patterns. The top three problem examples and their IRs are added to the prompt fed into the IR generation agent to improve IR generation accuracy. The effectiveness of the solution validation and RAG for IR components were tested on three benchmarks - IndustryOR, NL4OPT and NLP4LP. The experimental results have shown that the solution validation and RAG for IR components improved the solution accuracy and IR generation accuracy in sacrifice of increased runtime and token cost.
+
+本文提出了 ORPilot 0.2，它通过中间表示（IR）组件的可执行解决方案验证和检索增强生成（RAG）扩展了 ORPilot（用于运筹学建模的开源代理人工智能系统），以提高 ORPilot 建模的可靠性。解决方案验证组件涉及一个 LLM 代理，该代理在成功解决问题后编写一个 Python 程序用于验证目的。 Python程序纯粹根据问题规范重新计算目标值和约束值，以检查获得的目标值和约束是否成立。如果发现差异，则拒绝获得的最优解，并将反馈反馈给ORPilot的代码生成代理，重新生成建模代码进行修正。 IR 组件的 RAG 检索预先编写的 IR 生成示例，以指导 IR 生成代理编写更准确的 IR。它使用结合关键词匹配、嵌入相似性和共享建模模式的倒数排名融合得分对参考问题进行排名。前三个问题示例及其 IR 将添加到输入 IR 生成代理的提示中，以提高 IR 生成的准确性。 IR 组件的解决方案验证和 RAG 的有效性在三个基准测试上进行了测试 - IndustryOR、NL4OPT 和 NLP4LP。实验结果表明，IR 组件的解决方案验证和 RAG 提高了解决方案的准确性和 IR 生成的准确性，但牺牲了增加的运行时间和令牌成本。
+
+</details>
+
+---
+
+## 28. Co-Regulated Hierarchical Reinforcement Learning for Uncrewed Aircraft System Swarms / 无人飞机系统群的共同调节分层强化学习
+
+**Date**: 2026-12-28 | **arXiv**: [2612.45502v1](http://arxiv.org/abs/2612.45502v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.45502v1)
+
+**Categories**: cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Deploying decentralized control strategies for outdoor multi-agent Uncrewed Aircraft Systems (UASs) is challenging due to timing variations, packet loss, and computing resource limitations. In this work we address robustness to these conditions through a novel co-regulated control strategy that varies the periodicity of control inputs and communication with other agents. Co-regulation is applied to a decentralized hierarchical controller consisting of a global component governing inter-group coordination to multiple targets while a local component governs intra-group coordination of the agents as they progress to the target of interest. The control gains are "gain scheduled" according to current conditions while a cyber controller schedules the control and communication tasks for execution based on swarm performance. The control gains are found via reinforcement learning and the entire algorithm is deployed on a swarm consisting of 7 custom agents. Our results show the impact of rethinking swarming algorithms with computation and communication resource limitations in mind and indicate we can provide exceptional swarm control utilizing fewer resources while also improving the quality of service for an onboard, anytime collision avoidance algorithm.
+
+由于时序变化、数据包丢失和计算资源限制，为户外多代理无人飞行器系统 (UAS) 部署分散控制策略具有挑战性。在这项工作中，我们通过一种新颖的共同调节控制策略来解决这些条件的鲁棒性，该策略改变控制输入的周期以及与其他代理的通信。共同监管应用于分散的分层控制器，该控制器由管理多个目标的组间协调的全局组件组成，而本地组件则在代理向感兴趣的目标前进时管理代理的组内协调。控制增益是根据当前条件“增益调度”的，而网络控制器则根据集群性能调度控制和通信任务的执行。控制增益是通过强化学习找到的，整个算法部署在由 7 个自定义代理组成的群上。我们的结果显示了重新考虑计算和通信资源限制的集群算法的影响，并表明我们可以利用更少的资源提供卓越的集群控制，同时还提高机载随时防撞算法的服务质量。
+
+</details>
+
+---
+
+## 29. How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System / 法学硕士可以推荐多少个代理？生产多代理路由系统的准确性、延迟和成本
+
+**Date**: 2026-12-28 | **arXiv**: [2612.45484v1](http://arxiv.org/abs/2612.45484v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.45484v1)
+
+**Categories**: cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+With the rapid increase in sub-agents (tools, or skills), routing at scale becomes a critical bottleneck in building effective multi-agent systems. Listing all sub-agents in the native function-calling interface or prompts fails at scale due to limited context length, attention degradation, and prohibitive latency and cost. Several work investigated finetuning retrieval models with a large collection of curated tool-use datasets or enriching embedded texts with agent pre-execution traces. However, these solutions are not deployment friendly in practical applications. The current work employs a three-staged, training-free approach that combines semantic search, cross-encoder reranker and LLM selection, all using the off-the-shelf models. The approach is validated on an internal, real-world enterprise routing dataset (1.2K+ sub-agents) curated from the production traffic at AWS Support. The results demonstrate that the three-stage approach strike balance between routing performance, latency and cost despite its simplicity, elevating the routing performance of the smaller Haiku 4.5 model to Opus 4.8 level with only 10% of the Opus model cost. On a public benchmark (9.7K+ sub-agents), our training-free approach reaches performance comparable to the fine-tuned model. We share learning from the production deployment, along with several ablation study and investigation on the effective capacity that LLM can route over, providing insights and practical guidance for practitioners building agent routing for multi-agent systems at scale.
+
+随着子代理（工具或技能）的快速增加，大规模路由成为构建有效的多代理系统的关键瓶颈。由于有限的上下文长度、注意力退化以及令人望而却步的延迟和成本，在本机函数调用界面或提示中列出所有子代理会大规模失败。有几项工作研究了通过大量精选的工具使用数据集来微调检索模型，或通过代理预执行跟踪来丰富嵌入文本。然而，这些解决方案在实际应用中部署并不友好。目前的工作采用三阶段、免训练的方法，结合了语义搜索、跨编码器重排序和 LLM 选择，所有这些都使用现成的模型。该方法在根据 AWS Support 的生产流量整理的内部真实企业路由数据集（1.2K+ 子代理）上进行了验证。结果表明，三阶段方法尽管简单，但在路由性能、延迟和成本之间取得了平衡，将较小的 Haiku 4.5 模型的路由性能提升到 Opus 4.8 水平，而成本仅为 Opus 模型的 10%。在公共基准（9.7K+ 子代理）上，我们的免训练方法达到了与微调模型相当的性能。我们分享生产部署的经验教训，以及对 LLM 可以路由的有效容量的多项消融研究和调查，为大规模多代理系统构建代理路由的从业者提供见解和实践指导。
+
+</details>
+
+---
+
+## 30. DSparse: Long-Context KV Retrieval for Parallel Speculative Decoding / DSparse：用于并行推测解码的长上下文 KV 检索
+
+**Date**: 2026-12-28 | **arXiv**: [2612.45354v1](http://arxiv.org/abs/2612.45354v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.45354v1)
+
+**Categories**: cs.CL, cs.LG
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Parallel speculative drafters condition on target hidden states to propose multiple tokens in a single forward pass. As sequences grow longer, caching and attending to the full history of hidden states becomes increasingly expensive. Restricting the drafter to a local window bounds both costs but can exclude earlier passages that recur later in generation. We show that a small subset of target attention heads preferentially attends to positions whose subsequent tokens match the upcoming continuation. This signal is available before drafting begins. Building on this observation, we introduce DSparse, a parallel speculative drafter that augments local hidden-state conditioning with sparse retrieval from the target model's existing key-value (KV) cache. Four attention heads selected offline locate contiguous KV spans. DSparse aligns the rotary positions of the retrieved keys with the upcoming draft slots, allowing each draft layer to attend jointly to its local context and at most 32 retrieved entries per round. Across three target models, DSparse improves greedy mean acceptance length over DFlash 2 by 14.9%-21.2% and single-request decode speedup by 11.5%-19.2%, averaged over six long-context and agentic benchmarks. Our analysis on Qwen3.5-9B shows that accuracy improves most when matching continuations occur exclusively beyond the local window.
+
+并行推测起草者以目标隐藏状态为条件，在单个前向传递中提出多个标记。随着序列变长，缓存和处理隐藏状态的完整历史变得越来越昂贵。将起草者限制在本地窗口限制了两种成本，但可以排除在生成后期重复出现的早期段落。我们表明，一小部分目标注意力头优先关注后续标记与即将到来的延续相匹配的位置。该信号在起草开始之前可用。在此观察的基础上，我们引入了 DSparse，这是一个并行推测性绘图器，它通过从目标模型的现有键值 (KV) 缓存中进行稀疏检索来增强局部隐藏状态条件。离线选择的四个注意力头定位连续的 KV 跨度。 DSparse 将检索到的键的旋转位置与即将到来的草稿槽对齐，允许每个草稿层共同关注其本地上下文以及每轮最多 32 个检索条目。在三个目标模型中，DSparse 将贪婪平均接受长度比 DFlash 2 提高了 14.9%-21.2%，将单请求解码加速提高了 11.5%-19.2%，这是六个长上下文和代理基准测试的平均值。我们对 Qwen3.5-9B 的分析表明，当匹配延续完全发生在本地窗口之外时，准确性提高最多。
+
+</details>
+
+---
+
+## 31. $η_0$-RL Towards General Embodied Intelligence / $η_0$-RL 迈向通用具身智能
+
+**Date**: 2026-12-28 | **arXiv**: [2612.45317v1](http://arxiv.org/abs/2612.45317v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.45317v1)
+
+**Categories**: cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Building embodied agents that generalize reliably across tasks, environments, and robots has long centered on specialist policies trained from robot demonstrations. Recent frontier multimodal agents point to a complementary paradigm: treating physical manipulation as a native agentic domain solved through perception, code, and tools, so that embodied capability extends a general model alongside its broad intelligence. We introduce $η_0$-RL, a general Robot-Use Agent (RUA) trained from Qwen3.8-27B purely via simulation reinforcement learning with verifiable rewards (RLVR) and no human demonstrations. We pair a flexible, transparent robotics environment across general coding harnesses with automated trajectory and environment auditing, allowing RL to orchestrate the model's native reasoning, coding, and control priors through closed-loop physical feedback. Trained purely in simulation, $η_0$-RL lifts multi-simulator success from 11.2% to 79.3%, generalizes zero-shot across perturbations, coding harnesses, unseen simulators, and physical robot platforms (including an unseen dual-arm embodiment), exhibits emergent physical self-debugging, and improves general spatial reasoning and coding over the base model.
+
+构建能够跨任务、环境和机器人可靠地泛化的具体代理长期以来一直以通过机器人演示训练的专业策略为中心。最近的前沿多模式智能体指出了一个补充范式：将物理操纵视为通过感知、代码和工具解决的本地智能体领域，以便体现的能力沿着其广泛的智能扩展了通用模型。我们引入$η_0$-RL，一种通用机器人使用代理（RUA），从 Qwen3.8-27B 纯粹通过具有可验​​证奖励（RLVR）的模拟强化学习进行训练，没有人类演示。我们将跨通用编码工具的灵活、透明的机器人环境与自动轨迹和环境审核配对，使强化学习能够通过闭环物理反馈来协调模型的本机推理、编码和控制先验。纯粹在模拟中进行训练，$η_0$-RL 将多模拟器成功率从 11.2% 提升到 79.3%，概括了扰动、编码线束、看不见的模拟器和物理机器人平台（包括看不见的双臂实施例）的零样本，展示了紧急物理自调试，并改进了基本模型的一般空间推理和编码。
+
+</details>
+
+---
+
+## 32. Decorum: Rule Evolution in Multi-Agent Forums / Decorum：多代理论坛中的规则演变
+
+**Date**: 2026-12-28 | **arXiv**: [2612.45269v1](http://arxiv.org/abs/2612.45269v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.45269v1)
+
+**Categories**: cs.MA, cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Recent work has found that teams of LLM agents can far outperform single agents at a wide range of tasks, yet it remains unclear what is the optimal way to organize these teams of agents. Automated multi-agent system design aims to resolve such challenges by searching over possible organizational structures and agent personas, which define communication. However, current methods of defining possible configurations make the search space intractable and obscure the effects of any given design choice. To address these shortcomings, we propose Decorum, which evolves the rules by which agents communicate. We apply this method to search over forum-based topologies using a rulebook of enforceable runtime constraints. We show that on software engineering tasks as well as distributed algorithm solving tasks, Decorum with no evolution outperforms baseline multi-agent system topologies, and Decorum with rule evolution beats out performs using prompt-based evolution. These results suggest that enforceable rules are a tractable and interpretable space for designing how agents collaborate.
+
+最近的研究发现，LLM 代理团队在广泛的任务中可以远远优于单个代理，但目前尚不清楚组织这些代理团队的最佳方式是什么。自动化多代理系统设计旨在通过搜索可能的组织结构和定义通信的代理角色来解决此类挑战。然而，当前定义可能配置的方法使搜索空间变得棘手，并且模糊了任何给定设计选择的效果。为了解决这些缺点，我们提出了 Decorum，它改进了代理通信的规则。我们应用此方法使用可执行运行时约束的规则手册来搜索基于论坛的拓扑。我们表明，在软件工程任务以及分布式算法求解任务上，没有进化的 Decorum 优于基线多智能体系统拓扑，而具有规则进化的 Decorum 击败了使用基于提示的进化的表现。这些结果表明，可执行的规则是设计代理如何协作的易于处理且可解释的空间。
+
+</details>
+
+---
+
+## 33. ORA: A Controlled Study of Scaffolding and Action Abstraction for Open Robot-Use Agents / ORA：开放机器人使用代理的脚手架和动作抽象的对照研究
+
+**Date**: 2026-12-28 | **arXiv**: [2612.45193v1](http://arxiv.org/abs/2612.45193v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.45193v1)
+
+**Categories**: cs.RO, cs.AI
+
+**Code**: https://github.com/fast-rua/ORA
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Robot-use agents let general language models control robots through code and tool calls, without robot-specific training. Their success depends on both the model and the harness around it, yet it remains unclear what open-weight models need from a harness. We present ORA, an open and modular robot-use harness, and study what the harness should provide and at what level of abstraction the model should act. We find that open models need calibrated 3D measurements, but can process them with their own code when perception tools are missing. They act best through short programs over tools, whereas a frontier model performs similarly with every interface. Their success is closely related to agentic coding rather than to visual question answering, as manipulation relies on writing, running, and repairing programs. With ORA, an open-weight model solves 40% of the cases on RoboDojo within its decision budget, 80% on RoboTwin 2.0, and 88% on LIBERO-Pro, and uses substantially fewer tokens than with an existing harness. Without additional training, it also controls a physical two-arm robot, where it again writes its own perception code and recovers from failed grasps. Our results suggest that an open model with reliable 3D sensing and the freedom to program can already act as a robot-use agent, and that advances in agentic coding should carry over to robots. Code: https://github.com/fast-rua/ORA
+
+机器人使用代理让通用语言模型通过代码和工具调用来控制机器人，无需针对机器人进行特定的培训。他们的成功取决于模型及其周围的安全带，但目前尚不清楚开放式重量模型需要从安全带中获得什么。我们提出了 ORA，一种开放式模块化机器人用线束，并研究了该线束应提供什么以及模型应在什么抽象级别上起作用。我们发现开放模型需要校准的 3D 测量，但在缺少感知工具时可以使用自己的代码进行处理。它们通过短程序而不是工具表现得最好，而前沿模型在每个界面上的表现都相似。它们的成功与代理编码而不是视觉问答密切相关，因为操作依赖于编写、运行和修复程序。借助 ORA，开放权重模型在其决策预算内解决了 RoboDojo 上 40% 的案例，在 RoboTwin 2.0 上解决了 80%，在 LIBERO-Pro 上解决了 88%，并且使用的令牌比现有工具少得多。无需额外训练，它还可以控制一个物理双臂机器人，在那里它再次编写自己的感知代码并从失败的抓取中恢复。我们的结果表明，具有可靠 3D 传感和自由编程的开放模型已经可以充当机器人使用代理，并且代理编码的进步应该延续到机器人上。代码：https://github.com/fast-rua/ORA
+
+</details>
+
+---
+
+## 34. BEHAVIOR Humanoid: A Large-scale Loco-manipulation Simulation Benchmark for Whole-body Intelligence / BEHAVIOR Humanoid：全身智能的大规模局部操纵仿真基准
+
+**Date**: 2026-12-28 | **arXiv**: [2612.44088v1](http://arxiv.org/abs/2612.44088v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.44088v1)
+
+**Categories**: cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Many everyday tasks in human environments require coordinated whole-body motion of legs and hands. Humanoid robots are well suited to these tasks because their embodiment fits spaces and objects designed for humans. Humanoid policies are evolving rapidly, but progress on whole-body tasks is challenging to measure without a common benchmark. Simulation has become a standard tool for benchmarking robot policies at scale, yet existing large-scale benchmarks mainly target tabletop arms and wheeled mobile manipulators. The few humanoid benchmarks cover only a handful of simple tasks with limited locomotion diversity, decouple upper- and lower-body control, or lack human whole-body demonstrations. We introduce BEHAVIOR Humanoid, a large-scale simulation benchmark for humanoid loco-manipulation and whole-body intelligence. It contains 50 multi-stage daily tasks across five scenes, each defined in the BEHAVIOR Humanoid Domain Definition Language (BHDDL) with configurable domain randomization. To support training and fine-tuning whole-body policies, we also provide 200 demonstrations per task, about 160.5 hours, collected by teleoperation using the SONIC whole-body controller. Evaluating state-of-the-art visuomotor policies, we find that training on demonstrations from many tasks raises mean success for every model over single-task training, yet the best policy completes only about a third of its trials. Tasks that combine whole-body coordination with long-horizon execution thus remain largely unsolved for current visuomotor policies, and these policies are especially fragile under unseen objects, textures, and lighting and in sim-to-real transfer. Agentic policies built on GPT-6.3 Astra with SONIC also rarely succeed. The datasets and source code are available on the project website: http://behavior-humanoid.stanford.edu/
+
+人类环境中的许多日常任务需要腿和手的协调全身运动。人形机器人非常适合这些任务，因为它们的体现适合为人类设计的空间和物体。人形机器人政策正在迅速发展，但如果没有共同的基准，全身任务的进展很难衡量。仿真已成为大规模机器人策略基准测试的标准工具，但现有的大规模基准测试主要针对桌面手臂和轮式移动机械臂。为数不多的人形基准仅涵盖少数简单的任务，运动多样性有限，上半身和下半身控制分离，或者缺乏人体全身演示。我们推出 BEHAVIOR Humanoid，这是一个针对人形机器人局部操作和全身智能的大规模仿真基准。它包含跨 5 个场景的 50 个多阶段日常任务，每个任务均在具有可配置域随机化的行为人形域定义语言 (BHDDL) 中定义。为了支持训练和微调全身策略，我们还为每个任务提供 200 个演示，大约 160.5 小时，通过使用 SONIC 全身控制器的远程操作收集。在评估最先进的视觉运动策略时，我们发现，与单任务训练相比，对多个任务进行演示的训练提高了每个模型的平均成功率，但最好的策略仅完成了大约三分之一的试验。因此，当前的视觉运动策略在很大程度上仍未解决将全身协调与长视距执行相结合的任务，并且这些策略在看不见的物体、纹理和照明以及模拟到真实的转换中尤其脆弱。基于 GPT-6.3 Astra 和 SONIC 构建的代理策略也很少成功。数据集和源代码可在项目网站上获取：http://behavior- humanoid.stanford.edu/
+
+</details>
+
+---
+
+
+
+</details>
+
 <details><summary><b>2026-12-29 (7 papers)</b></summary>
 
 # arXiv Agent Papers - 2026-12-29
