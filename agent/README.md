@@ -5,6 +5,7 @@ Daily updates of agent-related arXiv papers.
 ## Papers Index
 
 <!-- PAPERS_INDEX_START -->
+- [2027-01-02](papers/2027-01-02.md) - 1 papers
 - [2027-01-01](papers/2027-01-01.md) - 25 papers
 - [2026-12-31](papers/2026-12-31.md) - 34 papers
 - [2026-12-30](papers/2026-12-30.md) - 34 papers
@@ -231,6 +232,36 @@ Daily updates of agent-related arXiv papers.
 ## Daily Papers
 
 <!-- PAPERS_CONTENT_START -->
+<details><summary><b>2027-01-02 (1 papers)</b></summary>
+
+# arXiv Agent Papers - 2027-01-02
+
+**Paper Count**: 1
+
+---
+
+## 1. OmniPlex-RL: Context Compaction for Native Omni-Modal Agentic Reinforcement Learning / OmniPlex-RL：原生全模态代理强化学习的上下文压缩
+
+**Date**: 2026-12-31 | **arXiv**: [2612.50992v1](http://arxiv.org/abs/2612.50992v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.50992v1)
+
+**Categories**: cs.LG, cs.AI
+
+**Code**: https://github.com/LHRLAB/OmniPlex-RL.
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Omni-modal agents answer questions from text corpora, knowledge bases, long documents and audio-video streams, reading their evidence natively as pixels, pages, frames and sound. Existing methods improve what such agents look at with active perception and reinforcement learning (RL) and what they keep with context compaction, but still face challenges in window saturation before the call budget, evidence lost to compaction, and credit assignment across folds. To address these challenges, we propose OmniPlex-RL, a native omni-modal agent trained by single-rollout RL. It introduces segments that compact the context before the context window fills, stores each observation in an omni-modal hypergraph memory with the call that re-opens its raw media, and trains each segment as its own sample under a per-modality moving batch baseline. On twelve text, multimodal and omni-modal benchmarks, five of them held out of training, OmniPlex-RL leads on all twelve with 27.0 average F1, outperforming the strongest of eight baselines by 4.5 F1 points. Our software and data are publicly available at https://github.com/LHRLAB/OmniPlex-RL.
+
+全模式代理回答来自文本语料库、知识库、长文档和音频视频流的问题，以像素、页面、框架和声音的形式本地读取其证据。现有的方法改善了这些智能体通过主动感知和强化学习（RL）所看到的内容以及它们通过上下文压缩所保留的内容，但仍然面临着呼叫预算之前的窗口饱和、压缩中丢失的证据以及跨折叠的信用分配等方面的挑战。为了应对这些挑战，我们提出了 OmniPlex-RL，这是一种由单推出 RL 训练的本机全模式代理。它引入了在上下文窗口填充之前压缩上下文的片段，将每个观察结果存储在全模态超图存储器中，并调用重新打开其原始媒体，并在每个模态移动批基线下将每个片段训练为自己的样本。在 12 项文本、多模式和全模式基准测试中，其中 5 项未经过训练，OmniPlex-RL 在所有 12 项测试中以 27.0 的平均 F1 领先，比 8 项中最强的基线高 4.5 F1 分。我们的软件和数据可在 https://github.com/LHRLAB/OmniPlex-RL 上公开获取。
+
+</details>
+
+---
+
+
+
+</details>
+
 <details><summary><b>2027-01-01 (25 papers)</b></summary>
 
 # arXiv Agent Papers - 2027-01-01
